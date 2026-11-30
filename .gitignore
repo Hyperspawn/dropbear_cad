@@ -30,3 +30,4 @@ CLAUDE.local.md
 .tmp_*.log
 out/printables/
 out/assembly/
+out/guide/
