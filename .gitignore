@@ -29,3 +29,4 @@ CLAUDE.local.md
 .env
 .tmp_*.log
 out/printables/
+out/assembly/
