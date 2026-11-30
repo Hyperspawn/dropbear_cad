@@ -28,3 +28,4 @@ CLAUDE.local.md
 .bridge/
 .env
 .tmp_*.log
+out/printables/
