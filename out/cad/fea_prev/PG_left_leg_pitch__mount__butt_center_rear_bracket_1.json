@@ -1,0 +1,108 @@
+{
+ "slot": "PG_left_leg_pitch",
+ "slot_name": "hip roll",
+ "motor": "X8-120",
+ "role": "mount",
+ "part": "butt_center_rear_bracket_1",
+ "body": "world",
+ "nodes": 15934,
+ "tets": 66063,
+ "supports": 2276,
+ "loaded_nodes": 936,
+ "held_at": "contacts with its link",
+ "volume_cm3": 111.17,
+ "loads": {
+  "F_rad_N": 349.0,
+  "F_ax_N": 1168.5,
+  "M_bend_Nm": 134.91,
+  "M_ax_Nm": 94.09,
+  "stall_Nm": 120.0,
+  "source": "joint wrench (PhysX) + peak motor torque",
+  "torque_from": "squat",
+  "from": {
+   "F_rad": "dance_step",
+   "F_ax": "lunge",
+   "M_bend": "walker",
+   "M_ax": "squat"
+  }
+ },
+ "cases": {
+  "motion_0": {
+   "vm_max_MPa": 40.22,
+   "vm_away_MPa": 9.4,
+   "vm_vol995_MPa": 8.54,
+   "over_allow_cm3": 0.031,
+   "disp_max_mm": 0.0413
+  },
+  "motion_90": {
+   "vm_max_MPa": 54.08,
+   "vm_away_MPa": 11.19,
+   "vm_vol995_MPa": 8.73,
+   "over_allow_cm3": 0.02,
+   "disp_max_mm": 0.0401
+  },
+  "motion_180": {
+   "vm_max_MPa": 31.22,
+   "vm_away_MPa": 7.98,
+   "vm_vol995_MPa": 7.93,
+   "over_allow_cm3": 0.012,
+   "disp_max_mm": 0.0312
+  },
+  "motion_270": {
+   "vm_max_MPa": 71.36,
+   "vm_away_MPa": 13.33,
+   "vm_vol995_MPa": 8.95,
+   "over_allow_cm3": 0.039,
+   "disp_max_mm": 0.0463
+  },
+  "stall_0": {
+   "vm_max_MPa": 40.84,
+   "vm_away_MPa": 9.46,
+   "vm_vol995_MPa": 8.88,
+   "over_allow_cm3": 0.034,
+   "disp_max_mm": 0.0416
+  },
+  "stall_90": {
+   "vm_max_MPa": 54.47,
+   "vm_away_MPa": 11.43,
+   "vm_vol995_MPa": 9.1,
+   "over_allow_cm3": 0.023,
+   "disp_max_mm": 0.0403
+  },
+  "stall_180": {
+   "vm_max_MPa": 31.23,
+   "vm_away_MPa": 8.18,
+   "vm_vol995_MPa": 8.35,
+   "over_allow_cm3": 0.012,
+   "disp_max_mm": 0.0317
+  },
+  "stall_270": {
+   "vm_max_MPa": 71.16,
+   "vm_away_MPa": 13.34,
+   "vm_vol995_MPa": 9.35,
+   "over_allow_cm3": 0.041,
+   "disp_max_mm": 0.0464
+  }
+ },
+ "motion": {
+  "case": "motion_270",
+  "vm_MPa": 13.33,
+  "vm_vol995_MPa": 8.95,
+  "over_allow_cm3": 0.039,
+  "safety_factor": 1.88,
+  "safety_factor_bulk": 2.79,
+  "disp_max_mm": 0.0463
+ },
+ "stall": {
+  "case": "stall_270",
+  "vm_MPa": 13.34,
+  "vm_vol995_MPa": 9.35,
+  "over_allow_cm3": 0.041,
+  "safety_factor": 1.87,
+  "safety_factor_bulk": 2.67,
+  "disp_max_mm": 0.0464
+ },
+ "fatigue_ok": false,
+ "verdict": "hot spot",
+ "solve_s": 407.3
+}

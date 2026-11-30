@@ -1,0 +1,357 @@
+{
+ "slug": "x15-450-details",
+ "pageTitle": "V4-X15-450 Details",
+ "fullName": "RMD-X15-P20-450-E",
+ "shortName": "X15-450",
+ "version": "V4",
+ "brake": "N (without Brake)",
+ "comms": "EtherCAT & CAN BUS",
+ "tags": [
+  "Dual encoder"
+ ],
+ "params": [
+  {
+   "label": "Reduction Ratio",
+   "unit": "—",
+   "value": "20.25"
+  },
+  {
+   "label": "Input Voltage",
+   "unit": "V",
+   "value": "72"
+  },
+  {
+   "label": "Voltage Range",
+   "unit": "V",
+   "value": "20-80"
+  },
+  {
+   "label": "No-Load Speed",
+   "unit": "RPM",
+   "value": "108"
+  },
+  {
+   "label": "No-Load Input Current",
+   "unit": "A",
+   "value": "3.5"
+  },
+  {
+   "label": "Rated Speed",
+   "unit": "RPM",
+   "value": "98"
+  },
+  {
+   "label": "Rated Torque",
+   "unit": "N.m",
+   "value": "145"
+  },
+  {
+   "label": "Rated Output Power",
+   "unit": "W",
+   "value": "1480"
+  },
+  {
+   "label": "Rated Phase Current",
+   "unit": "A(rms)",
+   "value": "25"
+  },
+  {
+   "label": "Peak Torque",
+   "unit": "N.m",
+   "value": "450"
+  },
+  {
+   "label": "Peak Phase Current",
+   "unit": "A(rms)",
+   "value": "69.2"
+  },
+  {
+   "label": "Efficiency",
+   "unit": "%",
+   "value": "82.4"
+  },
+  {
+   "label": "Motor Back EMF Constant",
+   "unit": "Vdc/Krpm",
+   "value": "29.9"
+  },
+  {
+   "label": "Module Torque Constant",
+   "unit": "N.m/A",
+   "value": "5.8"
+  },
+  {
+   "label": "Line Resistance",
+   "unit": "Ω",
+   "value": "0.08"
+  },
+  {
+   "label": "Line Inductance",
+   "unit": "mH",
+   "value": "0.14"
+  },
+  {
+   "label": "Pole Pairs",
+   "unit": "—",
+   "value": "20"
+  },
+  {
+   "label": "Wiring Mode",
+   "unit": "—",
+   "value": "Y"
+  },
+  {
+   "label": "Backdrive Torque",
+   "unit": "N.m",
+   "value": "4"
+  },
+  {
+   "label": "Backlash",
+   "unit": "Arcmin",
+   "value": "≤15"
+  },
+  {
+   "label": "Output Bearing Type",
+   "unit": "—",
+   "value": "Crossed Roller Bearings"
+  },
+  {
+   "label": "Axial Load / Tensile load",
+   "unit": "KN",
+   "value": "5.4"
+  },
+  {
+   "label": "Axial Load / Compressive load",
+   "unit": "KN",
+   "value": "5.4"
+  },
+  {
+   "label": "Radial Load",
+   "unit": "KN",
+   "value": "6"
+  },
+  {
+   "label": "Moment of Inertia",
+   "unit": "Kg.cm²",
+   "value": "31.6"
+  },
+  {
+   "label": "Encoder Type",
+   "unit": "—",
+   "value": "Dual Encoder ABS-17BIT (Input) / 17BIT (Output)"
+  },
+  {
+   "label": "Control Accuracy",
+   "unit": "Degree",
+   "value": "<0.01"
+  },
+  {
+   "label": "Communication Interface",
+   "unit": "—",
+   "value": "EtherCAT & CAN BUS"
+  },
+  {
+   "label": "Weight",
+   "unit": "Kg",
+   "value": "3.50"
+  },
+  {
+   "label": "Insulation Class",
+   "unit": "—",
+   "value": "F"
+  }
+ ],
+ "notes": [
+  "1.The maximum operating voltage of the motor is 55V. It is recommended that customers add an external capacitor to regulate voltage, so as to ensure stable battery power supply and protect the PCB from damage caused by voltage fluctuations.",
+  "2. If voltage exceeds the rated value, the operating speed must not exceed the motor's rated speed."
+ ],
+ "stall": [
+  {
+   "torqueNm": "217.5",
+   "tempRiseC": "15",
+   "timeS": "15",
+   "phaseCurrentArms": "31.1"
+  },
+  {
+   "torqueNm": "290",
+   "tempRiseC": "15",
+   "timeS": "10",
+   "phaseCurrentArms": "41"
+  },
+  {
+   "torqueNm": "362.5",
+   "tempRiseC": "20",
+   "timeS": "8",
+   "phaseCurrentArms": "51.6"
+  },
+  {
+   "torqueNm": "435",
+   "tempRiseC": "25",
+   "timeS": "5",
+   "phaseCurrentArms": "67.2"
+  }
+ ],
+ "stallHeaders": [
+  "Torque (N.m)",
+  "Temperature Rise (℃)",
+  "Stall Time time (s)",
+  "Phase current (Arms)"
+ ],
+ "otherTables": [],
+ "drawing": {
+  "views": {
+   "left": "rear face (driver cover with heat-sink grooves, rear connector cut-out, through hole)",
+   "center": "side elevation, output side on the left, rear connector/driver boss on the right",
+   "right": "output (front) face: output flange + front housing ring"
+  },
+  "annotations": [
+   {
+    "text": "P.C.D. Ø157",
+    "view": "rear",
+    "meaning": "rear bolt circle (holes on outer red dash-dot circle)"
+   },
+   {
+    "text": "Through Hole Ø21.50",
+    "view": "rear",
+    "meaning": "central through hole (cable bore)"
+   },
+   {
+    "text": "12 x Ø5.30 ↓3",
+    "view": "rear",
+    "meaning": "12 holes Ø5.30, 3 mm deep (leader shares the same hole as the M5 callout; reads as a Ø5.30 x 3 counterbore/relief above the M5 thread) on P.C.D. Ø157"
+   },
+   {
+    "text": "12 x M5 ↓9",
+    "view": "rear",
+    "meaning": "12 rear mounting threads M5, 9 mm deep, on P.C.D. Ø157"
+   },
+   {
+    "text": "Ø144 0/-0.04",
+    "view": "side",
+    "meaning": "front step (shoulder) diameter behind the output spigot"
+   },
+   {
+    "text": "Ø115 0/-0.03",
+    "view": "side",
+    "meaning": "output spigot / pilot diameter (front-most)"
+   },
+   {
+    "text": "Ø124 ±0.1",
+    "view": "side",
+    "meaning": "rear connector/driver boss diameter"
+   },
+   {
+    "text": "Ø166 ±0.1",
+    "view": "side",
+    "meaning": "overall housing outer diameter (finned body)"
+   },
+   {
+    "text": "3",
+    "view": "side",
+    "meaning": "axial protrusion of the Ø115 spigot beyond the Ø144 step face"
+   },
+   {
+    "text": "13",
+    "view": "side",
+    "meaning": "axial length of the Ø144 step (Ø144 face to start of Ø166 finned housing)"
+   },
+   {
+    "text": "69 ±0.5",
+    "view": "side",
+    "meaning": "axial length from the Ø144 step face to the rear face of the Ø166 housing (excludes the 3 mm spigot and the 18 mm rear boss)"
+   },
+   {
+    "text": "18",
+    "view": "side",
+    "meaning": "axial length of the rear Ø124 connector/driver boss"
+   },
+   {
+    "text": "16-M5 ↓9",
+    "view": "output",
+    "meaning": "16 output flange threads M5, 9 mm deep, on P.C.D Ø100"
+   },
+   {
+    "text": "12-M5 ↓9",
+    "view": "output",
+    "meaning": "12 front housing threads M5, 9 mm deep, on P.C.D Ø154"
+   },
+   {
+    "text": "2- Ø5 +0.02/0 ↓5",
+    "view": "output",
+    "meaning": "2 dowel/locating pin holes Ø5 (+0.02/0), 5 mm deep, on P.C.D Ø100, diametrically opposite"
+   },
+   {
+    "text": "P.C.D Ø100",
+    "view": "output",
+    "meaning": "output flange bolt circle"
+   },
+   {
+    "text": "P.C.D Ø154",
+    "view": "output",
+    "meaning": "front housing bolt circle"
+   },
+   {
+    "text": "100 ±0.02",
+    "view": "output",
+    "meaning": "centre distance between the two Ø5 dowel holes"
+   },
+   {
+    "text": "33.5°",
+    "view": "output",
+    "meaning": "angular position of the dowel-hole axis measured from the vertical centreline"
+   }
+  ],
+  "derived": {
+   "maxDiameterMm": 166,
+   "maxDiameterNote": "Ø166 ±0.1 housing OD (side view).",
+   "axialLengthMm": 90,
+   "axialLengthNote": "3 (Ø115 spigot) + 69 ±0.5 (Ø144 step face to rear housing face; includes the 13 mm Ø144 step) + 18 (rear Ø124 boss) = 90. The 13 is inside the 69. Pixel measurement of the side view confirms the 69 extension line starts at the Ø144 face, not at the Ø115 spigot face.",
+   "outputFlange": {
+    "pcdMm": 100,
+    "holes": "16-M5 ↓9",
+    "pilotDiameterMm": 115,
+    "pilotTolerance": "0/-0.03",
+    "pilotProtrusionMm": 3,
+    "dowels": "2- Ø5 +0.02/0 ↓5 on P.C.D Ø100 (100 ±0.02 apart, at 33.5° from vertical)"
+   },
+   "frontHousingMount": {
+    "pcdMm": 154,
+    "holes": "12-M5 ↓9",
+    "stepDiameterMm": 144,
+    "stepTolerance": "0/-0.04",
+    "stepLengthMm": 13
+   },
+   "rearMount": {
+    "pcdMm": 157,
+    "holes": "12 x M5 ↓9 (with 12 x Ø5.30 ↓3)",
+    "bossDiameterMm": 124,
+    "bossLengthMm": 18
+   },
+   "throughHoleMm": 21.5,
+   "throughHoleNote": "Through Hole Ø21.50 annotated on the rear view."
+  }
+ },
+ "uncertain": [
+  {
+   "field": "drawing.views",
+   "reading": "left = rear, right = output face",
+   "why": "Views are not labelled on the sheet; inferred from geometry (Ø115/Ø144 spigots and PCD Ø100/Ø154 holes match the right view; heat-sink cover, Ø124 boss and through hole match the left view)."
+  },
+  {
+   "field": "rear 12 x Ø5.30 ↓3 vs 12 x M5 ↓9",
+   "reading": "both leaders terminate on the same hole on P.C.D. Ø157",
+   "why": "Drawing does not state whether Ø5.30 ↓3 is a counterbore over the M5 thread or a separate hole set; the rear ring also shows additional unannotated (counterbored) holes besides the 12 on the PCD."
+  },
+  {
+   "field": "frontHousingMount vs outputFlange rotation",
+   "reading": "PCD Ø100 is on the Ø115 spigot (rotating output), PCD Ø154 is on the stationary housing ring",
+   "why": "Not stated on the drawing; inferred from diameters (Ø154 lies outside Ø144, Ø100 inside Ø115)."
+  },
+  {
+   "field": "notes[0]",
+   "reading": "maximum operating voltage of the motor is 55V",
+   "why": "Transcribed verbatim, but conflicts with Input Voltage 72 V and Voltage Range 20-80 V in the same sheet (likely boilerplate copied from a 48 V model)."
+  }
+ ],
+ "specImage": "https://static.wixstatic.com/media/cab28a_fca90a59b56d4ec7adc81dd6756c2679~mv2.jpg"
+}

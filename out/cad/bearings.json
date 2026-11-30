@@ -1,0 +1,580 @@
+{
+ "ratings": {
+  "608": {
+   "C": 3450.0,
+   "C0": 1370.0
+  },
+  "6mm": {
+   "C": 2600.0,
+   "C0": 1050.0
+  }
+ },
+ "joints": [
+  {
+   "joint": "LH_Revolute123",
+   "kind": "6mm",
+   "bearings": 2,
+   "excluded": false,
+   "parts": [
+    "LH_RMD_X8_Pro_MIR8_MIR1__3__1/leftarm_6mm_bearing__1__1",
+    "LH_RMD_X8_Pro_MIR8_MIR1__3__1/leftarm_6mm_bearing__5__1"
+   ],
+   "F_rad_peak_N": 100.7,
+   "F_ax_peak_N": 55.3,
+   "F_rad_p95_N": 70.7,
+   "worst_motion": "jumping_jacks",
+   "per_bearing_N": 50.3,
+   "static_ratio": 0.05,
+   "axial_ratio": 0.05,
+   "verdict": "ok"
+  },
+  {
+   "joint": "LH_Revolute125",
+   "kind": "6mm",
+   "bearings": 1,
+   "excluded": true,
+   "parts": [
+    "LH_6mm_bearing__4__1/leftarm_6mm_bearing__3__1"
+   ],
+   "verdict": "loop joint: not measured"
+  },
+  {
+   "joint": "LH_Revolute127",
+   "kind": "6mm",
+   "bearings": 1,
+   "excluded": true,
+   "parts": [
+    "LH_6mm_bearing__4__1/leftarm_6mm_bearing__8__1"
+   ],
+   "verdict": "loop joint: not measured"
+  },
+  {
+   "joint": "LH_Revolute32",
+   "kind": "6mm",
+   "bearings": 1,
+   "excluded": false,
+   "parts": [
+    "LH_bicep_motor_mate_1/leftarm_6mm_bearing_1"
+   ],
+   "F_rad_peak_N": 0.2,
+   "F_ax_peak_N": 0.1,
+   "F_rad_p95_N": 0.1,
+   "worst_motion": "lunge",
+   "per_bearing_N": 0.2,
+   "static_ratio": 0.0,
+   "axial_ratio": 0.0,
+   "verdict": "ok"
+  },
+  {
+   "joint": "LH_Revolute33",
+   "kind": "6mm",
+   "bearings": 1,
+   "excluded": true,
+   "parts": [
+    "LH_6mm_bearing__9__1/leftarm_6mm_bearing__9__1"
+   ],
+   "verdict": "loop joint: not measured"
+  },
+  {
+   "joint": "LH_Revolute41",
+   "kind": "6mm",
+   "bearings": 1,
+   "excluded": false,
+   "parts": [
+    "LH_RMD_X8_Pro_MIR8_MIR1__3__1/leftarm_6mm_bearing__2__1"
+   ],
+   "F_rad_peak_N": 0.4,
+   "F_ax_peak_N": 0.2,
+   "F_rad_p95_N": 0.3,
+   "worst_motion": "lunge",
+   "per_bearing_N": 0.4,
+   "static_ratio": 0.0,
+   "axial_ratio": 0.0,
+   "verdict": "ok"
+  },
+  {
+   "joint": "LH_Revolute42",
+   "kind": "6mm",
+   "bearings": 1,
+   "excluded": false,
+   "parts": [
+    "LH_RMD_X8_Pro_MIR8_MIR1__3__1/leftarm_6mm_bearing__6__1"
+   ],
+   "F_rad_peak_N": 0.4,
+   "F_ax_peak_N": 0.2,
+   "F_rad_p95_N": 0.3,
+   "worst_motion": "lunge",
+   "per_bearing_N": 0.4,
+   "static_ratio": 0.0,
+   "axial_ratio": 0.0,
+   "verdict": "ok"
+  },
+  {
+   "joint": "LH_Revolute44",
+   "kind": "6mm",
+   "bearings": 1,
+   "excluded": false,
+   "parts": [
+    "LH_6mm_bearing__4__1/leftarm_6mm_bearing__4__1"
+   ],
+   "F_rad_peak_N": 117.7,
+   "F_ax_peak_N": 54.3,
+   "F_rad_p95_N": 85.6,
+   "worst_motion": "jumping_jacks",
+   "per_bearing_N": 117.7,
+   "static_ratio": 0.11,
+   "axial_ratio": 0.1,
+   "verdict": "ok"
+  },
+  {
+   "joint": "LL_Revolute119",
+   "kind": "608",
+   "bearings": 1,
+   "excluded": false,
+   "parts": [
+    "LL_skateboard_bearing__14__1/skateboard_bearing__17__1"
+   ],
+   "F_rad_peak_N": 2108.4,
+   "F_ax_peak_N": 387.8,
+   "F_rad_p95_N": 574.6,
+   "worst_motion": "lunge",
+   "per_bearing_N": 2108.4,
+   "static_ratio": 1.54,
+   "axial_ratio": 0.57,
+   "verdict": "over"
+  },
+  {
+   "joint": "LL_Revolute28",
+   "kind": "608",
+   "bearings": 1,
+   "excluded": false,
+   "parts": [
+    "LL_skateboard_bearing__13__1/skateboard_bearing__13__1"
+   ],
+   "F_rad_peak_N": 38.4,
+   "F_ax_peak_N": 8.6,
+   "F_rad_p95_N": 3.3,
+   "worst_motion": "lunge",
+   "per_bearing_N": 38.4,
+   "static_ratio": 0.03,
+   "axial_ratio": 0.01,
+   "verdict": "ok"
+  },
+  {
+   "joint": "LL_Revolute29",
+   "kind": "608",
+   "bearings": 1,
+   "excluded": false,
+   "parts": [
+    "LL_skateboard_bearing__14__1/skateboard_bearing__14__1"
+   ],
+   "F_rad_peak_N": 2103.2,
+   "F_ax_peak_N": 379.2,
+   "F_rad_p95_N": 572.4,
+   "worst_motion": "lunge",
+   "per_bearing_N": 2103.2,
+   "static_ratio": 1.54,
+   "axial_ratio": 0.55,
+   "verdict": "over"
+  },
+  {
+   "joint": "LL_Revolute33",
+   "kind": "608",
+   "bearings": 1,
+   "excluded": false,
+   "parts": [
+    "LL_RMD_X10_S2_MIR4__3_Stator_1/skateboard_bearing__15__1"
+   ],
+   "F_rad_peak_N": 175.5,
+   "F_ax_peak_N": 44.0,
+   "F_rad_p95_N": 15.4,
+   "worst_motion": "lunge",
+   "per_bearing_N": 175.5,
+   "static_ratio": 0.13,
+   "axial_ratio": 0.06,
+   "verdict": "ok"
+  },
+  {
+   "joint": "LL_Revolute37",
+   "kind": "608",
+   "bearings": 1,
+   "excluded": false,
+   "parts": [
+    "LL_RMD_X10_S2_MIR4__3_Stator_1/skateboard_bearing__8__1"
+   ],
+   "F_rad_peak_N": 58.6,
+   "F_ax_peak_N": 17.5,
+   "F_rad_p95_N": 6.7,
+   "worst_motion": "lunge",
+   "per_bearing_N": 58.6,
+   "static_ratio": 0.04,
+   "axial_ratio": 0.03,
+   "verdict": "ok"
+  },
+  {
+   "joint": "LL_Revolute47",
+   "kind": "608",
+   "bearings": 1,
+   "excluded": false,
+   "parts": [
+    "LL_skateboard_bearing__20__1/skateboard_bearing__20__1"
+   ],
+   "F_rad_peak_N": 81.9,
+   "F_ax_peak_N": 18.3,
+   "F_rad_p95_N": 7.1,
+   "worst_motion": "lunge",
+   "per_bearing_N": 81.9,
+   "static_ratio": 0.06,
+   "axial_ratio": 0.03,
+   "verdict": "ok"
+  },
+  {
+   "joint": "LL_Revolute49",
+   "kind": "608",
+   "bearings": 1,
+   "excluded": false,
+   "parts": [
+    "LL_skateboard_bearing__16__1/skateboard_bearing__16__1"
+   ],
+   "F_rad_peak_N": 21.1,
+   "F_ax_peak_N": 4.7,
+   "F_rad_p95_N": 1.8,
+   "worst_motion": "lunge",
+   "per_bearing_N": 21.1,
+   "static_ratio": 0.02,
+   "axial_ratio": 0.01,
+   "verdict": "ok"
+  },
+  {
+   "joint": "LL_Revolute57",
+   "kind": "608",
+   "bearings": 1,
+   "excluded": true,
+   "parts": [
+    "LL_skateboard_bearing__20__1/skateboard_bearing__19__1"
+   ],
+   "verdict": "loop joint: not measured"
+  },
+  {
+   "joint": "LL_Revolute58",
+   "kind": "608",
+   "bearings": 1,
+   "excluded": true,
+   "parts": [
+    "LL_skateboard_bearing__16__1/skateboard_bearing__18__1"
+   ],
+   "verdict": "loop joint: not measured"
+  },
+  {
+   "joint": "LL_Revolute88",
+   "kind": "608",
+   "bearings": 1,
+   "excluded": false,
+   "parts": [
+    "LL_skateboard_bearing_left_2/skateboard_bearing_left_2"
+   ],
+   "F_rad_peak_N": 2440.2,
+   "F_ax_peak_N": 1000.8,
+   "F_rad_p95_N": 610.0,
+   "worst_motion": "lunge",
+   "per_bearing_N": 2440.2,
+   "static_ratio": 1.78,
+   "axial_ratio": 1.46,
+   "verdict": "over"
+  },
+  {
+   "joint": "RH_Revolute123",
+   "kind": "6mm",
+   "bearings": 2,
+   "excluded": false,
+   "parts": [
+    "RH_RMD_X8_Pro_MIR8_MIR1__3__1/rightarm_6mm_bearing__1__1",
+    "RH_RMD_X8_Pro_MIR8_MIR1__3__1/rightarm_6mm_bearing__5__1"
+   ],
+   "F_rad_peak_N": 105.2,
+   "F_ax_peak_N": 64.9,
+   "F_rad_p95_N": 61.3,
+   "worst_motion": "cheer",
+   "per_bearing_N": 52.6,
+   "static_ratio": 0.05,
+   "axial_ratio": 0.06,
+   "verdict": "ok"
+  },
+  {
+   "joint": "RH_Revolute125",
+   "kind": "6mm",
+   "bearings": 1,
+   "excluded": true,
+   "parts": [
+    "RH_6mm_bearing__4__1/rightarm_6mm_bearing__3__1"
+   ],
+   "verdict": "loop joint: not measured"
+  },
+  {
+   "joint": "RH_Revolute127",
+   "kind": "6mm",
+   "bearings": 1,
+   "excluded": true,
+   "parts": [
+    "RH_6mm_bearing__4__1/rightarm_6mm_bearing__8__1"
+   ],
+   "verdict": "loop joint: not measured"
+  },
+  {
+   "joint": "RH_Revolute32",
+   "kind": "6mm",
+   "bearings": 1,
+   "excluded": false,
+   "parts": [
+    "RH_bicep_motor_mate_1/rightarm_6mm_bearing_1"
+   ],
+   "F_rad_peak_N": 0.2,
+   "F_ax_peak_N": 0.1,
+   "F_rad_p95_N": 0.1,
+   "worst_motion": "lunge",
+   "per_bearing_N": 0.2,
+   "static_ratio": 0.0,
+   "axial_ratio": 0.0,
+   "verdict": "ok"
+  },
+  {
+   "joint": "RH_Revolute33",
+   "kind": "6mm",
+   "bearings": 1,
+   "excluded": true,
+   "parts": [
+    "RH_6mm_bearing__9__1/rightarm_6mm_bearing__9__1"
+   ],
+   "verdict": "loop joint: not measured"
+  },
+  {
+   "joint": "RH_Revolute41",
+   "kind": "6mm",
+   "bearings": 1,
+   "excluded": false,
+   "parts": [
+    "RH_RMD_X8_Pro_MIR8_MIR1__3__1/rightarm_6mm_bearing__2__1"
+   ],
+   "F_rad_peak_N": 0.4,
+   "F_ax_peak_N": 0.2,
+   "F_rad_p95_N": 0.2,
+   "worst_motion": "lunge",
+   "per_bearing_N": 0.4,
+   "static_ratio": 0.0,
+   "axial_ratio": 0.0,
+   "verdict": "ok"
+  },
+  {
+   "joint": "RH_Revolute42",
+   "kind": "6mm",
+   "bearings": 1,
+   "excluded": false,
+   "parts": [
+    "RH_RMD_X8_Pro_MIR8_MIR1__3__1/rightarm_6mm_bearing__6__1"
+   ],
+   "F_rad_peak_N": 0.4,
+   "F_ax_peak_N": 0.2,
+   "F_rad_p95_N": 0.2,
+   "worst_motion": "lunge",
+   "per_bearing_N": 0.4,
+   "static_ratio": 0.0,
+   "axial_ratio": 0.0,
+   "verdict": "ok"
+  },
+  {
+   "joint": "RH_Revolute44",
+   "kind": "6mm",
+   "bearings": 1,
+   "excluded": false,
+   "parts": [
+    "RH_6mm_bearing__4__1/rightarm_6mm_bearing__4__1"
+   ],
+   "F_rad_peak_N": 104.6,
+   "F_ax_peak_N": 64.1,
+   "F_rad_p95_N": 80.9,
+   "worst_motion": "cheer",
+   "per_bearing_N": 104.6,
+   "static_ratio": 0.1,
+   "axial_ratio": 0.12,
+   "verdict": "ok"
+  },
+  {
+   "joint": "RL_Revolute119",
+   "kind": "608",
+   "bearings": 1,
+   "excluded": false,
+   "parts": [
+    "RL_skateboard_bearing__14__1/skateboard_bearing__17__1"
+   ],
+   "F_rad_peak_N": 1291.6,
+   "F_ax_peak_N": 256.3,
+   "F_rad_p95_N": 557.4,
+   "worst_motion": "walker",
+   "per_bearing_N": 1291.6,
+   "static_ratio": 0.94,
+   "axial_ratio": 0.37,
+   "verdict": "tight"
+  },
+  {
+   "joint": "RL_Revolute121",
+   "kind": "608",
+   "bearings": 1,
+   "excluded": true,
+   "parts": [
+    "RL_skateboard_bearing__13__1/skateboard_bearing__12__1"
+   ],
+   "verdict": "loop joint: not measured"
+  },
+  {
+   "joint": "RL_Revolute28",
+   "kind": "608",
+   "bearings": 1,
+   "excluded": false,
+   "parts": [
+    "RL_skateboard_bearing__13__1/skateboard_bearing__13__1"
+   ],
+   "F_rad_peak_N": 29.5,
+   "F_ax_peak_N": 9.0,
+   "F_rad_p95_N": 3.2,
+   "worst_motion": "walker",
+   "per_bearing_N": 29.5,
+   "static_ratio": 0.02,
+   "axial_ratio": 0.01,
+   "verdict": "ok"
+  },
+  {
+   "joint": "RL_Revolute29",
+   "kind": "608",
+   "bearings": 1,
+   "excluded": false,
+   "parts": [
+    "RL_skateboard_bearing__14__1/skateboard_bearing__14__1"
+   ],
+   "F_rad_peak_N": 1289.0,
+   "F_ax_peak_N": 257.0,
+   "F_rad_p95_N": 555.6,
+   "worst_motion": "walker",
+   "per_bearing_N": 1289.0,
+   "static_ratio": 0.94,
+   "axial_ratio": 0.38,
+   "verdict": "tight"
+  },
+  {
+   "joint": "RL_Revolute33",
+   "kind": "608",
+   "bearings": 1,
+   "excluded": false,
+   "parts": [
+    "RL_RMD_X10_S2_MIR4__3_Stator_1/skateboard_bearing__15__1"
+   ],
+   "F_rad_peak_N": 138.7,
+   "F_ax_peak_N": 58.8,
+   "F_rad_p95_N": 16.7,
+   "worst_motion": "walker",
+   "per_bearing_N": 138.7,
+   "static_ratio": 0.1,
+   "axial_ratio": 0.09,
+   "verdict": "ok"
+  },
+  {
+   "joint": "RL_Revolute37",
+   "kind": "608",
+   "bearings": 1,
+   "excluded": false,
+   "parts": [
+    "RL_RMD_X10_S2_MIR4__3_Stator_1/skateboard_bearing__8__1"
+   ],
+   "F_rad_peak_N": 40.5,
+   "F_ax_peak_N": 24.5,
+   "F_rad_p95_N": 6.8,
+   "worst_motion": "walker",
+   "per_bearing_N": 40.5,
+   "static_ratio": 0.03,
+   "axial_ratio": 0.04,
+   "verdict": "ok"
+  },
+  {
+   "joint": "RL_Revolute47",
+   "kind": "608",
+   "bearings": 1,
+   "excluded": false,
+   "parts": [
+    "RL_skateboard_bearing__20__1/skateboard_bearing__20__1"
+   ],
+   "F_rad_peak_N": 62.2,
+   "F_ax_peak_N": 23.5,
+   "F_rad_p95_N": 6.7,
+   "worst_motion": "walker",
+   "per_bearing_N": 62.2,
+   "static_ratio": 0.05,
+   "axial_ratio": 0.03,
+   "verdict": "ok"
+  },
+  {
+   "joint": "RL_Revolute49",
+   "kind": "608",
+   "bearings": 1,
+   "excluded": false,
+   "parts": [
+    "RL_skateboard_bearing__16__1/skateboard_bearing__16__1"
+   ],
+   "F_rad_peak_N": 15.6,
+   "F_ax_peak_N": 6.1,
+   "F_rad_p95_N": 1.7,
+   "worst_motion": "walker",
+   "per_bearing_N": 15.6,
+   "static_ratio": 0.01,
+   "axial_ratio": 0.01,
+   "verdict": "ok"
+  },
+  {
+   "joint": "RL_Revolute57",
+   "kind": "608",
+   "bearings": 1,
+   "excluded": true,
+   "parts": [
+    "RL_skateboard_bearing__20__1/skateboard_bearing__19__1"
+   ],
+   "verdict": "loop joint: not measured"
+  },
+  {
+   "joint": "RL_Revolute58",
+   "kind": "608",
+   "bearings": 1,
+   "excluded": true,
+   "parts": [
+    "RL_skateboard_bearing__16__1/skateboard_bearing__18__1"
+   ],
+   "verdict": "loop joint: not measured"
+  },
+  {
+   "joint": "RL_Revolute88",
+   "kind": "608",
+   "bearings": 1,
+   "excluded": false,
+   "parts": [
+    "RL_skateboard_bearing_left_2/skateboard_bearing_left_2"
+   ],
+   "F_rad_peak_N": 1626.3,
+   "F_ax_peak_N": 291.9,
+   "F_rad_p95_N": 599.8,
+   "worst_motion": "walker",
+   "per_bearing_N": 1626.3,
+   "static_ratio": 1.19,
+   "axial_ratio": 0.43,
+   "verdict": "over"
+  }
+ ],
+ "unmatched": [
+  "world/skateboard_bearing__5__1",
+  "world/skateboard_bearing__6__1",
+  "world/skateboard_bearing__2__1",
+  "world/skateboard_bearing__3__1",
+  "world/skateboard_bearing__1__1",
+  "world/skateboard_bearing__4__1",
+  "LH_RMD_X8_Pro_MIR8_MIR1__1__1/skateboard_bearing__7__1",
+  "LL_skateboard_bearing__13__1/skateboard_bearing__12__1",
+  "RH_RMD_X8_Pro_MIR8_MIR1__1__1/skateboard_bearing__7__1"
+ ],
+ "note": "PhysX incoming joint force of the child link, shared equally by the joint's bearings"
+}

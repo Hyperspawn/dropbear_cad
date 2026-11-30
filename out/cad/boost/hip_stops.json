@@ -1,0 +1,40 @@
+{
+ "LL_hip_joint": {
+  "stops_slot_deg": {
+   "1": 71,
+   "-1": 84
+  },
+  "stop_parts": {
+   "1": [
+    "knee_bend_motor_bracket_hip_1"
+   ],
+   "-1": [
+    "knee_bend_motor_bracket_hip_1"
+   ]
+  },
+  "joint_q_deg": {
+   "1": -71.0,
+   "-1": 84.0
+  },
+  "sign": -1.0
+ },
+ "RL_hip_joint": {
+  "stops_slot_deg": {
+   "1": 84,
+   "-1": 71
+  },
+  "stop_parts": {
+   "1": [
+    "knee_bend_motor_bracket_hip_1"
+   ],
+   "-1": [
+    "knee_bend_motor_bracket_hip_1"
+   ]
+  },
+  "joint_q_deg": {
+   "1": 84.0,
+   "-1": -71.0
+  },
+  "sign": 1.0
+ }
+}

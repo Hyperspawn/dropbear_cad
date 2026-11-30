@@ -1,0 +1,108 @@
+{
+ "slot": "LL_hip_joint",
+ "slot_name": "hip pitch",
+ "motor": "X8-120",
+ "role": "output",
+ "part": "yaw_waist_adapter_motor_exal_MIR1__4__1",
+ "body": "PG_RMD_X10_V3Rotor_1",
+ "nodes": 17774,
+ "tets": 76142,
+ "supports": 1703,
+ "loaded_nodes": 2596,
+ "held_at": "contacts with its link",
+ "volume_cm3": 42.41,
+ "loads": {
+  "F_rad_N": 1579.7,
+  "F_ax_N": 242.4,
+  "M_bend_Nm": 146.34,
+  "M_ax_Nm": 152.92,
+  "stall_Nm": 120.0,
+  "source": "joint wrench (PhysX) + peak motor torque",
+  "torque_from": "lunge",
+  "from": {
+   "F_rad": "lunge",
+   "F_ax": "walker",
+   "M_bend": "lunge",
+   "M_ax": "lunge"
+  }
+ },
+ "cases": {
+  "motion_0": {
+   "vm_max_MPa": 296.21,
+   "vm_away_MPa": 57.33,
+   "vm_vol995_MPa": 29.41,
+   "over_allow_cm3": 0.308,
+   "disp_max_mm": 0.0737
+  },
+  "motion_90": {
+   "vm_max_MPa": 261.84,
+   "vm_away_MPa": 45.54,
+   "vm_vol995_MPa": 30.16,
+   "over_allow_cm3": 0.316,
+   "disp_max_mm": 0.0854
+  },
+  "motion_180": {
+   "vm_max_MPa": 328.37,
+   "vm_away_MPa": 55.22,
+   "vm_vol995_MPa": 28.85,
+   "over_allow_cm3": 0.29,
+   "disp_max_mm": 0.0704
+  },
+  "motion_270": {
+   "vm_max_MPa": 141.07,
+   "vm_away_MPa": 32.11,
+   "vm_vol995_MPa": 28.57,
+   "over_allow_cm3": 0.298,
+   "disp_max_mm": 0.08
+  },
+  "stall_0": {
+   "vm_max_MPa": 277.29,
+   "vm_away_MPa": 54.5,
+   "vm_vol995_MPa": 27.23,
+   "over_allow_cm3": 0.258,
+   "disp_max_mm": 0.0706
+  },
+  "stall_90": {
+   "vm_max_MPa": 219.02,
+   "vm_away_MPa": 37.94,
+   "vm_vol995_MPa": 28.04,
+   "over_allow_cm3": 0.268,
+   "disp_max_mm": 0.0832
+  },
+  "stall_180": {
+   "vm_max_MPa": 297.48,
+   "vm_away_MPa": 55.21,
+   "vm_vol995_MPa": 26.75,
+   "over_allow_cm3": 0.252,
+   "disp_max_mm": 0.0687
+  },
+  "stall_270": {
+   "vm_max_MPa": 100.33,
+   "vm_away_MPa": 30.59,
+   "vm_vol995_MPa": 26.68,
+   "over_allow_cm3": 0.253,
+   "disp_max_mm": 0.0777
+  }
+ },
+ "motion": {
+  "case": "motion_0",
+  "vm_MPa": 57.33,
+  "vm_vol995_MPa": 29.41,
+  "over_allow_cm3": 0.308,
+  "safety_factor": 0.44,
+  "safety_factor_bulk": 0.85,
+  "disp_max_mm": 0.0737
+ },
+ "stall": {
+  "case": "stall_180",
+  "vm_MPa": 55.21,
+  "vm_vol995_MPa": 26.75,
+  "over_allow_cm3": 0.252,
+  "safety_factor": 0.45,
+  "safety_factor_bulk": 0.93,
+  "disp_max_mm": 0.0687
+ },
+ "fatigue_ok": false,
+ "verdict": "fails",
+ "solve_s": 241.4
+}

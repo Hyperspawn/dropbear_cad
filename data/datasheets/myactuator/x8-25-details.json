@@ -1,0 +1,663 @@
+{
+ "slug": "x8-25-details",
+ "pageTitle": "V2-X8-25 Details",
+ "fullName": "RMD-X8-P9-25-R-N / RMD-X8-P9-25-C-N",
+ "shortName": "X8-25",
+ "version": "V2",
+ "brake": "N (without brake)",
+ "comms": "CAN BUS and RS485 (CAN:1M/RS485:115200/500K/1M/2.5M)",
+ "params": [
+  {
+   "label": "Gear ratio",
+   "unit": "",
+   "value": "9"
+  },
+  {
+   "label": "Input Voltage",
+   "unit": "V",
+   "value": "48"
+  },
+  {
+   "label": "Rated Speed",
+   "unit": "RPM",
+   "value": "110"
+  },
+  {
+   "label": "Rated Torque",
+   "unit": "N.m",
+   "value": "10"
+  },
+  {
+   "label": "Rated Power",
+   "unit": "W",
+   "value": "125"
+  },
+  {
+   "label": "Rated Current",
+   "unit": "A",
+   "value": "3.2"
+  },
+  {
+   "label": "Peak Torque",
+   "unit": "N.m",
+   "value": "25"
+  },
+  {
+   "label": "Peak Current",
+   "unit": "A",
+   "value": "8"
+  },
+  {
+   "label": "Efficiency",
+   "unit": "%",
+   "value": "80"
+  },
+  {
+   "label": "Pole Pair",
+   "unit": "—",
+   "value": "21"
+  },
+  {
+   "label": "Anti-Force Torque",
+   "unit": "N.m",
+   "value": "0.61"
+  },
+  {
+   "label": "Backlash",
+   "unit": "Arcmin",
+   "value": "10"
+  },
+  {
+   "label": "Axial Payload",
+   "unit": "N",
+   "value": "985"
+  },
+  {
+   "label": "Radial Payload",
+   "unit": "N",
+   "value": "1250"
+  },
+  {
+   "label": "Inertia",
+   "unit": "Kg.cm²",
+   "value": "30.6"
+  },
+  {
+   "label": "Encoder Type",
+   "unit": "bit",
+   "value": "18"
+  },
+  {
+   "label": "Communication",
+   "unit": "—",
+   "value": "CAN:1M/RS485:115200/500K/1M/2.5M"
+  },
+  {
+   "label": "Weight",
+   "unit": "kg",
+   "value": "0.71"
+  }
+ ],
+ "notes": [
+  "* 1. The standard motor doesn't support brake, support customization.",
+  "* 2. The standard motor doesn't support IP54, support customization.",
+  "* 3. The standard motor support CAN BUS and RS485.",
+  "* Rated torque test method: When the ambient temperature is 24 degrees Celsius (no other heat dissipation methods), the test is performed at the rated speed. The motor torque reaches temperature balance under the condition of a temperature rise of 60 degrees Celsius, and the long-term working point is the rated torque value of the motor."
+ ],
+ "stall": [],
+ "otherTables": [
+  {
+   "title": "PRODUCT NUMBER (Single Encoder)",
+   "rows": [
+    [
+     "Actuator Full Name",
+     "Product Code",
+     "With brake/Without Brake"
+    ],
+    [
+     "RMD-X8-P9-25-R-N",
+     "1102030090230100",
+     "N (without brake)"
+    ],
+    [
+     "RMD-X8-P9-25-C-N",
+     "1102030090130100",
+     "N (without brake)"
+    ]
+   ]
+  },
+  {
+   "title": "MOTOR CHARACTERISTIC CURVE - summary points",
+   "rows": [
+    [
+     "(Project)",
+     "T(N.m)",
+     "N(r/min)",
+     "Pout(W)",
+     "U(V)",
+     "I(A)",
+     "Pin(W)",
+     "Eff(%)"
+    ],
+    [
+     "(No_Load)",
+     "0.04",
+     "254.3",
+     "1.16",
+     "48.14",
+     "1.011",
+     "48.71",
+     "2.4"
+    ],
+    [
+     "(Max_Eff)",
+     "7.19",
+     "242.0",
+     "181.30",
+     "47.99",
+     "4.676",
+     "224.36",
+     "80.8"
+    ],
+    [
+     "(Max_Pout)",
+     "18.59",
+     "175.1",
+     "340.97",
+     "47.71",
+     "12.252",
+     "584.62",
+     "58.3"
+    ],
+    [
+     "(Max_Torque)",
+     "18.59",
+     "175.1",
+     "340.97",
+     "47.71",
+     "12.252",
+     "584.62",
+     "58.3"
+    ],
+    [
+     "(The End)",
+     "18.59",
+     "175.1",
+     "340.97",
+     "47.71",
+     "12.252",
+     "584.62",
+     "58.3"
+    ]
+   ]
+  },
+  {
+   "title": "MOTOR CHARACTERISTIC CURVE - data points (48 V test)",
+   "rows": [
+    [
+     "T(N.m)",
+     "N(r/min)",
+     "Pout(W)",
+     "U(V)",
+     "I(A)",
+     "Pin(W)",
+     "Eff(%)"
+    ],
+    [
+     "0.04",
+     "254.3",
+     "1.16",
+     "48.14",
+     "1.011",
+     "48.71",
+     "2.4"
+    ],
+    [
+     "0.10",
+     "254.2",
+     "2.76",
+     "48.14",
+     "1.013",
+     "48.82",
+     "5.6"
+    ],
+    [
+     "0.19",
+     "254.0",
+     "4.95",
+     "48.14",
+     "1.020",
+     "49.11",
+     "9.9"
+    ],
+    [
+     "0.31",
+     "253.8",
+     "8.20",
+     "48.14",
+     "1.035",
+     "49.84",
+     "15.9"
+    ],
+    [
+     "0.48",
+     "253.5",
+     "12.84",
+     "48.14",
+     "1.069",
+     "51.48",
+     "23.7"
+    ],
+    [
+     "0.72",
+     "253.1",
+     "19.00",
+     "48.13",
+     "1.136",
+     "54.68",
+     "32.6"
+    ],
+    [
+     "1.01",
+     "252.7",
+     "26.66",
+     "48.12",
+     "1.248",
+     "60.06",
+     "41.5"
+    ],
+    [
+     "1.35",
+     "252.4",
+     "35.74",
+     "48.11",
+     "1.411",
+     "67.92",
+     "49.6"
+    ],
+    [
+     "1.75",
+     "252.3",
+     "46.14",
+     "48.11",
+     "1.622",
+     "78.02",
+     "56.4"
+    ],
+    [
+     "2.19",
+     "252.2",
+     "57.75",
+     "48.10",
+     "1.867",
+     "89.82",
+     "62.0"
+    ],
+    [
+     "2.68",
+     "251.9",
+     "70.52",
+     "48.09",
+     "2.139",
+     "102.84",
+     "66.7"
+    ],
+    [
+     "3.21",
+     "251.5",
+     "84.41",
+     "48.07",
+     "2.432",
+     "116.91",
+     "70.7"
+    ],
+    [
+     "3.79",
+     "250.8",
+     "99.36",
+     "48.06",
+     "2.748",
+     "132.10",
+     "74.0"
+    ],
+    [
+     "4.41",
+     "249.9",
+     "115.21",
+     "48.05",
+     "3.091",
+     "148.53",
+     "76.7"
+    ],
+    [
+     "5.07",
+     "248.7",
+     "131.68",
+     "48.03",
+     "3.460",
+     "166.18",
+     "78.7"
+    ],
+    [
+     "5.75",
+     "247.1",
+     "148.39",
+     "48.02",
+     "3.850",
+     "184.88",
+     "80.0"
+    ],
+    [
+     "6.46",
+     "244.9",
+     "165.02",
+     "48.00",
+     "4.257",
+     "204.34",
+     "80.6"
+    ],
+    [
+     "7.19",
+     "242.0",
+     "181.30",
+     "47.99",
+     "4.676",
+     "224.36",
+     "80.8"
+    ],
+    [
+     "7.93",
+     "238.6",
+     "197.12",
+     "47.97",
+     "5.104",
+     "244.83",
+     "80.6"
+    ],
+    [
+     "8.69",
+     "234.6",
+     "212.41",
+     "47.96",
+     "5.542",
+     "265.77",
+     "80.1"
+    ],
+    [
+     "9.47",
+     "230.3",
+     "227.16",
+     "47.94",
+     "5.992",
+     "287.23",
+     "79.3"
+    ],
+    [
+     "10.26",
+     "225.7",
+     "241.28",
+     "47.92",
+     "6.455",
+     "309.32",
+     "78.3"
+    ],
+    [
+     "11.07",
+     "220.9",
+     "254.67",
+     "47.90",
+     "6.933",
+     "332.10",
+     "77.0"
+    ],
+    [
+     "11.88",
+     "216.0",
+     "267.22",
+     "47.89",
+     "7.427",
+     "355.66",
+     "75.5"
+    ],
+    [
+     "12.69",
+     "210.9",
+     "278.86",
+     "47.87",
+     "7.941",
+     "380.13",
+     "73.8"
+    ],
+    [
+     "13.52",
+     "205.7",
+     "289.59",
+     "47.85",
+     "8.480",
+     "405.72",
+     "71.8"
+    ],
+    [
+     "14.35",
+     "200.4",
+     "299.53",
+     "47.83",
+     "9.046",
+     "432.63",
+     "69.7"
+    ],
+    [
+     "15.19",
+     "195.1",
+     "308.80",
+     "47.80",
+     "9.643",
+     "460.94",
+     "67.5"
+    ],
+    [
+     "16.03",
+     "190.0",
+     "317.52",
+     "47.78",
+     "10.267",
+     "490.56",
+     "65.2"
+    ],
+    [
+     "16.88",
+     "185.0",
+     "325.71",
+     "47.76",
+     "10.915",
+     "521.26",
+     "62.9"
+    ],
+    [
+     "17.73",
+     "180.1",
+     "333.47",
+     "47.73",
+     "11.579",
+     "552.73",
+     "60.6"
+    ],
+    [
+     "18.59",
+     "175.1",
+     "340.97",
+     "47.71",
+     "12.252",
+     "584.62",
+     "58.3"
+    ]
+   ]
+  }
+ ],
+ "drawing": {
+  "annotations": [
+   {
+    "text": "10×M4↓4",
+    "view": "output end (top-left)",
+    "meaning": "10 tapped M4 holes, 4 mm deep, on the output-side face of the Ø98 housing"
+   },
+   {
+    "text": "PCD Ø84",
+    "view": "output end (top-left)",
+    "meaning": "pitch circle of the 10×M4↓4 output-side housing holes"
+   },
+   {
+    "text": "51",
+    "view": "side",
+    "meaning": "overall axial length, rear boss face to tips of the protruding output pins"
+   },
+   {
+    "text": "12",
+    "view": "side",
+    "meaning": "axial length of the rear Ø60 boss (carries connector)"
+   },
+   {
+    "text": "34",
+    "view": "side",
+    "meaning": "axial length of the Ø98 housing body"
+   },
+   {
+    "text": "(5)",
+    "view": "side",
+    "meaning": "reference dim: output-side housing face to output pin tips"
+   },
+   {
+    "text": "3",
+    "view": "side",
+    "meaning": "output-side Ø60 ring face to output pin tips"
+   },
+   {
+    "text": "2.50",
+    "view": "side",
+    "meaning": "Ø42 output flange face to output pin tips (pin protrusion)"
+   },
+   {
+    "text": "Ø98",
+    "view": "side",
+    "meaning": "housing outer diameter (max)"
+   },
+   {
+    "text": "Ø60",
+    "view": "side (left/rear)",
+    "meaning": "rear boss outer diameter"
+   },
+   {
+    "text": "Ø42",
+    "view": "side (right/output)",
+    "meaning": "output flange diameter"
+   },
+   {
+    "text": "Ø60",
+    "view": "side (right/output)",
+    "meaning": "output-side ring diameter around the output flange"
+   },
+   {
+    "text": "M5↓7",
+    "view": "detail F (bottom-left, scale 2:1)",
+    "meaning": "single tapped M5 hole, 7 mm deep, in the output flange (no count prefix printed)"
+   },
+   {
+    "text": "PCD Ø28",
+    "view": "detail F (bottom-left, scale 2:1)",
+    "meaning": "pitch circle of the M5↓7 hole"
+   },
+   {
+    "text": "30°",
+    "view": "detail F (bottom-left, scale 2:1)",
+    "meaning": "angular position of the M5↓7 hole from the horizontal centreline"
+   },
+   {
+    "text": "3×Ø4",
+    "view": "detail F (bottom-left, scale 2:1)",
+    "meaning": "3 Ø4 locating features (shown protruding as pins in side view)"
+   },
+   {
+    "text": "PCD Ø27",
+    "view": "detail F (bottom-left, scale 2:1)",
+    "meaning": "pitch circle of the 3×Ø4 locating pins"
+   },
+   {
+    "text": "3×M4↓4",
+    "view": "detail F (bottom-left, scale 2:1)",
+    "meaning": "3 tapped M4 holes, 4 mm deep, in the output flange"
+   },
+   {
+    "text": "PCD Ø31",
+    "view": "detail F (bottom-left, scale 2:1)",
+    "meaning": "pitch circle of the 3×M4↓4 output flange holes"
+   },
+   {
+    "text": "局部视图 F / 比例 2:1",
+    "view": "detail F (bottom-left)",
+    "meaning": "Chinese view label: 'Partial view F, scale 2:1' (no English given)"
+   },
+   {
+    "text": "10×M4↓5",
+    "view": "rear end (bottom-right)",
+    "meaning": "10 tapped M4 holes, 5 mm deep, on the rear face of the Ø98 housing"
+   },
+   {
+    "text": "PCD Ø84",
+    "view": "rear end (bottom-right)",
+    "meaning": "pitch circle of the 10×M4↓5 rear holes"
+   }
+  ],
+  "derived": {
+   "maxDiameterMm": 98,
+   "axialLengthMm": 51,
+   "axialLengthNote": "51 = 12 rear boss + 34 housing + (5) output protrusion, measured to the tips of the 3×Ø4 output pins. Pins protrude 2.50 from the Ø42 flange face; Ø42 face is 0.5 proud of the Ø60 ring face (3 - 2.5); Ø60 ring face is 2 proud of the housing face (5 - 3). Body length without pins = 48.5 (derived, not printed).",
+   "outputFlange": {
+    "pcdMm": 31,
+    "holes": "3×M4↓4",
+    "pilotDiameterMm": 42,
+    "locating": "3×Ø4 pins on PCD Ø27, protruding 2.50 from the flange face; plus one M5↓7 on PCD Ø28 at 30°",
+    "note": "Output flange Ø42 sits on an Ø60 ring; output-side face of the Ø98 housing carries 10×M4↓4 on PCD Ø84."
+   },
+   "outputSideHousingMount": {
+    "pcdMm": 84,
+    "holes": "10×M4↓4"
+   },
+   "rearMount": {
+    "pcdMm": 84,
+    "holes": "10×M4↓5",
+    "bossDiameterMm": 60,
+    "bossLengthMm": 12
+   },
+   "throughHoleMm": null,
+   "throughHoleNote": "A small central bore is drawn in the output flange but not dimensioned; no through-hole spec."
+  }
+ },
+ "uncertain": [
+  {
+   "field": "M5↓7 PCD Ø28",
+   "reading": "M5↓7, PCD Ø28, at 30°",
+   "why": "Callout has no count prefix, so read as a single M5 hole at 30° above the horizontal centreline; purpose not stated."
+  },
+  {
+   "field": "3×Ø4 features",
+   "reading": "3×Ø4 PCD Ø27",
+   "why": "No depth/fit given; side view shows them protruding 2.5 mm from the Ø42 face, interpreted as dowel pins."
+  },
+  {
+   "field": "side view 3 / 2.50 / (5)",
+   "reading": "all measured back from the pin-tip line",
+   "why": "Extension lines are 1-3 px apart at 1200 px width; face assignment inferred from zoomed line positions and scale (2.86 px/mm)."
+  },
+  {
+   "field": "fullName",
+   "reading": "RMD-X8-P9-25-R-N / RMD-X8-P9-25-C-N",
+   "why": "Sheet lists two full names (R and C suffix variants)."
+  },
+  {
+   "field": "drawing view orientation",
+   "reading": "top-left = output end, bottom-right = rear end, bottom-left = detail F of output flange at 2:1",
+   "why": "End views are unlabeled (except detail F); inferred from features."
+  }
+ ],
+ "specImage": "https://static.wixstatic.com/media/cab28a_6f8e8ce41b4b46889c2e5b29056a3871~mv2.jpg"
+}

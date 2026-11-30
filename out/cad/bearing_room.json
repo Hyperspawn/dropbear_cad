@@ -1,0 +1,68 @@
+[
+ {
+  "joint": "LL_Revolute119",
+  "bearing": "LL_skateboard_bearing__14__1/skateboard_bearing__17__1",
+  "width_mm": 7.0,
+  "housing": "LL_double_bracket_10deg_MIR_MIR_MIR_1/double_bracket_10deg_MIR_MIR_MIR_1",
+  "housing_beyond_+_mm": 0.0,
+  "free_beyond_+_mm": 6.0,
+  "housing_beyond_-_mm": 0.5,
+  "free_beyond_-_mm": 0.0,
+  "second_608_fits": false
+ },
+ {
+  "joint": "LL_Revolute29",
+  "bearing": "LL_skateboard_bearing__14__1/skateboard_bearing__14__1",
+  "width_mm": 7.0,
+  "housing": "LL_RMD_X10_S2_MIR4Rotor_1/bearingstrap__1__1",
+  "housing_beyond_+_mm": 11.0,
+  "free_beyond_+_mm": 6.0,
+  "housing_beyond_-_mm": 0.5,
+  "free_beyond_-_mm": 0.0,
+  "second_608_fits": false
+ },
+ {
+  "joint": "LL_Revolute88",
+  "bearing": "LL_skateboard_bearing_left_2/skateboard_bearing_left_2",
+  "width_mm": 7.0,
+  "housing": "LL_basis_left_1/basis_left_1",
+  "housing_beyond_+_mm": 0.5,
+  "free_beyond_+_mm": 0.0,
+  "housing_beyond_-_mm": 0.0,
+  "free_beyond_-_mm": 33.0,
+  "second_608_fits": true
+ },
+ {
+  "joint": "RL_Revolute119",
+  "bearing": "RL_skateboard_bearing__14__1/skateboard_bearing__17__1",
+  "width_mm": 7.0,
+  "housing": "RL_double_bracket_10deg_MIR_MIR_MIR_1/double_bracket_10deg_MIR_MIR_MIR_1",
+  "housing_beyond_+_mm": 0.0,
+  "free_beyond_+_mm": 5.5,
+  "housing_beyond_-_mm": 0.5,
+  "free_beyond_-_mm": 0.0,
+  "second_608_fits": false
+ },
+ {
+  "joint": "RL_Revolute29",
+  "bearing": "RL_skateboard_bearing__14__1/skateboard_bearing__14__1",
+  "width_mm": 7.0,
+  "housing": "RL_RMD_X10_S2_MIR4Rotor_1/bearingstrap__1__1",
+  "housing_beyond_+_mm": 13.0,
+  "free_beyond_+_mm": 5.5,
+  "housing_beyond_-_mm": 0.5,
+  "free_beyond_-_mm": 0.0,
+  "second_608_fits": false
+ },
+ {
+  "joint": "RL_Revolute88",
+  "bearing": "RL_skateboard_bearing_left_2/skateboard_bearing_left_2",
+  "width_mm": 7.0,
+  "housing": "RL_basis_left_1/basis_left_1",
+  "housing_beyond_+_mm": 0.5,
+  "free_beyond_+_mm": 0.0,
+  "housing_beyond_-_mm": 0.0,
+  "free_beyond_-_mm": 33.0,
+  "second_608_fits": true
+ }
+]

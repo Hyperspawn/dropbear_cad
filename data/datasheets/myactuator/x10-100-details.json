@@ -1,0 +1,694 @@
+{
+ "slug": "x10-100-details",
+ "pageTitle": "V3-X10-100 Details",
+ "fullName": "RMD-X10-P35-100-R-N / RMD-X10-P35-100-C-N",
+ "shortName": "X10-100",
+ "version": "V3",
+ "brake": "N (without brake)",
+ "comms": "CAN:1M/RS485:115200/500K/1M/2.5M",
+ "tags": [
+  "Dual Encoder"
+ ],
+ "variants": [
+  {
+   "fullName": "RMD-X10-P35-100-R-N",
+   "productCode": "1102070350230200",
+   "brake": "N (without brake)"
+  },
+  {
+   "fullName": "RMD-X10-P35-100-C-N",
+   "productCode": "1102070350130200",
+   "brake": "N (without brake)"
+  }
+ ],
+ "params": [
+  {
+   "label": "Gear ratio",
+   "unit": "",
+   "value": "35"
+  },
+  {
+   "label": "Input Voltage",
+   "unit": "V",
+   "value": "48"
+  },
+  {
+   "label": "Rated Speed",
+   "unit": "RPM",
+   "value": "50"
+  },
+  {
+   "label": "Rated Torque",
+   "unit": "N.m",
+   "value": "50"
+  },
+  {
+   "label": "Rated Power",
+   "unit": "W",
+   "value": "265"
+  },
+  {
+   "label": "Rated Current",
+   "unit": "A",
+   "value": "6.7"
+  },
+  {
+   "label": "Peak Torque",
+   "unit": "N.m",
+   "value": "100"
+  },
+  {
+   "label": "Peak Current",
+   "unit": "A",
+   "value": "13.5"
+  },
+  {
+   "label": "Efficiency",
+   "unit": "%",
+   "value": "82"
+  },
+  {
+   "label": "Pole Pair",
+   "unit": "—",
+   "value": "21"
+  },
+  {
+   "label": "Anti-Force Torque",
+   "unit": "N.m",
+   "value": "2.88"
+  },
+  {
+   "label": "Backlash",
+   "unit": "Arcmin",
+   "value": "15"
+  },
+  {
+   "label": "Axial Payload",
+   "unit": "N",
+   "value": "1625"
+  },
+  {
+   "label": "Radial Payload",
+   "unit": "N",
+   "value": "2250"
+  },
+  {
+   "label": "Inertia",
+   "unit": "Kg.cm²",
+   "value": "198.6"
+  },
+  {
+   "label": "Encoder Type",
+   "unit": "bit",
+   "value": "14 / 14"
+  },
+  {
+   "label": "Communication",
+   "unit": "—",
+   "value": "CAN:1M/RS485:115200/500K/1M/2.5M"
+  },
+  {
+   "label": "Weight",
+   "unit": "kg",
+   "value": "1.7"
+  }
+ ],
+ "notes": [
+  "* 1. The standard motor doesn't support brake, support customization.",
+  "* 2. The standard motor doesn't support IP54, support customization.",
+  "* 3. The standard motor support CAN BUS and RS485.",
+  "* Rated torque test method: When the ambient temperature is 24 degrees Celsius (no other heat dissipation methods), the test is performed at the rated speed. The motor torque reaches temperature balance under the condition of a temperature rise of 60 degrees Celsius, and the long-term working point is the rated torque value of the motor."
+ ],
+ "stall": [],
+ "stallNote": "V3 sheet has no stall torque table.",
+ "otherTables": [
+  {
+   "title": "Product Number",
+   "rows": [
+    [
+     "Actuator Full Name",
+     "Product Code",
+     "With brake/Without Brake"
+    ],
+    [
+     "RMD-X10-P35-100-R-N",
+     "1102070350230200",
+     "N (without brake)"
+    ],
+    [
+     "RMD-X10-P35-100-C-N",
+     "1102070350130200",
+     "N (without brake)"
+    ]
+   ]
+  },
+  {
+   "title": "Motor Characteristic Curve - axes",
+   "rows": [
+    [
+     "Left axes",
+     "Pin(W) 40.0-400.0 step 40; U(V) 5.5-55.0 step 5.5; I(A) 0.8-8.0 step 0.8"
+    ],
+    [
+     "Right axes",
+     "Pout(W) 40.0-400.0 step 40; N(r/min) 6.0-60.0 step 6; Eff(%) 10-100 step 10"
+    ],
+    [
+     "X axis",
+     "T(N.m) 0-60.0, ticks 0, 12.0, 24.0, 36.0, 48.0, 60.0"
+    ],
+    [
+     "Curves",
+     "U, N, Eff, I, Pin, Pout"
+    ]
+   ]
+  },
+  {
+   "title": "Motor Characteristic Curve test data",
+   "rows": [
+    [
+     "T(N.m)",
+     "N(r/min)",
+     "Pout(W)",
+     "U(V)",
+     "I(A)",
+     "Pin(W)",
+     "Eff(%)"
+    ],
+    [
+     "0.24",
+     "53.6",
+     "1.34",
+     "47.99",
+     "0.433",
+     "20.77",
+     "6.5"
+    ],
+    [
+     "0.35",
+     "53.6",
+     "1.94",
+     "47.99",
+     "0.445",
+     "21.36",
+     "9.0"
+    ],
+    [
+     "0.64",
+     "53.5",
+     "3.56",
+     "47.99",
+     "0.482",
+     "23.13",
+     "15.1"
+    ],
+    [
+     "1.16",
+     "53.3",
+     "6.48",
+     "47.99",
+     "0.551",
+     "26.47",
+     "23.9"
+    ],
+    [
+     "1.93",
+     "53.1",
+     "10.76",
+     "47.98",
+     "0.653",
+     "31.38",
+     "33.7"
+    ],
+    [
+     "2.94",
+     "52.9",
+     "16.31",
+     "47.98",
+     "0.777",
+     "37.31",
+     "43.1"
+    ],
+    [
+     "4.17",
+     "52.7",
+     "23.02",
+     "47.98",
+     "0.917",
+     "43.98",
+     "51.8"
+    ],
+    [
+     "5.57",
+     "52.5",
+     "30.64",
+     "47.97",
+     "1.074",
+     "51.55",
+     "59.1"
+    ],
+    [
+     "7.11",
+     "52.5",
+     "39.04",
+     "47.96",
+     "1.256",
+     "60.26",
+     "64.5"
+    ],
+    [
+     "8.76",
+     "52.3",
+     "47.99",
+     "47.95",
+     "1.452",
+     "69.61",
+     "68.7"
+    ],
+    [
+     "10.49",
+     "52.2",
+     "57.35",
+     "47.95",
+     "1.658",
+     "79.49",
+     "72.0"
+    ],
+    [
+     "12.30",
+     "52.1",
+     "67.05",
+     "47.94",
+     "1.873",
+     "89.79",
+     "74.6"
+    ],
+    [
+     "14.14",
+     "52.0",
+     "76.94",
+     "47.93",
+     "2.095",
+     "100.41",
+     "76.6"
+    ],
+    [
+     "16.02",
+     "51.9",
+     "87.00",
+     "47.92",
+     "2.332",
+     "111.76",
+     "77.8"
+    ],
+    [
+     "17.93",
+     "51.8",
+     "97.25",
+     "47.91",
+     "2.568",
+     "123.04",
+     "79.0"
+    ],
+    [
+     "19.87",
+     "51.7",
+     "107.58",
+     "47.91",
+     "2.806",
+     "134.42",
+     "80.0"
+    ],
+    [
+     "21.88",
+     "51.6",
+     "118.31",
+     "47.90",
+     "3.056",
+     "146.36",
+     "80.8"
+    ],
+    [
+     "23.93",
+     "51.6",
+     "129.20",
+     "47.89",
+     "3.310",
+     "158.51",
+     "81.5"
+    ],
+    [
+     "25.94",
+     "51.4",
+     "139.67",
+     "47.88",
+     "3.571",
+     "170.99",
+     "81.7"
+    ],
+    [
+     "27.98",
+     "51.3",
+     "150.36",
+     "47.87",
+     "3.829",
+     "183.31",
+     "82.0"
+    ],
+    [
+     "29.99",
+     "51.2",
+     "160.88",
+     "47.86",
+     "4.081",
+     "195.35",
+     "82.3"
+    ],
+    [
+     "32.00",
+     "51.1",
+     "171.27",
+     "47.85",
+     "4.337",
+     "207.57",
+     "82.5"
+    ],
+    [
+     "34.02",
+     "51.0",
+     "181.65",
+     "47.85",
+     "4.601",
+     "220.13",
+     "82.5"
+    ],
+    [
+     "36.00",
+     "50.9",
+     "191.93",
+     "47.83",
+     "4.864",
+     "232.71",
+     "82.5"
+    ],
+    [
+     "37.93",
+     "50.8",
+     "201.86",
+     "47.83",
+     "5.116",
+     "244.71",
+     "82.5"
+    ],
+    [
+     "39.84",
+     "50.7",
+     "211.61",
+     "47.82",
+     "5.361",
+     "256.41",
+     "82.5"
+    ],
+    [
+     "41.76",
+     "50.6",
+     "221.23",
+     "47.81",
+     "5.612",
+     "268.35",
+     "82.4"
+    ],
+    [
+     "43.61",
+     "50.5",
+     "230.40",
+     "47.80",
+     "5.865",
+     "280.36",
+     "82.2"
+    ],
+    [
+     "45.40",
+     "50.3",
+     "239.29",
+     "47.79",
+     "6.107",
+     "291.90",
+     "82.0"
+    ],
+    [
+     "47.12",
+     "50.2",
+     "247.80",
+     "47.79",
+     "6.333",
+     "302.66",
+     "81.9"
+    ],
+    [
+     "48.76",
+     "50.1",
+     "255.88",
+     "47.78",
+     "6.549",
+     "312.94",
+     "81.8"
+    ],
+    [
+     "50.39",
+     "50.1",
+     "264.38",
+     "47.77",
+     "6.759",
+     "322.89",
+     "81.9"
+    ]
+   ]
+  },
+  {
+   "title": "Motor Characteristic Curve summary",
+   "rows": [
+    [
+     "(Project)",
+     "T(N.m)",
+     "N(r/min)",
+     "Pout(W)",
+     "U(V)",
+     "I(A)",
+     "Pin(W)",
+     "Eff(%)"
+    ],
+    [
+     "(No_Load)",
+     "0.24",
+     "53.6",
+     "1.34",
+     "47.99",
+     "0.433",
+     "20.77",
+     "6.5"
+    ],
+    [
+     "(Max_Eff)",
+     "33.35",
+     "51.0",
+     "178.19",
+     "47.85",
+     "4.512",
+     "215.90",
+     "82.5"
+    ],
+    [
+     "(Max_Pout)",
+     "50.39",
+     "50.1",
+     "264.38",
+     "47.77",
+     "6.759",
+     "322.89",
+     "81.9"
+    ],
+    [
+     "(Max_Torque)",
+     "50.39",
+     "50.1",
+     "264.38",
+     "47.77",
+     "6.759",
+     "322.89",
+     "81.9"
+    ],
+    [
+     "(The End)",
+     "50.39",
+     "50.1",
+     "264.38",
+     "47.77",
+     "6.759",
+     "322.89",
+     "81.9"
+    ]
+   ]
+  }
+ ],
+ "drawing": {
+  "views": {
+   "topLeft": "rear face (Ø71 rear boss with connector cut-out)",
+   "topRight": "side elevation, output on the LEFT, rear Ø71 boss on the right",
+   "bottomLeft": "output flange detail (bolt pattern, pin hole, slot)",
+   "bottomRight": "front/output face, marked 'B'"
+  },
+  "annotations": [
+   {
+    "text": "Ø71",
+    "view": "rear",
+    "meaning": "rear boss diameter (diameter leader across inner circle)"
+   },
+   {
+    "text": "10×M4 ↓3 PCD Ø106",
+    "view": "rear",
+    "meaning": "10 rear mounting threads M4, 3 mm deep, on PCD Ø106"
+   },
+   {
+    "text": "74",
+    "view": "side",
+    "meaning": "overall axial length, output face to end of rear boss"
+   },
+   {
+    "text": "(2.50)",
+    "view": "side",
+    "meaning": "reference dimension: output-side protrusion from the housing front face to the output face"
+   },
+   {
+    "text": "59",
+    "view": "side",
+    "meaning": "axial length of the Ø122 housing (front face to rear face, excl. rear boss)"
+   },
+   {
+    "text": "12.50",
+    "view": "side",
+    "meaning": "axial length of the rear Ø71 boss"
+   },
+   {
+    "text": "0.50",
+    "view": "side",
+    "meaning": "small axial step at the output face (see uncertain)"
+   },
+   {
+    "text": "Ø76",
+    "view": "side",
+    "meaning": "output-side boss / bearing housing diameter (no tolerance printed)"
+   },
+   {
+    "text": "Ø48",
+    "view": "side",
+    "meaning": "output flange diameter (no tolerance printed)"
+   },
+   {
+    "text": "Ø122",
+    "view": "side",
+    "meaning": "overall housing outer diameter"
+   },
+   {
+    "text": "23.50",
+    "view": "output detail",
+    "meaning": "centre distance between the slot (2-R H7) and the Ø5H7 pin hole"
+   },
+   {
+    "text": "1",
+    "view": "output detail",
+    "meaning": "slot elongation (offset between the two radius centres of the 2-R H7 slot)"
+   },
+   {
+    "text": "2-R H7 ↓8",
+    "view": "output detail",
+    "meaning": "slotted locating hole made from 2 radii, H7 fit, 8 mm deep"
+   },
+   {
+    "text": "5",
+    "view": "output detail",
+    "meaning": "slot width (5, H7)"
+   },
+   {
+    "text": "Ø5H7 ↓8",
+    "view": "output detail",
+    "meaning": "round locating pin hole Ø5 H7, 8 mm deep"
+   },
+   {
+    "text": "6×M5 ↓7.5 PCD Ø36",
+    "view": "output detail",
+    "meaning": "6 output flange threads M5, 7.5 mm deep, on PCD Ø36 (60° pitch, two on the vertical centreline)"
+   },
+   {
+    "text": "10×M4 ↓4.5 PCD Ø106",
+    "view": "front",
+    "meaning": "10 front housing threads M4, 4.5 mm deep, on PCD Ø106"
+   }
+  ],
+  "derived": {
+   "maxDiameterMm": 122,
+   "maxDiameterNote": "Ø122 housing (side view).",
+   "axialLengthMm": 74,
+   "axialLengthNote": "74 overall = (2.50) output protrusion + 59 housing + 12.50 rear Ø71 boss. The 0.50 step sits inside the 2.50.",
+   "outputFlange": {
+    "pcdMm": 36,
+    "holes": "6×M5 ↓7.5",
+    "pilotDiameterMm": 48,
+    "pilotTolerance": null,
+    "pilotProtrusionMm": 2.5,
+    "locating": "Ø5H7 ↓8 round hole + 2-R H7 ↓8 slot (5 wide, 1 elongation), 23.50 apart"
+   },
+   "frontHousingMount": {
+    "pcdMm": 106,
+    "holes": "10×M4 ↓4.5",
+    "stepDiameterMm": 76
+   },
+   "rearMount": {
+    "pcdMm": 106,
+    "holes": "10×M4 ↓3",
+    "bossDiameterMm": 71,
+    "bossLengthMm": 12.5
+   },
+   "throughHoleMm": null,
+   "throughHoleNote": "No through hole annotated; the rear view shows a closed Ø71 boss with a connector cut-out."
+  }
+ },
+ "uncertain": [
+  {
+   "field": "fullName",
+   "reading": "two variants, -R-N and -C-N",
+   "why": "The sheet lists two part numbers. They differ only in the R/C letter, probably RS485 vs CAN. Both are kept in 'variants'."
+  },
+  {
+   "field": "0.50 / (2.50) on the side view",
+   "reading": "0.50 is a small step inside the (2.50) reference protrusion at the output face",
+   "why": "At V3 resolution, 0.5 mm is about 1 px. It is unclear which face (Ø48 or Ø76) stands 0.5 proud. The overall 74 is unaffected."
+  },
+  {
+   "field": "derived.outputFlange.pilotDiameterMm",
+   "reading": "48",
+   "why": "V3 drawing gives Ø48 and Ø76 without tolerances. Ø48 is taken as the rotating output flange and Ø76 as the stationary bearing boss; this is inferred, not stated."
+  },
+  {
+   "field": "otherTables[2] U(V) rows T=29.99 and 7.11",
+   "reading": "47.86 and 47.96",
+   "why": "The embedded curve image is low resolution, so 6 vs 8 is hard to tell. Pin/I gives about 47.87 and 47.98."
+  },
+  {
+   "field": "otherTables[3] (Max_Eff) row",
+   "reading": "33.35 / 51.0 / 178.19 / 47.85 / 4.512 / 215.90 / 82.5",
+   "why": "Read clearly, but no data-table row matches it (the nearest is 34.02 N.m). Transcribed verbatim."
+  },
+  {
+   "field": "drawing marker 'B'",
+   "reading": "letter B next to the output flange in the front view",
+   "why": "No section or detail callout for 'B' appears on the sheet. Its meaning is unknown."
+  },
+  {
+   "field": "view orientation",
+   "reading": "top-left = rear, bottom-right = front",
+   "why": "Views are not labelled. This is inferred from the Ø71 rear boss and connector (top-left) and the output flange (bottom-right)."
+  }
+ ],
+ "specImage": "https://static.wixstatic.com/media/cab28a_11c0665d415b4a68be8ea13cae44b5f0~mv2.jpg"
+}

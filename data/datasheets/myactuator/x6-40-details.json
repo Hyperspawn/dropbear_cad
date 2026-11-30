@@ -1,0 +1,670 @@
+{
+ "slug": "x6-40-details",
+ "pageTitle": "V2-X6-40 Details",
+ "fullName": "RMD-X6-P36-40-R-N / RMD-X6-P36-40-C-N",
+ "shortName": "X6-40",
+ "version": "V2",
+ "brake": "N (without brake)",
+ "comms": "CAN BUS and RS485 (CAN:1M/RS485:115200/500K/1M/2.5M)",
+ "params": [
+  {
+   "label": "Gear ratio",
+   "unit": "",
+   "value": "36"
+  },
+  {
+   "label": "Input Voltage",
+   "unit": "V",
+   "value": "48"
+  },
+  {
+   "label": "Rated Speed",
+   "unit": "RPM",
+   "value": "90"
+  },
+  {
+   "label": "Rated Torque",
+   "unit": "N.m",
+   "value": "18"
+  },
+  {
+   "label": "Rated Power",
+   "unit": "W",
+   "value": "170"
+  },
+  {
+   "label": "Rated Current",
+   "unit": "A",
+   "value": "5.2"
+  },
+  {
+   "label": "Peak Torque",
+   "unit": "N.m",
+   "value": "40"
+  },
+  {
+   "label": "Peak Current",
+   "unit": "A",
+   "value": "10.5"
+  },
+  {
+   "label": "Efficiency",
+   "unit": "%",
+   "value": "70"
+  },
+  {
+   "label": "Pole Pair",
+   "unit": "—",
+   "value": "14"
+  },
+  {
+   "label": "Anti-Force Torque",
+   "unit": "N.m",
+   "value": "0.91"
+  },
+  {
+   "label": "Backlash",
+   "unit": "Arcmin",
+   "value": "15"
+  },
+  {
+   "label": "Axial Payload",
+   "unit": "N",
+   "value": "775"
+  },
+  {
+   "label": "Radial Payload",
+   "unit": "N",
+   "value": "1250"
+  },
+  {
+   "label": "Inertia",
+   "unit": "Kg.cm²",
+   "value": "28.8"
+  },
+  {
+   "label": "Encoder Type",
+   "unit": "bit",
+   "value": "18"
+  },
+  {
+   "label": "Communication",
+   "unit": "—",
+   "value": "CAN:1M/RS485:115200/500K/1M/2.5M"
+  },
+  {
+   "label": "Weight",
+   "unit": "kg",
+   "value": "0.59"
+  }
+ ],
+ "notes": [
+  "* 1. The standard motor doesn't support brake, support customization.",
+  "* 2. The standard motor doesn't support IP54, support customization.",
+  "* 3. The standard motor support CAN BUS and RS485.",
+  "* Rated torque test method: When the ambient temperature is 24 degrees Celsius (no other heat dissipation methods), the test is performed at the rated speed. The motor torque reaches temperature balance under the condition of a temperature rise of 60 degrees Celsius, and the long-term working point is the rated torque value of the motor."
+ ],
+ "stall": [],
+ "otherTables": [
+  {
+   "title": "PRODUCT NUMBER (Single Encoder)",
+   "rows": [
+    [
+     "Actuator Full Name",
+     "Product Code",
+     "With brake/Without Brake"
+    ],
+    [
+     "RMD-X6-P36-40-R-N",
+     "1102050360230100",
+     "N (without brake)"
+    ],
+    [
+     "RMD-X6-P36-40-C-N",
+     "1102050360130100",
+     "N (without brake)"
+    ]
+   ]
+  },
+  {
+   "title": "MOTOR CHARACTERISTIC CURVE - summary points",
+   "rows": [
+    [
+     "(Project)",
+     "T(N.m)",
+     "N(r/min)",
+     "Pout(W)",
+     "U(V)",
+     "I(A)",
+     "Pin(W)",
+     "Eff(%)"
+    ],
+    [
+     "(No_Load)",
+     "0.01",
+     "109.9",
+     "0.13",
+     "48.02",
+     "0.691",
+     "33.19",
+     "0.4"
+    ],
+    [
+     "(Max_Eff)",
+     "12.34",
+     "94.8",
+     "122.03",
+     "47.92",
+     "3.469",
+     "166.22",
+     "73.4"
+    ],
+    [
+     "(Max_Pout)",
+     "30.37",
+     "74.4",
+     "236.63",
+     "47.74",
+     "8.308",
+     "396.67",
+     "59.7"
+    ],
+    [
+     "(Max_Torque)",
+     "30.37",
+     "74.4",
+     "236.63",
+     "47.74",
+     "8.308",
+     "396.67",
+     "59.7"
+    ],
+    [
+     "(The End)",
+     "30.37",
+     "74.4",
+     "236.63",
+     "47.74",
+     "8.308",
+     "396.67",
+     "59.7"
+    ]
+   ]
+  },
+  {
+   "title": "MOTOR CHARACTERISTIC CURVE - data points (48 V test)",
+   "rows": [
+    [
+     "T(N.m)",
+     "N(r/min)",
+     "Pout(W)",
+     "U(V)",
+     "I(A)",
+     "Pin(W)",
+     "Eff(%)"
+    ],
+    [
+     "0.01",
+     "109.9",
+     "0.13",
+     "48.02",
+     "0.691",
+     "33.19",
+     "0.4"
+    ],
+    [
+     "0.06",
+     "109.9",
+     "0.69",
+     "48.02",
+     "0.699",
+     "33.57",
+     "2.0"
+    ],
+    [
+     "0.14",
+     "109.8",
+     "1.57",
+     "48.02",
+     "0.712",
+     "34.18",
+     "4.3"
+    ],
+    [
+     "0.26",
+     "109.8",
+     "3.02",
+     "48.02",
+     "0.733",
+     "35.23",
+     "7.9"
+    ],
+    [
+     "0.46",
+     "109.6",
+     "5.23",
+     "48.02",
+     "0.769",
+     "36.94",
+     "12.9"
+    ],
+    [
+     "0.73",
+     "109.4",
+     "8.29",
+     "48.02",
+     "0.822",
+     "39.49",
+     "19.2"
+    ],
+    [
+     "1.07",
+     "109.2",
+     "12.21",
+     "48.01",
+     "0.896",
+     "43.05",
+     "26.1"
+    ],
+    [
+     "1.49",
+     "108.9",
+     "16.89",
+     "48.01",
+     "0.993",
+     "47.67",
+     "33.0"
+    ],
+    [
+     "1.96",
+     "108.6",
+     "22.21",
+     "48.01",
+     "1.110",
+     "53.27",
+     "39.5"
+    ],
+    [
+     "2.48",
+     "108.2",
+     "28.06",
+     "48.00",
+     "1.241",
+     "59.57",
+     "45.2"
+    ],
+    [
+     "3.06",
+     "107.8",
+     "34.41",
+     "48.00",
+     "1.381",
+     "66.30",
+     "50.3"
+    ],
+    [
+     "3.68",
+     "107.3",
+     "41.24",
+     "47.99",
+     "1.527",
+     "73.29",
+     "54.9"
+    ],
+    [
+     "4.36",
+     "106.7",
+     "48.56",
+     "47.99",
+     "1.679",
+     "80.59",
+     "59.1"
+    ],
+    [
+     "5.09",
+     "106.0",
+     "56.30",
+     "47.98",
+     "1.841",
+     "88.34",
+     "62.7"
+    ],
+    [
+     "5.88",
+     "105.1",
+     "64.38",
+     "47.97",
+     "2.015",
+     "96.66",
+     "65.8"
+    ],
+    [
+     "6.71",
+     "103.9",
+     "72.66",
+     "47.97",
+     "2.199",
+     "105.51",
+     "68.3"
+    ],
+    [
+     "7.58",
+     "102.6",
+     "81.02",
+     "47.96",
+     "2.393",
+     "114.79",
+     "70.1"
+    ],
+    [
+     "8.49",
+     "101.1",
+     "89.36",
+     "47.95",
+     "2.594",
+     "124.42",
+     "71.5"
+    ],
+    [
+     "9.42",
+     "99.5",
+     "97.64",
+     "47.95",
+     "2.803",
+     "134.39",
+     "72.5"
+    ],
+    [
+     "10.38",
+     "97.9",
+     "105.84",
+     "47.94",
+     "3.018",
+     "144.69",
+     "73.1"
+    ],
+    [
+     "11.35",
+     "96.3",
+     "113.97",
+     "47.93",
+     "3.240",
+     "155.30",
+     "73.4"
+    ],
+    [
+     "12.34",
+     "94.8",
+     "122.03",
+     "47.92",
+     "3.469",
+     "166.22",
+     "73.4"
+    ],
+    [
+     "13.35",
+     "93.4",
+     "130.00",
+     "47.91",
+     "3.704",
+     "177.48",
+     "73.3"
+    ],
+    [
+     "14.37",
+     "92.0",
+     "137.86",
+     "47.90",
+     "3.948",
+     "189.12",
+     "73.0"
+    ],
+    [
+     "15.40",
+     "90.6",
+     "145.62",
+     "47.89",
+     "4.201",
+     "201.21",
+     "72.5"
+    ],
+    [
+     "16.46",
+     "89.2",
+     "153.29",
+     "47.88",
+     "4.464",
+     "213.73",
+     "71.9"
+    ],
+    [
+     "17.54",
+     "87.9",
+     "160.86",
+     "47.87",
+     "4.735",
+     "226.66",
+     "71.1"
+    ],
+    [
+     "18.64",
+     "86.5",
+     "168.35",
+     "47.86",
+     "5.013",
+     "239.93",
+     "70.3"
+    ],
+    [
+     "19.75",
+     "85.2",
+     "175.72",
+     "47.85",
+     "5.299",
+     "253.55",
+     "69.5"
+    ],
+    [
+     "20.88",
+     "83.9",
+     "182.97",
+     "47.84",
+     "5.592",
+     "267.55",
+     "68.6"
+    ],
+    [
+     "22.02",
+     "82.7",
+     "190.08",
+     "47.83",
+     "5.896",
+     "281.99",
+     "67.6"
+    ],
+    [
+     "23.17",
+     "81.4",
+     "197.06",
+     "47.82",
+     "6.209",
+     "296.91",
+     "66.6"
+    ],
+    [
+     "24.33",
+     "80.2",
+     "203.93",
+     "47.81",
+     "6.533",
+     "312.35",
+     "65.5"
+    ],
+    [
+     "25.51",
+     "79.0",
+     "210.68",
+     "47.79",
+     "6.869",
+     "328.30",
+     "64.4"
+    ],
+    [
+     "30.37",
+     "74.4",
+     "236.63",
+     "47.74",
+     "8.308",
+     "396.67",
+     "59.7"
+    ]
+   ]
+  }
+ ],
+ "drawing": {
+  "annotations": [
+   {
+    "text": "Ø60",
+    "view": "rear end (top-left)",
+    "meaning": "rear boss outer diameter (boss carries the connector notch)"
+   },
+   {
+    "text": "6×M3↓3",
+    "view": "rear end (top-left)",
+    "meaning": "6 tapped M3 holes, 3 mm deep, on the rear housing face"
+   },
+   {
+    "text": "PCD Ø68",
+    "view": "rear end (top-left)",
+    "meaning": "pitch circle of the 6×M3↓3 rear holes"
+   },
+   {
+    "text": "60.50",
+    "view": "side",
+    "meaning": "overall axial length, from tips of the protruding output pins to the rear boss face"
+   },
+   {
+    "text": "(18.50)",
+    "view": "side",
+    "meaning": "reference dim: output pin tips to output-side face of the Ø76 housing"
+   },
+   {
+    "text": "30",
+    "view": "side",
+    "meaning": "axial length of the Ø76 housing body"
+   },
+   {
+    "text": "12",
+    "view": "side",
+    "meaning": "axial length of the rear boss (rear Ø60 boss)"
+   },
+   {
+    "text": "3",
+    "view": "side",
+    "meaning": "output pin tips to the face of the output-side Ø60 boss"
+   },
+   {
+    "text": "2.50",
+    "view": "side",
+    "meaning": "output pin tips to the Ø42 output flange face (pin protrusion)"
+   },
+   {
+    "text": "Ø60",
+    "view": "side",
+    "meaning": "output-side boss (gearbox) outer diameter"
+   },
+   {
+    "text": "Ø42",
+    "view": "side",
+    "meaning": "output flange diameter"
+   },
+   {
+    "text": "Ø76",
+    "view": "side",
+    "meaning": "housing outer diameter (max)"
+   },
+   {
+    "text": "3×Ø4",
+    "view": "output flange detail (bottom-left)",
+    "meaning": "3 Ø4 locating features (shown protruding as pins in side view)"
+   },
+   {
+    "text": "PCD Ø28.5",
+    "view": "output flange detail (bottom-left)",
+    "meaning": "pitch circle of the 3×Ø4 locating pins"
+   },
+   {
+    "text": "3×M4↓4",
+    "view": "output flange detail (bottom-left)",
+    "meaning": "3 tapped M4 holes, 4 mm deep, in the output flange"
+   },
+   {
+    "text": "PCD30",
+    "view": "output flange detail (bottom-left)",
+    "meaning": "pitch circle of the 3×M4↓4 output flange holes"
+   },
+   {
+    "text": "8×M3↓5.50",
+    "view": "output end (bottom-right)",
+    "meaning": "8 tapped M3 holes, 5.5 mm deep, on the output-side face of the Ø76 housing"
+   },
+   {
+    "text": "PCD Ø68",
+    "view": "output end (bottom-right)",
+    "meaning": "pitch circle of the 8×M3↓5.50 output-side housing holes"
+   }
+  ],
+  "derived": {
+   "maxDiameterMm": 76,
+   "axialLengthMm": 60.5,
+   "axialLengthNote": "60.50 = (18.50) output side + 30 housing + 12 rear boss. The 60.50 is measured from the tips of the 3×Ø4 output pins, which protrude 2.50 beyond the Ø42 flange face; flange face is 0.5 proud of the output-side Ø60 boss face (3 - 2.5). Body length without pins = 58.0 (derived, not printed).",
+   "outputFlange": {
+    "pcdMm": 30,
+    "holes": "3×M4↓4",
+    "pilotDiameterMm": 42,
+    "locating": "3×Ø4 pins on PCD Ø28.5, protruding 2.50 from the flange face",
+    "note": "Output flange Ø42 sits on an Ø60 output-side boss; output-side face of the Ø76 housing carries 8×M3↓5.50 on PCD Ø68."
+   },
+   "outputSideHousingMount": {
+    "pcdMm": 68,
+    "holes": "8×M3↓5.50"
+   },
+   "rearMount": {
+    "pcdMm": 68,
+    "holes": "6×M3↓3",
+    "bossDiameterMm": 60,
+    "bossLengthMm": 12
+   },
+   "throughHoleMm": null,
+   "throughHoleNote": "A small central bore is drawn in the output flange but it is not dimensioned; no through-hole spec on this sheet."
+  }
+ },
+ "uncertain": [
+  {
+   "field": "3×Ø4 features",
+   "reading": "3×Ø4 PCD Ø28.5",
+   "why": "Callout gives no depth/fit. Side view shows small rectangles protruding 2.5 mm from the Ø42 face at heights matching PCD 28.5, so they are interpreted as protruding dowel pins; the sheet does not label them as pins."
+  },
+  {
+   "field": "side view 3 / 2.50",
+   "reading": "3 and 2.50 from leftmost (pin-tip) line",
+   "why": "At 1200 px the two extension lines are ~2 px apart; interpretation that 2.50 ends at the Ø42 flange face and 3 ends at the Ø60 boss face is from zoomed line positions."
+  },
+  {
+   "field": "rear boss diameter in side view",
+   "reading": "approx Ø60 (undimensioned in side view)",
+   "why": "Ø60 is dimensioned on the rear end view; the side-view Ø60 dimension is drawn on the output-side boss. Both bosses scale to ~Ø60."
+  },
+  {
+   "field": "fullName",
+   "reading": "RMD-X6-P36-40-R-N / RMD-X6-P36-40-C-N",
+   "why": "Sheet lists two full names (R and C suffix variants)."
+  },
+  {
+   "field": "drawing view orientation",
+   "reading": "top-left = rear, bottom-right = output end, bottom-left = enlarged output flange detail",
+   "why": "Views are unlabeled; inferred from features and scale."
+  }
+ ],
+ "specImage": "https://static.wixstatic.com/media/cab28a_100e949de2dd410c8e40087a4c9df1e2~mv2.jpg"
+}

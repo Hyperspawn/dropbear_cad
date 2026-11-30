@@ -1,0 +1,800 @@
+{
+ "parts": 92,
+ "designed_contacts": 0,
+ "step": 2,
+ "motions": {
+  "arm_circles": {
+   "frames": 148,
+   "pair_hits": 247,
+   "s": 70.5
+  },
+  "celebrate": {
+   "frames": 119,
+   "pair_hits": 213,
+   "s": 57.0
+  },
+  "cheer": {
+   "frames": 119,
+   "pair_hits": 118,
+   "s": 52.1
+  },
+  "dance_step": {
+   "frames": 178,
+   "pair_hits": 28,
+   "s": 78.3
+  },
+  "disco": {
+   "frames": 148,
+   "pair_hits": 0,
+   "s": 72.7
+  },
+  "jump": {
+   "frames": 106,
+   "pair_hits": 0,
+   "s": 57.3
+  },
+  "jumping_jacks": {
+   "frames": 148,
+   "pair_hits": 0,
+   "s": 79.3
+  },
+  "kick": {
+   "frames": 118,
+   "pair_hits": 163,
+   "s": 53.1
+  },
+  "lunge": {
+   "frames": 148,
+   "pair_hits": 127,
+   "s": 65.5
+  },
+  "one_leg": {
+   "frames": 216,
+   "pair_hits": 747,
+   "s": 102.7
+  },
+  "pick_up": {
+   "frames": 226,
+   "pair_hits": 812,
+   "s": 104.3
+  },
+  "side_jump": {
+   "frames": 109,
+   "pair_hits": 473,
+   "s": 54.7
+  },
+  "squat": {
+   "frames": 183,
+   "pair_hits": 891,
+   "s": 80.8
+  },
+  "stand": {
+   "frames": 251,
+   "pair_hits": 500,
+   "s": 113.1
+  },
+  "walk": {
+   "frames": 178,
+   "pair_hits": 51,
+   "s": 84.1
+  },
+  "walk_brisk": {
+   "frames": 178,
+   "pair_hits": 354,
+   "s": 79.4
+  },
+  "walker": {
+   "frames": 501,
+   "pair_hits": 1472,
+   "s": 233.9
+  }
+ },
+ "pairs": [
+  {
+   "a": "RL_basis_left_1/basis_left_1",
+   "b": "RL_skateboard_bearing_left_2/skateboard_bearing_left_2",
+   "frames": 1759,
+   "motions": {
+    "arm_circles": 148,
+    "celebrate": 119,
+    "cheer": 118,
+    "dance_step": 23,
+    "one_leg": 216,
+    "pick_up": 226,
+    "side_jump": 109,
+    "squat": 182,
+    "stand": 251,
+    "walk_brisk": 178,
+    "walker": 189
+   },
+   "new_hw": false,
+   "hand": false,
+   "worst": {
+    "motion": "walker",
+    "frame": 880,
+    "overlap_mm3": 8.61
+   }
+  },
+  {
+   "a": "LL_basis_left_1/basis_left_1",
+   "b": "LL_skateboard_bearing_left_2/skateboard_bearing_left_2",
+   "frames": 1412,
+   "motions": {
+    "kick": 77,
+    "lunge": 94,
+    "one_leg": 216,
+    "pick_up": 226,
+    "side_jump": 109,
+    "squat": 183,
+    "walk": 48,
+    "walker": 459
+   },
+   "new_hw": false,
+   "hand": false,
+   "worst": {
+    "motion": "walker",
+    "frame": 466,
+    "overlap_mm3": 7.65
+   }
+  },
+  {
+   "a": "RL_210mm_tie_rod_v1_1/rightleg_210mm_tie_rod_v1_1",
+   "b": "RL_skateboard_bearing_left_2/heel_topleft_1",
+   "frames": 854,
+   "motions": {
+    "arm_circles": 22,
+    "celebrate": 28,
+    "dance_step": 5,
+    "one_leg": 124,
+    "pick_up": 207,
+    "side_jump": 71,
+    "squat": 108,
+    "stand": 66,
+    "walk_brisk": 52,
+    "walker": 171
+   },
+   "new_hw": false,
+   "hand": false,
+   "worst": {
+    "motion": "walker",
+    "frame": 886,
+    "overlap_mm3": 201.38
+   }
+  },
+  {
+   "a": "RL_290mm_tie_rod_v1_1/rightleg_290mm_tie_rod_v1_1",
+   "b": "RL_skateboard_bearing_left_2/heel_top_MIRleft_1",
+   "frames": 757,
+   "motions": {
+    "arm_circles": 77,
+    "celebrate": 66,
+    "one_leg": 2,
+    "pick_up": 19,
+    "side_jump": 64,
+    "squat": 127,
+    "stand": 180,
+    "walk_brisk": 124,
+    "walker": 98
+   },
+   "new_hw": false,
+   "hand": false,
+   "worst": {
+    "motion": "squat",
+    "frame": 344,
+    "overlap_mm3": 18.72
+   }
+  },
+  {
+   "a": "LL_290mm_tie_rod_v1_1/leftleg_290mm_tie_rod_v1_1",
+   "b": "LL_skateboard_bearing_left_2/heel_top_MIRleft_1",
+   "frames": 733,
+   "motions": {
+    "kick": 73,
+    "one_leg": 73,
+    "pick_up": 134,
+    "side_jump": 68,
+    "squat": 170,
+    "stand": 3,
+    "walker": 212
+   },
+   "new_hw": false,
+   "hand": false,
+   "worst": {
+    "motion": "squat",
+    "frame": 262,
+    "overlap_mm3": 51.82
+   }
+  },
+  {
+   "a": "LL_210mm_tie_rod_v1_1/leftleg_210mm_tie_rod_v1_1",
+   "b": "LL_skateboard_bearing_left_2/heel_topleft_1",
+   "frames": 627,
+   "motions": {
+    "kick": 13,
+    "lunge": 33,
+    "one_leg": 116,
+    "side_jump": 52,
+    "squat": 121,
+    "walk": 3,
+    "walker": 289
+   },
+   "new_hw": false,
+   "hand": false,
+   "worst": {
+    "motion": "walker",
+    "frame": 660,
+    "overlap_mm3": 114.24
+   }
+  },
+  {
+   "a": "LL_skateboard_bearing_left_2/toes_rotor_1",
+   "b": "RL_290mm_tie_rod_v1_1/rightleg_290mm_tie_rod_v1_1",
+   "frames": 4,
+   "motions": {
+    "walker": 4
+   },
+   "new_hw": false,
+   "hand": false,
+   "worst": {
+    "motion": "walker",
+    "frame": 654,
+    "overlap_mm3": 2874.24
+   }
+  },
+  {
+   "a": "LL_skateboard_bearing_left_2/foot_top_1",
+   "b": "RL_290mm_tie_rod_v1_1/rightleg_290mm_tie_rod_v1_1",
+   "frames": 3,
+   "motions": {
+    "walker": 3
+   },
+   "new_hw": false,
+   "hand": false,
+   "worst": {
+    "motion": "walker",
+    "frame": 654,
+    "overlap_mm3": 1076.73
+   }
+  },
+  {
+   "a": "LL_skateboard_bearing_left_2/toes_1",
+   "b": "RL_basis_left_1/basis_left_1",
+   "frames": 3,
+   "motions": {
+    "walker": 3
+   },
+   "new_hw": false,
+   "hand": false,
+   "worst": {
+    "motion": "walker",
+    "frame": 654,
+    "overlap_mm3": 5584.92
+   }
+  },
+  {
+   "a": "LL_skateboard_bearing_left_2/tie_rod_ankle_brackket_left_1",
+   "b": "RL_skateboard_bearing_left_2/heel_bracketleft_1",
+   "frames": 2,
+   "motions": {
+    "walker": 2
+   },
+   "new_hw": false,
+   "hand": false,
+   "worst": {
+    "motion": "walker",
+    "frame": 652,
+    "overlap_mm3": 16623.98
+   }
+  },
+  {
+   "a": "LL_skateboard_bearing_left_2/tie_rod_ankle_brackket_left_1",
+   "b": "RL_skateboard_bearing_left_2/heel_top_MIRleft_1",
+   "frames": 2,
+   "motions": {
+    "walker": 2
+   },
+   "new_hw": false,
+   "hand": false,
+   "worst": {
+    "motion": "walker",
+    "frame": 652,
+    "overlap_mm3": 7522.02
+   }
+  },
+  {
+   "a": "LL_skateboard_bearing_left_2/foot_top_1",
+   "b": "RL_basis_left_1/basis_left_1",
+   "frames": 2,
+   "motions": {
+    "walker": 2
+   },
+   "new_hw": false,
+   "hand": false,
+   "worst": {
+    "motion": "walker",
+    "frame": 652,
+    "overlap_mm3": 62.48
+   }
+  },
+  {
+   "a": "LL_skateboard_bearing_left_2/toes_rotor_1",
+   "b": "RL_skateboard_bearing_left_2/heel_top_MIRleft_1",
+   "frames": 2,
+   "motions": {
+    "walker": 2
+   },
+   "new_hw": false,
+   "hand": false,
+   "worst": {
+    "motion": "walker",
+    "frame": 654,
+    "overlap_mm3": 4690.84
+   }
+  },
+  {
+   "a": "LL_skateboard_bearing_left_2/toes_1",
+   "b": "RL_skateboard_bearing_left_2/heel_bracket_left_1",
+   "frames": 2,
+   "motions": {
+    "walker": 2
+   },
+   "new_hw": false,
+   "hand": false,
+   "worst": {
+    "motion": "walker",
+    "frame": 652,
+    "overlap_mm3": 4912.29
+   }
+  },
+  {
+   "a": "LL_skateboard_bearing_left_2/tie_rod_ankle_brackket_left_1",
+   "b": "RL_skateboard_bearing_left_2/new_heel_opposing_1",
+   "frames": 2,
+   "motions": {
+    "walker": 2
+   },
+   "new_hw": false,
+   "hand": false,
+   "worst": {
+    "motion": "walker",
+    "frame": 652,
+    "overlap_mm3": 6783.0
+   }
+  },
+  {
+   "a": "LL_skateboard_bearing_left_2/toes_1",
+   "b": "RL_skateboard_bearing_left_2/rightleg_2020_150mm__6__2",
+   "frames": 2,
+   "motions": {
+    "walker": 2
+   },
+   "new_hw": false,
+   "hand": false,
+   "worst": {
+    "motion": "walker",
+    "frame": 652,
+    "overlap_mm3": 3492.3
+   }
+  },
+  {
+   "a": "LL_skateboard_bearing_left_2/toes_1",
+   "b": "RL_skateboard_bearing_left_2/tie_rod_ankle_brackket_left_1",
+   "frames": 2,
+   "motions": {
+    "walker": 2
+   },
+   "new_hw": false,
+   "hand": false,
+   "worst": {
+    "motion": "walker",
+    "frame": 652,
+    "overlap_mm3": 5880.15
+   }
+  },
+  {
+   "a": "LL_skateboard_bearing_left_2/tie_rod_ankle_brackket_left_1",
+   "b": "RL_290mm_tie_rod_v1_1/rightleg_290mm_tie_rod_v1_1",
+   "frames": 2,
+   "motions": {
+    "walker": 2
+   },
+   "new_hw": false,
+   "hand": false,
+   "worst": {
+    "motion": "walker",
+    "frame": 658,
+    "overlap_mm3": 3816.71
+   }
+  },
+  {
+   "a": "LL_skateboard_bearing_left_2/foot_top_1",
+   "b": "RL_skateboard_bearing_left_2/ankle_motor_driver_bracket_left_1",
+   "frames": 1,
+   "motions": {
+    "walker": 1
+   },
+   "new_hw": false,
+   "hand": false,
+   "worst": {
+    "motion": "walker",
+    "frame": 540,
+    "overlap_mm3": 7.16
+   }
+  },
+  {
+   "a": "LL_skateboard_bearing_left_2/foot_top_1",
+   "b": "RL_skateboard_bearing_left_2/new_heel_opposing_1",
+   "frames": 1,
+   "motions": {
+    "walker": 1
+   },
+   "new_hw": false,
+   "hand": false,
+   "worst": {
+    "motion": "walker",
+    "frame": 540,
+    "overlap_mm3": 257.14
+   }
+  },
+  {
+   "a": "LL_skateboard_bearing_left_2/toes_1",
+   "b": "RL_skateboard_bearing_left_2/new_heel_opposing_1",
+   "frames": 1,
+   "motions": {
+    "walker": 1
+   },
+   "new_hw": false,
+   "hand": false,
+   "worst": {
+    "motion": "walker",
+    "frame": 542,
+    "overlap_mm3": 3238.23
+   }
+  },
+  {
+   "a": "LL_skateboard_bearing_left_2/leftleg_2020_150mm__6__2",
+   "b": "RL_skateboard_bearing_left_2/heel_roller_1",
+   "frames": 1,
+   "motions": {
+    "walker": 1
+   },
+   "new_hw": false,
+   "hand": false,
+   "worst": {
+    "motion": "walker",
+    "frame": 652,
+    "overlap_mm3": 219.4
+   }
+  },
+  {
+   "a": "LL_skateboard_bearing_left_2/tie_rod_ankle_brackket_left_1",
+   "b": "RL_skateboard_bearing_left_2/heel_connector_1",
+   "frames": 1,
+   "motions": {
+    "walker": 1
+   },
+   "new_hw": false,
+   "hand": false,
+   "worst": {
+    "motion": "walker",
+    "frame": 652,
+    "overlap_mm3": 1188.09
+   }
+  },
+  {
+   "a": "LL_skateboard_bearing_left_2/foot_top_1",
+   "b": "RL_skateboard_bearing_left_2/heel_bracket_left_1",
+   "frames": 1,
+   "motions": {
+    "walker": 1
+   },
+   "new_hw": false,
+   "hand": false,
+   "worst": {
+    "motion": "walker",
+    "frame": 652,
+    "overlap_mm3": 332.23
+   }
+  },
+  {
+   "a": "LL_skateboard_bearing_left_2/toes_rotor_1",
+   "b": "RL_skateboard_bearing_left_2/heel_bracketleft_1",
+   "frames": 1,
+   "motions": {
+    "walker": 1
+   },
+   "new_hw": false,
+   "hand": false,
+   "worst": {
+    "motion": "walker",
+    "frame": 652,
+    "overlap_mm3": 382.15
+   }
+  },
+  {
+   "a": "LL_skateboard_bearing_left_2/heel_bracket_left_1",
+   "b": "RL_skateboard_bearing_left_2/new_heel_opposing_1",
+   "frames": 1,
+   "motions": {
+    "walker": 1
+   },
+   "new_hw": false,
+   "hand": false,
+   "worst": {
+    "motion": "walker",
+    "frame": 652,
+    "overlap_mm3": 7938.89
+   }
+  },
+  {
+   "a": "LL_skateboard_bearing_left_2/leftleg_2020_150mm__6__2",
+   "b": "RL_skateboard_bearing_left_2/new_heel_opposing_1",
+   "frames": 1,
+   "motions": {
+    "walker": 1
+   },
+   "new_hw": false,
+   "hand": false,
+   "worst": {
+    "motion": "walker",
+    "frame": 652,
+    "overlap_mm3": 2519.9
+   }
+  },
+  {
+   "a": "LL_skateboard_bearing_left_2/tie_rod_ankle_brackket_left_1",
+   "b": "RL_skateboard_bearing_left_2/rightleg_2020_150mm__6__2",
+   "frames": 1,
+   "motions": {
+    "walker": 1
+   },
+   "new_hw": false,
+   "hand": false,
+   "worst": {
+    "motion": "walker",
+    "frame": 652,
+    "overlap_mm3": 667.01
+   }
+  },
+  {
+   "a": "LL_skateboard_bearing_left_2/foot_top_1",
+   "b": "RL_skateboard_bearing_left_2/heel_top_MIRleft_1",
+   "frames": 1,
+   "motions": {
+    "walker": 1
+   },
+   "new_hw": false,
+   "hand": false,
+   "worst": {
+    "motion": "walker",
+    "frame": 652,
+    "overlap_mm3": 1516.07
+   }
+  },
+  {
+   "a": "LL_skateboard_bearing_left_2/foot_top_1",
+   "b": "RL_skateboard_bearing_left_2/rightleg_2020_150mm__6__2",
+   "frames": 1,
+   "motions": {
+    "walker": 1
+   },
+   "new_hw": false,
+   "hand": false,
+   "worst": {
+    "motion": "walker",
+    "frame": 652,
+    "overlap_mm3": 1106.48
+   }
+  },
+  {
+   "a": "LL_skateboard_bearing_left_2/toes_rotor_1",
+   "b": "RL_skateboard_bearing_left_2/rightleg_2020_150mm__6__2",
+   "frames": 1,
+   "motions": {
+    "walker": 1
+   },
+   "new_hw": false,
+   "hand": false,
+   "worst": {
+    "motion": "walker",
+    "frame": 652,
+    "overlap_mm3": 9718.19
+   }
+  },
+  {
+   "a": "LL_skateboard_bearing_left_2/leftleg_2020_150mm__6__2",
+   "b": "RL_skateboard_bearing_left_2/heel_connector_1",
+   "frames": 1,
+   "motions": {
+    "walker": 1
+   },
+   "new_hw": false,
+   "hand": false,
+   "worst": {
+    "motion": "walker",
+    "frame": 652,
+    "overlap_mm3": 696.68
+   }
+  },
+  {
+   "a": "LL_skateboard_bearing_left_2/tie_rod_ankle_brackket_left_1",
+   "b": "RL_skateboard_bearing_left_2/heel_roller_1",
+   "frames": 1,
+   "motions": {
+    "walker": 1
+   },
+   "new_hw": false,
+   "hand": false,
+   "worst": {
+    "motion": "walker",
+    "frame": 652,
+    "overlap_mm3": 832.8
+   }
+  },
+  {
+   "a": "LL_skateboard_bearing_left_2/leftleg_2020_150mm__6__2",
+   "b": "RL_skateboard_bearing_left_2/heel_bracketleft_1",
+   "frames": 1,
+   "motions": {
+    "walker": 1
+   },
+   "new_hw": false,
+   "hand": false,
+   "worst": {
+    "motion": "walker",
+    "frame": 652,
+    "overlap_mm3": 931.22
+   }
+  },
+  {
+   "a": "LL_skateboard_bearing_left_2/toes_1",
+   "b": "RL_skateboard_bearing_left_2/heel_bracketleft_1",
+   "frames": 1,
+   "motions": {
+    "walker": 1
+   },
+   "new_hw": false,
+   "hand": false,
+   "worst": {
+    "motion": "walker",
+    "frame": 652,
+    "overlap_mm3": 229.4
+   }
+  },
+  {
+   "a": "LL_skateboard_bearing_left_2/foot_top_1",
+   "b": "RL_skateboard_bearing_left_2/tie_rod_ankle_brackket_left_1",
+   "frames": 1,
+   "motions": {
+    "walker": 1
+   },
+   "new_hw": false,
+   "hand": false,
+   "worst": {
+    "motion": "walker",
+    "frame": 652,
+    "overlap_mm3": 541.84
+   }
+  },
+  {
+   "a": "LL_skateboard_bearing_left_2/heel_bracket_left_1",
+   "b": "RL_skateboard_bearing_left_2/heel_bracketleft_1",
+   "frames": 1,
+   "motions": {
+    "walker": 1
+   },
+   "new_hw": false,
+   "hand": false,
+   "worst": {
+    "motion": "walker",
+    "frame": 652,
+    "overlap_mm3": 481.79
+   }
+  },
+  {
+   "a": "LL_skateboard_bearing_left_2/heel_bracket_left_1",
+   "b": "RL_skateboard_bearing_left_2/heel_top_MIRleft_1",
+   "frames": 1,
+   "motions": {
+    "walker": 1
+   },
+   "new_hw": false,
+   "hand": false,
+   "worst": {
+    "motion": "walker",
+    "frame": 652,
+    "overlap_mm3": 3031.63
+   }
+  },
+  {
+   "a": "LL_skateboard_bearing_left_2/leftleg_2020_150mm__6__2",
+   "b": "RL_skateboard_bearing_left_2/heel_top_MIRleft_1",
+   "frames": 1,
+   "motions": {
+    "walker": 1
+   },
+   "new_hw": false,
+   "hand": false,
+   "worst": {
+    "motion": "walker",
+    "frame": 652,
+    "overlap_mm3": 930.73
+   }
+  },
+  {
+   "a": "LL_skateboard_bearing_left_2/heel_bracket_left_1",
+   "b": "RL_skateboard_bearing_left_2/rightleg_2020_150mm__6__2",
+   "frames": 1,
+   "motions": {
+    "walker": 1
+   },
+   "new_hw": false,
+   "hand": false,
+   "worst": {
+    "motion": "walker",
+    "frame": 652,
+    "overlap_mm3": 1470.6
+   }
+  },
+  {
+   "a": "LL_skateboard_bearing_left_2/toes_1",
+   "b": "RL_skateboard_bearing_left_2/skateboard_bearing_left_2",
+   "frames": 1,
+   "motions": {
+    "walker": 1
+   },
+   "new_hw": false,
+   "hand": false,
+   "worst": {
+    "motion": "walker",
+    "frame": 652,
+    "overlap_mm3": 44.19
+   }
+  },
+  {
+   "a": "LL_skateboard_bearing_left_2/tie_rod_ankle_brackket_left_1",
+   "b": "RL_skateboard_bearing_left_2/ankle_motor_driver_bracket_left_1",
+   "frames": 1,
+   "motions": {
+    "walker": 1
+   },
+   "new_hw": false,
+   "hand": false,
+   "worst": {
+    "motion": "walker",
+    "frame": 652,
+    "overlap_mm3": 226.94
+   }
+  },
+  {
+   "a": "LL_skateboard_bearing_left_2/toes_rotor_1",
+   "b": "RL_skateboard_bearing_left_2/ankle_motor_driver_bracket_left_1",
+   "frames": 1,
+   "motions": {
+    "walker": 1
+   },
+   "new_hw": false,
+   "hand": false,
+   "worst": {
+    "motion": "walker",
+    "frame": 652,
+    "overlap_mm3": 1.0
+   }
+  },
+  {
+   "a": "LL_skateboard_bearing_left_2/toes_1",
+   "b": "RL_skateboard_bearing_left_2/heel_top_MIRleft_1",
+   "frames": 1,
+   "motions": {
+    "walker": 1
+   },
+   "new_hw": false,
+   "hand": false,
+   "worst": {
+    "motion": "walker",
+    "frame": 654,
+    "overlap_mm3": 1.93
+   }
+  }
+ ]
+}

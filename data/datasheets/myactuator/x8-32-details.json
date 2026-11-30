@@ -1,0 +1,340 @@
+{
+ "slug": "x8-32-details",
+ "pageTitle": "V4-X8-32 Details",
+ "fullName": "RMD-X8-P9-32-R",
+ "shortName": "X8-32",
+ "version": "V4",
+ "brake": "N (without Brake)",
+ "comms": "RS485",
+ "params": [
+  {
+   "label": "Reduction Ratio",
+   "unit": "—",
+   "value": "9"
+  },
+  {
+   "label": "Rated Voltage",
+   "unit": "V",
+   "value": "24"
+  },
+  {
+   "label": "No-Load Speed",
+   "unit": "RPM",
+   "value": "277"
+  },
+  {
+   "label": "No-Load Current",
+   "unit": "A",
+   "value": "0.9"
+  },
+  {
+   "label": "Rated Speed",
+   "unit": "RPM",
+   "value": "244"
+  },
+  {
+   "label": "Rated Torque",
+   "unit": "N.m",
+   "value": "8"
+  },
+  {
+   "label": "Rated Power",
+   "unit": "W",
+   "value": "204"
+  },
+  {
+   "label": "Rated Current",
+   "unit": "A(rms)",
+   "value": "6.2"
+  },
+  {
+   "label": "Peak Torque",
+   "unit": "N.m",
+   "value": "32"
+  },
+  {
+   "label": "Peak Current",
+   "unit": "A(rms)",
+   "value": "30"
+  },
+  {
+   "label": "Efficiency",
+   "unit": "%",
+   "value": "82"
+  },
+  {
+   "label": "Back EMF Constant",
+   "unit": "Vdc/Krpm",
+   "value": "10.9"
+  },
+  {
+   "label": "Torque Constant",
+   "unit": "N.m/A",
+   "value": "1.3"
+  },
+  {
+   "label": "Phase Resistance",
+   "unit": "Ω",
+   "value": "0.13"
+  },
+  {
+   "label": "Phase Inductance",
+   "unit": "mH",
+   "value": "0.08"
+  },
+  {
+   "label": "Pole Pairs",
+   "unit": "—",
+   "value": "21"
+  },
+  {
+   "label": "Wiring Mode",
+   "unit": "—",
+   "value": "△"
+  },
+  {
+   "label": "Backdrive Torque",
+   "unit": "N.m",
+   "value": "0.8"
+  },
+  {
+   "label": "Backlash",
+   "unit": "Arcmin",
+   "value": "≤10"
+  },
+  {
+   "label": "Output Bearing Type",
+   "unit": "—",
+   "value": "Deep Groove Ball Bearings"
+  },
+  {
+   "label": "Axial Load / Tensile load",
+   "unit": "KN",
+   "value": "—"
+  },
+  {
+   "label": "Axial Load / Compressive load",
+   "unit": "KN",
+   "value": "—"
+  },
+  {
+   "label": "Radial Load",
+   "unit": "KN",
+   "value": "—"
+  },
+  {
+   "label": "Rotor Inertia",
+   "unit": "Kg.cm²",
+   "value": "1.43"
+  },
+  {
+   "label": "Encoder Type",
+   "unit": "—",
+   "value": "Single Encoder ABS-18BIT"
+  },
+  {
+   "label": "Repeatability Accuracy",
+   "unit": "Degree",
+   "value": "<0.01"
+  },
+  {
+   "label": "Communication",
+   "unit": "—",
+   "value": "RS485"
+  },
+  {
+   "label": "Weight",
+   "unit": "Kg",
+   "value": "0.53"
+  },
+  {
+   "label": "Insulation Class",
+   "unit": "—",
+   "value": "F"
+  }
+ ],
+ "notes": [],
+ "stall": [
+  {
+   "torqueNm": "15.6",
+   "tempRiseC": "6",
+   "timeS": "10",
+   "phaseCurrentArms": "18.4"
+  },
+  {
+   "torqueNm": "18",
+   "tempRiseC": "11",
+   "timeS": "8",
+   "phaseCurrentArms": "21.2"
+  },
+  {
+   "torqueNm": "24",
+   "tempRiseC": "36",
+   "timeS": "5",
+   "phaseCurrentArms": "29"
+  },
+  {
+   "torqueNm": "30",
+   "tempRiseC": "54",
+   "timeS": "3",
+   "phaseCurrentArms": "38.2"
+  }
+ ],
+ "otherTables": [
+  {
+   "title": "Product Information (Single Encoder)",
+   "rows": [
+    [
+     "Actuator Full Name",
+     "With Brake/Without Brake",
+     "Communication"
+    ],
+    [
+     "RMD-X8-P9-32-R",
+     "N (without Brake)",
+     "RS485"
+    ]
+   ]
+  }
+ ],
+ "drawing": {
+  "annotations": [
+   {
+    "text": "8 x M3 - 6H ↓6",
+    "view": "rear end (left)",
+    "meaning": "8 tapped M3 (6H) holes, 6 mm deep, on the rear face"
+   },
+   {
+    "text": "45°",
+    "view": "rear end (left)",
+    "meaning": "angular pitch of the 8 rear M3 holes"
+   },
+   {
+    "text": "P.C.D Ø88",
+    "view": "rear end (left)",
+    "meaning": "pitch circle of the 8 rear M3 holes"
+   },
+   {
+    "text": "Ø96 ±0.1",
+    "view": "side",
+    "meaning": "housing outer diameter (max)"
+   },
+   {
+    "text": "Ø59 -0.01/-0.03",
+    "view": "side",
+    "meaning": "output-side spigot/ring diameter, tolerance -0.01/-0.03"
+   },
+   {
+    "text": "Ø47 ±0.1",
+    "view": "side",
+    "meaning": "output flange diameter"
+   },
+   {
+    "text": "1.30",
+    "view": "side",
+    "meaning": "Ø59 ring face protrusion beyond the output-side housing face"
+   },
+   {
+    "text": "2.50",
+    "view": "side",
+    "meaning": "Ø47 output flange face protrusion beyond the Ø59 ring face"
+   },
+   {
+    "text": "30.70",
+    "view": "side",
+    "meaning": "axial length of the Ø96 housing body"
+   },
+   {
+    "text": "41.2 ±0.5",
+    "view": "side",
+    "meaning": "overall axial length, Ø47 output flange face to rear connector boss face"
+   },
+   {
+    "text": "8 x M3 - 6H ↓6",
+    "view": "output end (right)",
+    "meaning": "8 tapped M3 (6H) holes, 6 mm deep, on the output-side housing face"
+   },
+   {
+    "text": "45°",
+    "view": "output end (right)",
+    "meaning": "angular pitch of the 8 output-side M3 holes"
+   },
+   {
+    "text": "P.C.D Ø88",
+    "view": "output end (right)",
+    "meaning": "pitch circle of the 8 output-side M3 holes"
+   },
+   {
+    "text": "3- Ø9 +0.04/0 ↓3",
+    "view": "output end (right)",
+    "meaning": "3 locating counterbores/recesses Ø9, tolerance +0.04/0, 3 mm deep, in the output flange"
+   },
+   {
+    "text": "P.C.D Ø34",
+    "view": "output end (right)",
+    "meaning": "pitch circle of the 3-Ø9 recesses"
+   },
+   {
+    "text": "6 x M4 - 6H ↓8",
+    "view": "output end (right)",
+    "meaning": "6 tapped M4 (6H) holes, 8 mm deep, in the output flange"
+   },
+   {
+    "text": "P.C.D Ø38",
+    "view": "output end (right)",
+    "meaning": "pitch circle of the 6 x M4 output flange holes"
+   }
+  ],
+  "derived": {
+   "maxDiameterMm": 96,
+   "axialLengthMm": 41.2,
+   "axialLengthNote": "41.2 ±0.5 printed overall = 2.50 (Ø47 flange step) + 1.30 (Ø59 ring step) + 30.70 (housing) + ~6.7 rear connector boss (derived by subtraction, not printed; measures ~6.5 on the drawing).",
+   "outputFlange": {
+    "pcdMm": 38,
+    "holes": "6 x M4 - 6H ↓8",
+    "pilotDiameterMm": 47,
+    "pilotTolerance": "±0.1",
+    "locating": "3- Ø9 +0.04/0 ↓3 on P.C.D Ø34",
+    "note": "Flange Ø47 sits on a Ø59 -0.01/-0.03 spigot ring that protrudes 1.30 from the housing face."
+   },
+   "outputSideHousingMount": {
+    "pcdMm": 88,
+    "holes": "8 x M3 - 6H ↓6"
+   },
+   "rearMount": {
+    "pcdMm": 88,
+    "holes": "8 x M3 - 6H ↓6"
+   },
+   "throughHoleMm": null,
+   "throughHoleNote": "No through-hole dimensioned."
+  }
+ },
+ "uncertain": [
+  {
+   "field": "side view 1.30 / 2.50 face assignment",
+   "reading": "2.50 = Ø47 face to Ø59 face; 1.30 = Ø59 face to housing face",
+   "why": "Arrowheads of the two small dims overlap; assignment derived from measured line spacing (75 vs 40 px at 6x zoom, scale ~5.12 px/mm) which matches 2.5 and 1.3 respectively."
+  },
+  {
+   "field": "rear boss length / diameter",
+   "reading": "~6.7 long (derived), diameter undimensioned",
+   "why": "Rear connector boss axial length is not printed; derived as 41.2 - 30.7 - 2.5 - 1.3."
+  },
+  {
+   "field": "Ø59 tolerance",
+   "reading": "-0.01/-0.03",
+   "why": "Printed as stacked -0.01 over -0.03; clear on zoom."
+  },
+  {
+   "field": "3- Ø9 tolerance",
+   "reading": "+0.04 / 0",
+   "why": "The '4' is printed in a different font ('+0.0 4'); read as +0.04."
+  },
+  {
+   "field": "Rated Voltage",
+   "reading": "24 V",
+   "why": "Verified on zoom; transcribed as printed. Flagged only because it differs from the 48 V of the other sheets in this batch; sheet gives no voltage range row."
+  }
+ ],
+ "specImage": "https://static.wixstatic.com/media/cab28a_a1f54c5a271f41b6b9f9a2bcec85f8da~mv2.jpg"
+}

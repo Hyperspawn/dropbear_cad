@@ -1,0 +1,311 @@
+{
+ "slug": "x4-10details",
+ "pageTitle": "V4-X4-10 Details",
+ "fullName": "RMD-X4-P12.5-10-C / RMD-X4-P12.5-10-E",
+ "variants": [
+  {
+   "fullName": "RMD-X4-P12.5-10-C",
+   "brake": "N (without brake)",
+   "comms": "CAN BUS"
+  },
+  {
+   "fullName": "RMD-X4-P12.5-10-E",
+   "brake": "N (without brake)",
+   "comms": "EtherCAT"
+  }
+ ],
+ "shortName": "X4-10",
+ "version": "V4",
+ "brake": "N (without brake)",
+ "comms": "CAN BUS (-C) / EtherCAT (-E)",
+ "encoderTag": "Dual encoder",
+ "params": [
+  {
+   "label": "Reduction Ratio",
+   "unit": "—",
+   "value": "12.5"
+  },
+  {
+   "label": "Rated Voltage",
+   "unit": "V",
+   "value": "24"
+  },
+  {
+   "label": "Voltage Range",
+   "unit": "V",
+   "value": "20-55"
+  },
+  {
+   "label": "No-Load Speed",
+   "unit": "RPM",
+   "value": "317"
+  },
+  {
+   "label": "No-load Current",
+   "unit": "A",
+   "value": "1"
+  },
+  {
+   "label": "Rated Speed",
+   "unit": "RPM",
+   "value": "238"
+  },
+  {
+   "label": "Rated Torque",
+   "unit": "N.m",
+   "value": "4"
+  },
+  {
+   "label": "Rated Power",
+   "unit": "W",
+   "value": "100"
+  },
+  {
+   "label": "Rated Phase Current",
+   "unit": "A(rms)",
+   "value": "7.8"
+  },
+  {
+   "label": "Peak Torque",
+   "unit": "N.m",
+   "value": "10"
+  },
+  {
+   "label": "Peak Phase Current",
+   "unit": "A(rms)",
+   "value": "19.5"
+  },
+  {
+   "label": "Efficiency",
+   "unit": "%",
+   "value": "69.5"
+  },
+  {
+   "label": "Motor Back EMF Constant",
+   "unit": "Vdc/Krpm",
+   "value": "6"
+  },
+  {
+   "label": "Module Torque Constant",
+   "unit": "N.m/A",
+   "value": "0.8"
+  },
+  {
+   "label": "Line Resistance",
+   "unit": "Ω",
+   "value": "0.32"
+  },
+  {
+   "label": "Line Inductance",
+   "unit": "mH",
+   "value": "0.14"
+  },
+  {
+   "label": "Pole Pairs",
+   "unit": "—",
+   "value": "11"
+  },
+  {
+   "label": "Wiring Mode",
+   "unit": "—",
+   "value": "Y"
+  },
+  {
+   "label": "Backdrive Torque",
+   "unit": "N.m",
+   "value": "0.8"
+  },
+  {
+   "label": "Backlash",
+   "unit": "Arcmin",
+   "value": "≤15"
+  },
+  {
+   "label": "Output Bearing Type",
+   "unit": "—",
+   "value": "Deep Groove Ball Bearings"
+  },
+  {
+   "label": "Axial Load / Tensile load",
+   "unit": "KN",
+   "value": "1.2"
+  },
+  {
+   "label": "Axial Load / Compressive load",
+   "unit": "KN",
+   "value": "1.2"
+  },
+  {
+   "label": "Radial Load",
+   "unit": "KN",
+   "value": "1.2"
+  },
+  {
+   "label": "Moment of Inertia",
+   "unit": "Kg.cm²",
+   "value": "0.25"
+  },
+  {
+   "label": "Encoder Type",
+   "unit": "—",
+   "value": "Dual Encoder  ABS-17BIT (Input) / 18BIT(Output)"
+  },
+  {
+   "label": "Control Accuracy",
+   "unit": "Degree",
+   "value": "<0.01"
+  },
+  {
+   "label": "Communication Interface",
+   "unit": "—",
+   "value": "EtherCAT & CAN BUS"
+  },
+  {
+   "label": "Weight",
+   "unit": "Kg",
+   "value": "0.33"
+  },
+  {
+   "label": "Insulation Class",
+   "unit": "—",
+   "value": "F"
+  }
+ ],
+ "notes": [
+  "1.The maximum operating voltage of the motor is 55V. It is recommended that customers add an external capacitor to regulate voltage, so as to ensure stable battery power supply and protect the PCB from damage caused by voltage fluctuations.",
+  "2. If voltage exceeds the rated value, the operating speed must not exceed the motor's rated speed."
+ ],
+ "stall": [
+  {
+   "torqueNm": "5.2",
+   "tempRiseC": "41",
+   "timeS": "10",
+   "phaseCurrentArms": "7.8"
+  },
+  {
+   "torqueNm": "6",
+   "tempRiseC": "16",
+   "timeS": "8",
+   "phaseCurrentArms": "9.1"
+  },
+  {
+   "torqueNm": "7.2",
+   "tempRiseC": "26",
+   "timeS": "5",
+   "phaseCurrentArms": "11"
+  },
+  {
+   "torqueNm": "8",
+   "tempRiseC": "30",
+   "timeS": "3",
+   "phaseCurrentArms": "12.1"
+  }
+ ],
+ "otherTables": [],
+ "drawing": {
+  "views": "Two views: a face view (left) of the end carrying the Ø37 boss, and a side elevation (right). No view of the opposite end face is drawn.",
+  "annotations": [
+   {
+    "text": "2 x ⌴ Ø3.3 ↓2.5 / Ø3 +0.03/0 ↓4",
+    "view": "face",
+    "meaning": "2 dowel-pin holes on the outer bolt circle (P.C.D. Ø48): counterbore Ø3.3 x 2.5 deep, then precision bore Ø3 (+0.03/0) 4 deep. Diametrically opposite (approx. 68° and 248°)."
+   },
+   {
+    "text": "6 x ⌴ Ø3.2 ↓2.5 / M3 ↓6",
+    "view": "face",
+    "meaning": "6 threaded M3 holes 6 deep on the outer bolt circle (P.C.D. Ø48), with Ø3.2 x 2.5 deep counterbore/relief at the entry; 60° spacing"
+   },
+   {
+    "text": "15°",
+    "view": "face",
+    "meaning": "angle between an outer-ring M3 hole and the adjacent Ø3 dowel hole on P.C.D. Ø48"
+   },
+   {
+    "text": "30°",
+    "view": "face",
+    "meaning": "angular spacing between adjacent holes within a group on the inner bolt circle (P.C.D. Ø26)"
+   },
+   {
+    "text": "3 x Ø3 +0.03/0 ↓3",
+    "view": "face",
+    "meaning": "3 dowel-pin holes Ø3 (+0.03/0), 3 deep, on the inner bolt circle (P.C.D. Ø26), ~120° apart"
+   },
+   {
+    "text": "6 x M3 ↓6.2",
+    "view": "face",
+    "meaning": "6 threaded M3 holes, 6.2 deep, on the inner bolt circle (P.C.D. Ø26)"
+   },
+   {
+    "text": "P.C.D. Ø26",
+    "view": "face",
+    "meaning": "inner bolt circle (9 holes total: 6 x M3 + 3 x Ø3 pin) on the Ø37 boss"
+   },
+   {
+    "text": "P.C.D. Ø48",
+    "view": "face",
+    "meaning": "outer bolt circle on the housing annulus (6 x M3 + 2 x Ø3 pin; 3 further undimensioned large circles with centre dots also sit on this circle)"
+   },
+   {
+    "text": "Ø55 ±0.1",
+    "view": "side",
+    "meaning": "housing outer diameter (max diameter)"
+   },
+   {
+    "text": "Ø37 0/-0.03",
+    "view": "side",
+    "meaning": "diameter of the boss/spigot protruding from the left end face"
+   },
+   {
+    "text": "1",
+    "view": "side",
+    "meaning": "axial protrusion of the Ø37 boss beyond the housing end face"
+   },
+   {
+    "text": "55.5 ±0.5",
+    "view": "side",
+    "meaning": "overall axial length from the tip of the Ø37 boss to the opposite (right) end face, including the 1 mm boss"
+   }
+  ],
+  "derived": {
+   "maxDiameterMm": 55,
+   "axialLengthMm": 55.5,
+   "axialLengthNote": "55.5 ±0.5 spans from the left extension line of the '1' dimension (tip of the Ø37 boss) to the right end face. So housing body = 54.5 (derived, not printed) + 1 boss = 55.5. No connector boss or other protrusion is drawn.",
+   "outputFlange": {
+    "pcdMm": 26,
+    "holes": "6 x M3 ↓6.2 + 3 x Ø3 +0.03/0 ↓3 (9 holes on P.C.D. Ø26: three groups of three at 30° pitch, groups separated by 60°)",
+    "pilotDiameterMm": 37,
+    "pilotNote": "Ø37 0/-0.03 boss protrudes 1 mm; P.C.D. Ø26 holes lie on it. Interpreted as the rotating output flange (not labeled as such on the sheet). A central ~Ø18 hub circle (undimensioned) with a small centre hole and two screw-head features sits inside it."
+   },
+   "rearMount": {
+    "pcdMm": 48,
+    "holes": "6 x ⌴ Ø3.2 ↓2.5 M3 ↓6 + 2 x ⌴ Ø3.3 ↓2.5 Ø3 +0.03/0 ↓4",
+    "note": "These housing (stator) mounting holes are on the SAME end face as the output boss (annulus between Ø37 and Ø55). No mounting holes are dimensioned on the opposite end."
+   },
+   "throughHoleMm": null,
+   "throughHoleNote": "No through-hole dimensioned. The face view shows only a small undimensioned centre hole in the hub."
+  }
+ },
+ "uncertain": [
+  {
+   "field": "drawing.derived.outputFlange / rearMount",
+   "reading": "inner P.C.D. Ø26 on Ø37 boss = output; outer P.C.D. Ø48 = housing mount",
+   "why": "Sheet does not label which ring rotates; inferred from geometry."
+  },
+  {
+   "field": "drawing annotation '2 x ⌴ Ø3.3 ↓2.5 / Ø3 +0.03/0 ↓4' and '6 x ⌴ Ø3.2 ↓2.5 / M3 ↓6'",
+   "reading": "counterbore symbol (⌴) followed by Ø and depth on the first line, finished hole on the second line",
+   "why": "Two-line callout; interpretation of the counterbore as an entry relief is mine. The depth figures 2.5 are printed in a smaller serif font but read clearly on zoom."
+  },
+  {
+   "field": "drawing hole angular layout",
+   "reading": "outer M3 at ~23/83/143/203/263/323°, outer pins at ~68/248°, inner pins at ~100/220/340°",
+   "why": "Angles estimated from pixel positions (only the 15° and 30° angles are printed). Three additional large circles with centre dots on P.C.D. Ø48 (~53/173/293°) are undimensioned; likely assembly screws, not usable mounting holes."
+  },
+  {
+   "field": "stall[0].tempRiseC",
+   "reading": "41",
+   "why": "Confirmed on zoom, but non-monotonic versus following rows (16, 26, 30); possible datasheet error."
+  }
+ ],
+ "specImage": "https://static.wixstatic.com/media/cab28a_2b2f7baa22b54695b5fca3156d882392~mv2.jpg"
+}

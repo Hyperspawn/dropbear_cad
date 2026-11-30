@@ -1,0 +1,3206 @@
+{
+ "slots": [
+  {
+   "joint": "LH_elbow_joint",
+   "slot": "elbow",
+   "motor": "X8-120",
+   "output_face_mm": 2.53,
+   "mates": "bicep_motor_mate_1",
+   "mount": "front",
+   "stator_body": "LH_RMD_X8_Pro_MIR8_MIR1__3__1",
+   "output_body": "LH_bicep_motor_mate_1",
+   "cut": [
+    {
+     "part": "arm_cuff_bicep_bracket_1",
+     "body": "LH_RMD_X8_Pro_MIR8_MIR1__3__1",
+     "removed_mm3": 16107.2
+    },
+    {
+     "part": "elbow_hangar_1",
+     "body": "LH_RMD_X8_Pro_MIR8_MIR1__3__1",
+     "removed_mm3": 7030.7
+    }
+   ],
+   "remachine": [],
+   "conflicts": [],
+   "mount_part": {
+    "part": "elbow_hangar1_1",
+    "body": "LH_RMD_X8_Pro_MIR8_MIR1__3__1",
+    "class": "printed",
+    "ring_r_mm": [
+     32.8,
+     49.4
+    ],
+    "ring_z_mm": [
+     -4.5,
+     5.5
+    ],
+    "sleeve": false,
+    "bolts": "10 x M3 on PCD 88.0 into the housing face (4 mm under the head), 2 locating pins 5.0 mm",
+    "pieces": 1,
+    "volume_change_mm3": 9398.0
+   },
+   "output_part": {
+    "part": "bicep_motor_mate_1",
+    "class": "printed",
+    "pad_mm": 5.0,
+    "bolts": "12 x M4 on PCD 55.0, 2 dowels 4.0 mm",
+    "volume_change_mm3": 6445.4
+   },
+   "still_inside_motor": [],
+   "frame": {
+    "O_m": [
+     -0.034930016845464706,
+     0.17251998650791933,
+     1.4129560348019514
+    ],
+    "R": [
+     [
+      0.0,
+      1.0,
+      -0.0
+     ],
+     [
+      -0.0,
+      0.0,
+      1.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ]
+    ],
+    "joint_anchor_z_mm": 3.0,
+    "mount_face_z_mm": 5.53,
+    "ring_r_mm": [
+     32.8,
+     49.4
+    ],
+    "flange_face_z_mm": 2.53,
+    "flange_r_mm": 32.0,
+    "child_link": "LH_bicep_motor_mate_1",
+    "parent_link": "LH_RMD_X8_Pro_MIR8_MIR1__3__1",
+    "peak_torque_Nm": 120.0
+   },
+   "pin_holes": [
+    {
+     "slot": "LH_elbow_joint",
+     "part": "power_mount_arm_1",
+     "body": "LH_RMD_X8_Pro_MIR8_MIR1__3__1",
+     "action": "pin hole",
+     "pins_deg": [
+      292.5
+     ],
+     "removed_mm3": 46.6
+    }
+   ]
+  },
+  {
+   "joint": "LH_pitch",
+   "slot": "shoulder roll",
+   "motor": "X8-120",
+   "output_face_mm": 2.44,
+   "mates": "shoulder_ex_al_interface__2__1",
+   "mount": "front",
+   "stator_body": "LH_RMD_X8_Pro_MIR8_MIR1__1__1",
+   "output_body": "torso_RMD_X10__1_Rotor_1",
+   "cut": [
+    {
+     "part": "shoulder_motor_bicep_rotor_bracket_1",
+     "body": "LH_RMD_X8_Pro_MIR8_MIR1__1__1",
+     "removed_mm3": 7519.9
+    }
+   ],
+   "remachine": [
+    {
+     "part": "shoulder_ex_al_interface__2__1",
+     "removed_mm3": 85.0,
+     "what": "bore / relief for the X8-120 (0.8 mm clearance)"
+    },
+    {
+     "part": "shoulder_ex_al_interface__2__1",
+     "what": "12 x M4 on PCD 55.0, 2 dowels 4.0 mm (clearance holes) for the X8-120 flange"
+    }
+   ],
+   "conflicts": [],
+   "mount_part": {
+    "part": "shoulder_motor_bicep_rotor_bracket_1",
+    "body": "LH_RMD_X8_Pro_MIR8_MIR1__1__1",
+    "class": "printed",
+    "ring_r_mm": [
+     32.8,
+     51.8
+    ],
+    "ring_z_mm": [
+     -4.6,
+     5.4
+    ],
+    "sleeve": true,
+    "bolts": "10 x M3 on PCD 88.0 into the housing face (4 mm under the head), 2 locating pins 5.0 mm",
+    "pieces": 1,
+    "volume_change_mm3": 47989.6
+   },
+   "output_part": {
+    "part": "shoulder_ex_al_interface__2__1",
+    "class": "aluminium",
+    "bolts": "12 x M4 on PCD 55.0, 2 dowels 4.0 mm"
+   },
+   "still_inside_motor": [],
+   "frame": {
+    "O_m": [
+     -0.059430016204714775,
+     0.17051996464511976,
+     1.6214560371717412
+    ],
+    "R": [
+     [
+      -0.0,
+      0.0,
+      -1.0
+     ],
+     [
+      0.0,
+      -1.0,
+      -0.0
+     ],
+     [
+      -1.0,
+      -0.0,
+      0.0
+     ]
+    ],
+    "joint_anchor_z_mm": 2.5,
+    "mount_face_z_mm": 5.44,
+    "ring_r_mm": [
+     32.8,
+     51.81
+    ],
+    "flange_face_z_mm": 2.44,
+    "flange_r_mm": 32.0,
+    "child_link": "LH_RMD_X8_Pro_MIR8_MIR1__1__1",
+    "parent_link": "torso_RMD_X10__1_Rotor_1",
+    "peak_torque_Nm": 120.0
+   },
+   "pin_holes": []
+  },
+  {
+   "joint": "LH_yaw",
+   "slot": "shoulder pitch",
+   "motor": "X10-200",
+   "output_face_mm": -12.19,
+   "mates": "shoulder_roll_al_mot_MIR1__2__1",
+   "mount": "rear",
+   "stator_body": "world",
+   "output_body": "torso_RMD_X10__1_Rotor_1",
+   "cut": [
+    {
+     "part": "right_shoulder_motor_adapter_MIR_1",
+     "body": "world",
+     "removed_mm3": 25185.3
+    },
+    {
+     "part": "rear_right_shoulder_MIR_1",
+     "body": "world",
+     "removed_mm3": 8940.0
+    },
+    {
+     "part": "shoulder_motor_bicep_rotor_bracket_1",
+     "body": "LH_RMD_X8_Pro_MIR8_MIR1__1__1",
+     "removed_mm3": 896.9
+    }
+   ],
+   "remachine": [
+    {
+     "part": "shoulder_roll_al_mot_MIR1__2__1",
+     "what": "12 x M5 on PCD 72.0, 3 dowels 4.0 mm (clearance holes) for the X10-200 flange"
+    }
+   ],
+   "conflicts": [],
+   "mount_part": {
+    "part": "rear_right_shoulder_MIR_1",
+    "body": "world",
+    "class": "printed",
+    "ring_r_mm": [
+     10.0,
+     64.0
+    ],
+    "ring_z_mm": [
+     51.3,
+     57.3
+    ],
+    "sleeve": false,
+    "bolts": "8 x M4 on PCD 115.6 into the back face (positions from the official model)",
+    "pieces": 1,
+    "volume_change_mm3": 57612.0
+   },
+   "output_part": {
+    "part": "shoulder_roll_al_mot_MIR1__2__1",
+    "class": "aluminium",
+    "bolts": "12 x M5 on PCD 72.0, 3 dowels 4.0 mm"
+   },
+   "still_inside_motor": [],
+   "frame": {
+    "O_m": [
+     -0.034930016845464706,
+     0.10827958770849977,
+     1.6214560270309448
+    ],
+    "R": [
+     [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     [
+      -0.0,
+      -0.0,
+      -1.0
+     ],
+     [
+      1.0,
+      0.0,
+      -0.0
+     ]
+    ],
+    "joint_anchor_z_mm": 3.5,
+    "mount_face_z_mm": 51.31,
+    "ring_r_mm": [
+     10.0,
+     64.05
+    ],
+    "flange_face_z_mm": -12.19,
+    "flange_r_mm": 42.5,
+    "child_link": "torso_RMD_X10__1_Rotor_1",
+    "parent_link": "world",
+    "peak_torque_Nm": 170.0
+   }
+  },
+  {
+   "joint": "LL_Revolute67",
+   "slot": "ankle A",
+   "motor": "X6-60",
+   "output_face_mm": 2.47,
+   "mates": "calf_motor_driver_ext_1",
+   "mount": "front",
+   "stator_body": "LL_double_bracket_10deg_MIR_MIR_MIR_1",
+   "output_body": "LL_calf_motor_driver_ext_1",
+   "cut": [
+    {
+     "part": "bearing_sensor_adapter_1",
+     "body": "LL_double_bracket_10deg_MIR_MIR_MIR_1",
+     "removed_mm3": 341.0
+    },
+    {
+     "part": "bearing_sensor_adapter_arm_1",
+     "body": "LL_double_bracket_10deg_MIR_MIR_MIR_1",
+     "removed_mm3": 335.4
+    },
+    {
+     "part": "motor_calf_exal_mount_3",
+     "body": "LL_double_bracket_10deg_MIR_MIR_MIR_1",
+     "removed_mm3": 1671.3
+    },
+    {
+     "part": "calf_motor_driver_ext_1",
+     "body": "LL_calf_motor_driver_ext_1",
+     "removed_mm3": 88.3
+    }
+   ],
+   "remachine": [
+    {
+     "part": "calf_motor_driver_ext_1",
+     "what": "make it in 7075-T6 aluminium (PLA is not strong enough here); 12 x M4 on PCD 44.0 for the X6-60 flange"
+    }
+   ],
+   "conflicts": [],
+   "mount_part": {
+    "part": "motor_calf_exal_mount_4",
+    "body": "LL_double_bracket_10deg_MIR_MIR_MIR_1",
+    "class": "printed",
+    "ring_r_mm": [
+     27.3,
+     41.6
+    ],
+    "ring_z_mm": [
+     -4.5,
+     5.5
+    ],
+    "sleeve": false,
+    "bolts": "10 x M3 on PCD 72.5 into the housing face (4 mm under the head), 2 locating pins 5.0 mm",
+    "pieces": 1,
+    "volume_change_mm3": 25940.5
+   },
+   "output_part": {
+    "part": "calf_motor_driver_ext_1",
+    "class": "aluminium",
+    "material": "7075-T6",
+    "new_part": true,
+    "bolts": "12 x M4 on PCD 44.0",
+    "volume_change_mm3": -1513.0
+   },
+   "still_inside_motor": [],
+   "frame": {
+    "O_m": [
+     0.020899008959531784,
+     -0.008753994414032032,
+     0.4878205590021345
+    ],
+    "R": [
+     [
+      -0.0,
+      1.0,
+      -0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0
+     ],
+     [
+      1.0,
+      0.0,
+      -0.0
+     ]
+    ],
+    "joint_anchor_z_mm": 2.54,
+    "mount_face_z_mm": 5.47,
+    "ring_r_mm": [
+     27.3,
+     41.65
+    ],
+    "flange_face_z_mm": 2.47,
+    "flange_r_mm": 26.5,
+    "child_link": "LL_calf_motor_driver_ext_1",
+    "parent_link": "LL_double_bracket_10deg_MIR_MIR_MIR_1",
+    "peak_torque_Nm": 60.0
+   },
+   "pin_holes": []
+  },
+  {
+   "joint": "LL_Revolute81",
+   "slot": "ankle B",
+   "motor": "X6-60",
+   "output_face_mm": 2.65,
+   "mates": "calf_motor_driver_ext_2",
+   "mount": "front",
+   "stator_body": "LL_double_bracket_10deg_MIR_MIR_MIR_1",
+   "output_body": "LL_calf_motor_driver_ext_2",
+   "cut": [
+    {
+     "part": "motor_calf_exal_mount_1",
+     "body": "LL_double_bracket_10deg_MIR_MIR_MIR_1",
+     "removed_mm3": 1601.3
+    },
+    {
+     "part": "calf_lower_bracket_left_1",
+     "body": "LL_double_bracket_10deg_MIR_MIR_MIR_1",
+     "removed_mm3": 1427.3
+    },
+    {
+     "part": "bearing_sensor_adapter_2",
+     "body": "LL_double_bracket_10deg_MIR_MIR_MIR_1",
+     "removed_mm3": 356.3
+    },
+    {
+     "part": "bearing_sensor_adapter_arm_2",
+     "body": "LL_double_bracket_10deg_MIR_MIR_MIR_1",
+     "removed_mm3": 352.4
+    }
+   ],
+   "remachine": [
+    {
+     "part": "calf_motor_driver_ext_2",
+     "what": "make it in 7075-T6 aluminium (PLA is not strong enough here); 12 x M4 on PCD 44.0 for the X6-60 flange"
+    }
+   ],
+   "conflicts": [],
+   "mount_part": {
+    "part": "motor_calf_exal_mount_2",
+    "body": "LL_double_bracket_10deg_MIR_MIR_MIR_1",
+    "class": "printed",
+    "ring_r_mm": [
+     27.3,
+     41.6
+    ],
+    "ring_z_mm": [
+     -4.3,
+     5.7
+    ],
+    "sleeve": false,
+    "bolts": "10 x M3 on PCD 72.5 into the housing face (4 mm under the head), 2 locating pins 5.0 mm",
+    "pieces": 1,
+    "volume_change_mm3": 24792.2
+   },
+   "output_part": {
+    "part": "calf_motor_driver_ext_2",
+    "class": "aluminium",
+    "material": "7075-T6",
+    "new_part": true,
+    "bolts": "12 x M4 on PCD 44.0",
+    "volume_change_mm3": -1500.5
+   },
+   "still_inside_motor": [],
+   "frame": {
+    "O_m": [
+     0.023015,
+     0.046354,
+     0.389897
+    ],
+    "R": [
+     [
+      -0.0,
+      -1.0,
+      0.0
+     ],
+     [
+      0.0,
+      -0.0,
+      -1.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ]
+    ],
+    "joint_anchor_z_mm": 2.57,
+    "mount_face_z_mm": 5.65,
+    "ring_r_mm": [
+     27.3,
+     41.65
+    ],
+    "flange_face_z_mm": 2.65,
+    "flange_r_mm": 26.5,
+    "child_link": "LL_calf_motor_driver_ext_2",
+    "parent_link": "LL_double_bracket_10deg_MIR_MIR_MIR_1",
+    "peak_torque_Nm": 60.0
+   },
+   "ankle_b_offset_mm": 10.0,
+   "pin_holes": [
+    {
+     "slot": "LL_Revolute81",
+     "part": "motor_calf_exal_mount_2",
+     "body": "LL_double_bracket_10deg_MIR_MIR_MIR_1",
+     "action": "pin hole",
+     "pins_deg": [
+      112.52,
+      292.56
+     ],
+     "removed_mm3": 117.1
+    }
+   ]
+  },
+  {
+   "joint": "LL_hip_joint",
+   "slot": "hip pitch",
+   "motor": "X8-120",
+   "output_face_mm": 0.12,
+   "mates": "motor_yaw_cap__1__1",
+   "mount": "front",
+   "stator_body": "LL_RMD_X10_S2_MIR4__3_Stator_1",
+   "output_body": "PG_RMD_X10_V3Rotor_1",
+   "cut": [
+    {
+     "part": "motor_yaw_cap__1__1",
+     "body": "PG_RMD_X10_V3Rotor_1",
+     "removed_mm3": 16179.9
+    },
+    {
+     "part": "knee_bend_motor_bracket_hip__1__1",
+     "body": "LL_RMD_X10_S2_MIR4__3_Stator_1",
+     "removed_mm3": 2001.2
+    },
+    {
+     "part": "hip_motor_bracket_v5_right_MIR__1__1",
+     "body": "LL_RMD_X10_S2_MIR4__3_Stator_1",
+     "removed_mm3": 3356.6
+    }
+   ],
+   "remachine": [
+    {
+     "part": "yaw_waist_adapter_motor_exal_MIR1__4__1",
+     "what": "make it in 7075-T6 aluminium (PLA is not strong enough here); 12 x M4 on PCD 55.0, 2 dowels 4.0 mm for the X8-120 flange"
+    }
+   ],
+   "conflicts": [],
+   "mount_part": {
+    "part": "hip_motor_bracket_v5_right_MIR_1",
+    "body": "LL_RMD_X10_S2_MIR4__3_Stator_1",
+    "class": "printed",
+    "ring_r_mm": [
+     32.8,
+     49.5
+    ],
+    "ring_z_mm": [
+     -6.9,
+     3.1
+    ],
+    "sleeve": false,
+    "bolts": "10 x M3 on PCD 88.0 into the housing face (4 mm under the head), 2 locating pins 5.0 mm",
+    "pieces": 1,
+    "volume_change_mm3": 4599.5,
+    "boost": {
+     "variant": "lim",
+     "added_cm3": 5.83,
+     "added_g_pla": 7.2,
+     "head_web_mm": 4.0
+    }
+   },
+   "output_part": {
+    "part": "yaw_waist_adapter_motor_exal_MIR1__4__1",
+    "class": "aluminium",
+    "material": "7075-T6",
+    "new_part": true,
+    "bolts": "12 x M4 on PCD 55.0, 2 dowels 4.0 mm",
+    "volume_change_mm3": 4995.1
+   },
+   "still_inside_motor": [],
+   "frame": {
+    "O_m": [
+     0.041756004095077515,
+     0.005687020469447344,
+     1.112372987180561
+    ],
+    "R": [
+     [
+      0.0,
+      -1.0000000000000002,
+      0.0
+     ],
+     [
+      -0.17364796311995495,
+      0.0,
+      0.9848077908426045
+     ],
+     [
+      -0.9848077908426045,
+      -0.0,
+      -0.17364796311995495
+     ]
+    ],
+    "joint_anchor_z_mm": 0.0,
+    "mount_face_z_mm": 3.12,
+    "ring_r_mm": [
+     32.8,
+     49.46
+    ],
+    "flange_face_z_mm": 0.12,
+    "flange_r_mm": 32.0,
+    "child_link": "LL_RMD_X10_S2_MIR4__3_Stator_1",
+    "parent_link": "PG_RMD_X10_V3Rotor_1",
+    "peak_torque_Nm": 120.0
+   },
+   "pins_omitted_deg": [
+    112.5
+   ],
+   "pin_holes": []
+  },
+  {
+   "joint": "LL_knee_actuator_joint",
+   "slot": "knee",
+   "motor": "X10-200",
+   "output_face_mm": -1.04,
+   "mates": "hip_ex_al_base_MIR_1",
+   "mount": "front",
+   "stator_body": "LL_RMD_X10_S2_MIR4__3_Stator_1",
+   "output_body": "LL_RMD_X10_S2_MIR4Rotor_1",
+   "cut": [
+    {
+     "part": "hip_motor_bracket_v5_right_MIR_1",
+     "body": "LL_RMD_X10_S2_MIR4__3_Stator_1",
+     "removed_mm3": 4513.3
+    },
+    {
+     "part": "thigh_outer_encoder_mount__1__1",
+     "body": "LL_RMD_X10_S2_MIR4__3_Stator_1",
+     "removed_mm3": 402.1
+    },
+    {
+     "part": "limit_bracket_knee_1",
+     "body": "LL_RMD_X10_S2_MIR4__3_Stator_1",
+     "removed_mm3": 844.0
+    },
+    {
+     "part": "hip_motor_bracket_v5_right_MIR__1__1",
+     "body": "LL_RMD_X10_S2_MIR4__3_Stator_1",
+     "removed_mm3": 984.1
+    },
+    {
+     "part": "leg_pitch_elastic__3__1",
+     "body": "LL_RMD_X10_S2_MIR4__3_Stator_1",
+     "removed_mm3": 2238.4
+    },
+    {
+     "part": "leg_pitch_elastic_1",
+     "body": "LL_RMD_X10_S2_MIR4__3_Stator_1",
+     "removed_mm3": 2338.8
+    }
+   ],
+   "remachine": [
+    {
+     "part": "hip_ex_al_base_MIR_1",
+     "removed_mm3": 177.7,
+     "what": "bore / relief for the X10-200 (0.8 mm clearance)"
+    },
+    {
+     "part": "hip_ex_al_base_MIR_1",
+     "what": "12 x M5 on PCD 72.0, 3 dowels 4.0 mm (clearance holes) for the X10-200 flange"
+    }
+   ],
+   "conflicts": [],
+   "mount_part": {
+    "part": "hip_motor_bracket_v5_right_MIR__1__1",
+    "body": "LL_RMD_X10_S2_MIR4__3_Stator_1",
+    "class": "printed",
+    "ring_r_mm": [
+     54.3,
+     64.5
+    ],
+    "ring_z_mm": [
+     -1.5,
+     8.5
+    ],
+    "sleeve": false,
+    "bolts": "16 x M4 on PCD 116.5 into the housing face (4 mm under the head)",
+    "pieces": 1,
+    "volume_change_mm3": 17140.7
+   },
+   "output_part": {
+    "part": "hip_ex_al_base_MIR_1",
+    "class": "aluminium",
+    "bolts": "12 x M5 on PCD 72.0, 3 dowels 4.0 mm"
+   },
+   "still_inside_motor": [],
+   "frame": {
+    "O_m": [
+     -0.02995399385690689,
+     0.05059086201928533,
+     1.00423264027694
+    ],
+    "R": [
+     [
+      -0.0,
+      -1.0000000000000002,
+      0.0
+     ],
+     [
+      0.17364796311995495,
+      -0.0,
+      -0.9848077908426045
+     ],
+     [
+      0.9848077908426045,
+      0.0,
+      0.17364796311995495
+     ]
+    ],
+    "joint_anchor_z_mm": 0.0,
+    "mount_face_z_mm": 8.46,
+    "ring_r_mm": [
+     54.3,
+     64.5
+    ],
+    "flange_face_z_mm": -1.04,
+    "flange_r_mm": 42.5,
+    "child_link": "LL_RMD_X10_S2_MIR4Rotor_1",
+    "parent_link": "LL_RMD_X10_S2_MIR4__3_Stator_1",
+    "peak_torque_Nm": 170.0
+   }
+  },
+  {
+   "joint": "PG_left_leg_pitch",
+   "slot": "hip roll",
+   "motor": "X8-120",
+   "output_face_mm": 0.1,
+   "mates": "yaw_waist_adapter_motor_exal_MIR1__2__1",
+   "mount": "front",
+   "stator_body": "world",
+   "output_body": "PG_RMD_X10_S2_MIR4__2_Rotor_1",
+   "cut": [
+    {
+     "part": "butt_mag__1__1",
+     "body": "world",
+     "removed_mm3": 4537.2
+    },
+    {
+     "part": "hip_motor_bracket_v5_right_MIR_MIR2_1",
+     "body": "world",
+     "removed_mm3": 3355.0
+    },
+    {
+     "part": "bearing_torso_rocker_mount_rear_1",
+     "body": "world",
+     "removed_mm3": 1287.2
+    }
+   ],
+   "remachine": [
+    {
+     "part": "yaw_waist_adapter_motor_exal_MIR1__2__1",
+     "what": "make it in 7075-T6 aluminium (PLA is not strong enough here); 12 x M4 on PCD 55.0, 2 dowels 4.0 mm for the X8-120 flange"
+    }
+   ],
+   "conflicts": [],
+   "mount_part": {
+    "part": "butt_center_rear_bracket_1",
+    "body": "world",
+    "class": "printed",
+    "ring_r_mm": [
+     32.8,
+     49.8
+    ],
+    "ring_z_mm": [
+     -6.9,
+     3.1
+    ],
+    "sleeve": false,
+    "bolts": "10 x M3 on PCD 88.0 into the housing face (4 mm under the head), 2 locating pins 5.0 mm",
+    "pieces": 1,
+    "volume_change_mm3": 38655.7
+   },
+   "output_part": {
+    "part": "yaw_waist_adapter_motor_exal_MIR1__2__1",
+    "class": "aluminium",
+    "material": "7075-T6",
+    "new_part": true,
+    "bolts": "12 x M4 on PCD 55.0, 2 dowels 4.0 mm",
+    "volume_change_mm3": 3376.6
+   },
+   "still_inside_motor": [],
+   "frame": {
+    "O_m": [
+     -0.08483198948670179,
+     -0.008719978854060173,
+     1.1976709365844727
+    ],
+    "R": [
+     [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     [
+      0.0,
+      1.0,
+      -0.0
+     ],
+     [
+      1.0,
+      0.0,
+      -0.0
+     ]
+    ],
+    "joint_anchor_z_mm": 0.5,
+    "mount_face_z_mm": 3.1,
+    "ring_r_mm": [
+     32.8,
+     49.78
+    ],
+    "flange_face_z_mm": 0.1,
+    "flange_r_mm": 32.0,
+    "child_link": "PG_RMD_X10_S2_MIR4__2_Rotor_1",
+    "parent_link": "world",
+    "peak_torque_Nm": 120.0
+   },
+   "pin_holes": []
+  },
+  {
+   "joint": "PG_left_leg_roll",
+   "slot": "hip yaw",
+   "motor": "X8-120",
+   "output_face_mm": -0.09,
+   "mates": "hip_roll_al_mot_MIR2_1",
+   "mount": "front",
+   "stator_body": "PG_RMD_X10_S2_MIR4__2_Rotor_1",
+   "output_body": "PG_RMD_X10_V3Rotor_1",
+   "cut": [
+    {
+     "part": "hip_roll_front_bracket_strap_motor__1__1",
+     "body": "PG_RMD_X10_S2_MIR4__2_Rotor_1",
+     "removed_mm3": 954.7
+    }
+   ],
+   "remachine": [
+    {
+     "part": "hip_roll_al_bracket_1",
+     "removed_mm3": 3177.6,
+     "what": "bore / relief for the X8-120 (0.8 mm clearance)"
+    },
+    {
+     "part": "pelvicgirdle_2020_100mm__1___1__1",
+     "removed_mm3": 17.7,
+     "what": "bore / relief for the X8-120 (0.8 mm clearance)"
+    },
+    {
+     "part": "hip_roll_al_mot_MIR2__3__1",
+     "removed_mm3": 48.6,
+     "what": "bore / relief for the X8-120 (0.8 mm clearance)"
+    },
+    {
+     "part": "hip_roll_al_mot_MIR2_1",
+     "removed_mm3": 48.6,
+     "what": "bore / relief for the X8-120 (0.8 mm clearance)"
+    },
+    {
+     "part": "hip_roll_al_bracket_MIR__1__1",
+     "what": "bore to the X8-120 + 10 x M3 on PCD 88.0 into the housing face (4 mm under the head), 2 locating pins 5.0 mm"
+    },
+    {
+     "part": "hip_roll_al_mot_MIR2_1",
+     "what": "12 x M4 on PCD 55.0, 2 dowels 4.0 mm (clearance holes) for the X8-120 flange"
+    }
+   ],
+   "conflicts": [],
+   "mount_part": {
+    "part": "hip_roll_al_bracket_MIR__1__1",
+    "body": "PG_RMD_X10_S2_MIR4__2_Rotor_1",
+    "class": "aluminium",
+    "ring_r_mm": [
+     32.8,
+     49.4
+    ],
+    "ring_z_mm": [
+     -7.1,
+     2.9
+    ],
+    "sleeve": false,
+    "bolts": "10 x M3 on PCD 88.0 into the housing face (4 mm under the head), 2 locating pins 5.0 mm",
+    "pieces": 1,
+    "volume_change_mm3": -90.1
+   },
+   "output_part": {
+    "part": "hip_roll_al_mot_MIR2_1",
+    "class": "aluminium",
+    "bolts": "12 x M4 on PCD 55.0, 2 dowels 4.0 mm"
+   },
+   "still_inside_motor": [],
+   "frame": {
+    "O_m": [
+     0.02616800367832184,
+     -0.0034168806605336006,
+     1.1759190896557965
+    ],
+    "R": [
+     [
+      0.0,
+      1.0000000000000002,
+      0.0
+     ],
+     [
+      -0.9848077908426045,
+      0.0,
+      0.17364796311995495
+     ],
+     [
+      0.17364796311995495,
+      -0.0,
+      0.9848077908426045
+     ]
+    ],
+    "joint_anchor_z_mm": 0.5,
+    "mount_face_z_mm": 2.91,
+    "ring_r_mm": [
+     32.8,
+     49.4
+    ],
+    "flange_face_z_mm": -0.09,
+    "flange_r_mm": 32.0,
+    "child_link": "PG_RMD_X10_V3Rotor_1",
+    "parent_link": "PG_RMD_X10_S2_MIR4__2_Rotor_1",
+    "peak_torque_Nm": 120.0
+   },
+   "pin_holes": [
+    {
+     "slot": "PG_left_leg_roll",
+     "part": "hard_limit_MIR_1",
+     "body": "PG_RMD_X10_S2_MIR4__2_Rotor_1",
+     "action": "pin hole",
+     "pins_deg": [
+      112.52
+     ],
+     "removed_mm3": 13.0
+    }
+   ]
+  },
+  {
+   "joint": "PG_right_leg_pitch",
+   "slot": "hip roll",
+   "motor": "X8-120",
+   "output_face_mm": -0.07,
+   "mates": "yaw_waist_adapter_motor_exal_MIR1__1___1__1",
+   "mount": "front",
+   "stator_body": "world",
+   "output_body": "PG_RMD_X10_S2_MIR4__1_Rotor_1",
+   "cut": [
+    {
+     "part": "butt_mag_1",
+     "body": "world",
+     "removed_mm3": 4354.8
+    },
+    {
+     "part": "bearing_torso_rocker_mount_rear_MIR_1",
+     "body": "world",
+     "removed_mm3": 1287.2
+    },
+    {
+     "part": "hip_motor_bracket_v5_right_MIR_MIR2_1",
+     "body": "world",
+     "removed_mm3": 3355.5
+    },
+    {
+     "part": "yaw_waist_adapter_motor_exal_MIR1__1___1__1",
+     "body": "PG_RMD_X10_S2_MIR4__1_Rotor_1",
+     "removed_mm3": 124.6
+    }
+   ],
+   "remachine": [
+    {
+     "part": "yaw_waist_adapter_motor_exal_MIR1__1___1__1",
+     "what": "make it in 7075-T6 aluminium (PLA is not strong enough here); 12 x M4 on PCD 55.0, 2 dowels 4.0 mm for the X8-120 flange"
+    }
+   ],
+   "conflicts": [],
+   "mount_part": {
+    "part": "butt_center_rear_bracket_1",
+    "body": "world",
+    "class": "printed",
+    "ring_r_mm": [
+     32.8,
+     54.4
+    ],
+    "ring_z_mm": [
+     -7.1,
+     2.9
+    ],
+    "sleeve": false,
+    "bolts": "10 x M3 on PCD 88.0 into the housing face (4 mm under the head), 2 locating pins 5.0 mm",
+    "pieces": 1,
+    "volume_change_mm3": 88204.8
+   },
+   "output_part": {
+    "part": "yaw_waist_adapter_motor_exal_MIR1__1___1__1",
+    "class": "aluminium",
+    "material": "7075-T6",
+    "new_part": true,
+    "bolts": "12 x M4 on PCD 55.0, 2 dowels 4.0 mm",
+    "volume_change_mm3": 3227.6
+   },
+   "still_inside_motor": [],
+   "frame": {
+    "O_m": [
+     -0.08483198948670179,
+     -0.13071995973587036,
+     1.1976709365844727
+    ],
+    "R": [
+     [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     [
+      0.0,
+      1.0,
+      -0.0
+     ],
+     [
+      1.0,
+      0.0,
+      -0.0
+     ]
+    ],
+    "joint_anchor_z_mm": 0.5,
+    "mount_face_z_mm": 2.93,
+    "ring_r_mm": [
+     32.8,
+     54.35
+    ],
+    "flange_face_z_mm": -0.07,
+    "flange_r_mm": 32.0,
+    "child_link": "PG_RMD_X10_S2_MIR4__1_Rotor_1",
+    "parent_link": "world",
+    "peak_torque_Nm": 120.0
+   },
+   "pin_holes": []
+  },
+  {
+   "joint": "PG_right_leg_roll",
+   "slot": "hip yaw",
+   "motor": "X8-120",
+   "output_face_mm": 0.12,
+   "mates": "hip_roll_al_mot_MIR2__1__1",
+   "mount": "front",
+   "stator_body": "PG_RMD_X10_S2_MIR4__1_Rotor_1",
+   "output_body": "PG_RMD_X10_V3__1_Rotor_1",
+   "cut": [
+    {
+     "part": "hip_roll_front_bracket_strap_motor__2__1",
+     "body": "PG_RMD_X10_S2_MIR4__1_Rotor_1",
+     "removed_mm3": 983.5
+    }
+   ],
+   "remachine": [
+    {
+     "part": "hip_roll_al_bracket_MIR_1",
+     "removed_mm3": 3271.5,
+     "what": "bore / relief for the X8-120 (0.8 mm clearance)"
+    },
+    {
+     "part": "hip_roll_al_bracket__1__1",
+     "what": "bore to the X8-120 + 10 x M3 on PCD 88.0 into the housing face (4 mm under the head), 2 locating pins 5.0 mm"
+    },
+    {
+     "part": "hip_roll_al_mot_MIR2__2__1",
+     "what": "12 x M4 on PCD 55.0, 2 dowels 4.0 mm (clearance holes) for the X8-120 flange"
+    }
+   ],
+   "conflicts": [],
+   "mount_part": {
+    "part": "hip_roll_al_bracket__1__1",
+    "body": "PG_RMD_X10_S2_MIR4__1_Rotor_1",
+    "class": "aluminium",
+    "ring_r_mm": [
+     32.8,
+     49.4
+    ],
+    "ring_z_mm": [
+     -6.9,
+     3.1
+    ],
+    "sleeve": false,
+    "bolts": "10 x M3 on PCD 88.0 into the housing face (4 mm under the head), 2 locating pins 5.0 mm",
+    "pieces": 1,
+    "volume_change_mm3": -89.0
+   },
+   "output_part": {
+    "part": "hip_roll_al_mot_MIR2__2__1",
+    "class": "aluminium",
+    "bolts": "12 x M4 on PCD 55.0, 2 dowels 4.0 mm"
+   },
+   "still_inside_motor": [],
+   "frame": {
+    "O_m": [
+     0.02616800367832184,
+     -0.13602404886288022,
+     1.1759190270879814
+    ],
+    "R": [
+     [
+      0.0,
+      1.0000000000000002,
+      0.0
+     ],
+     [
+      -0.9848077908426045,
+      0.0,
+      -0.17364796311995495
+     ],
+     [
+      -0.17364796311995495,
+      0.0,
+      0.9848077908426045
+     ]
+    ],
+    "joint_anchor_z_mm": 0.5,
+    "mount_face_z_mm": 3.12,
+    "ring_r_mm": [
+     32.8,
+     49.4
+    ],
+    "flange_face_z_mm": 0.12,
+    "flange_r_mm": 32.0,
+    "child_link": "PG_RMD_X10_V3__1_Rotor_1",
+    "parent_link": "PG_RMD_X10_S2_MIR4__1_Rotor_1",
+    "peak_torque_Nm": 120.0
+   },
+   "pin_holes": [
+    {
+     "slot": "PG_right_leg_roll",
+     "part": "hip_roll_front_bracket_strap_motor_1",
+     "body": "PG_RMD_X10_S2_MIR4__1_Rotor_1",
+     "action": "pin hole",
+     "pins_deg": [
+      112.52
+     ],
+     "removed_mm3": 12.0
+    }
+   ]
+  },
+  {
+   "joint": "RH_elbow_joint",
+   "slot": "elbow",
+   "motor": "X8-120",
+   "output_face_mm": 2.55,
+   "mates": "bicep_motor_mate_1",
+   "mount": "front",
+   "stator_body": "RH_RMD_X8_Pro_MIR8_MIR1__3__1",
+   "output_body": "RH_bicep_motor_mate_1",
+   "cut": [
+    {
+     "part": "arm_cuff_bicep_bracket_1",
+     "body": "RH_RMD_X8_Pro_MIR8_MIR1__3__1",
+     "removed_mm3": 16107.9
+    },
+    {
+     "part": "elbow_hangar_1",
+     "body": "RH_RMD_X8_Pro_MIR8_MIR1__3__1",
+     "removed_mm3": 7034.7
+    }
+   ],
+   "remachine": [],
+   "conflicts": [],
+   "mount_part": {
+    "part": "elbow_hangar1_1",
+    "body": "RH_RMD_X8_Pro_MIR8_MIR1__3__1",
+    "class": "printed",
+    "ring_r_mm": [
+     32.8,
+     49.4
+    ],
+    "ring_z_mm": [
+     -4.5,
+     5.5
+    ],
+    "sleeve": false,
+    "bolts": "10 x M3 on PCD 88.0 into the housing face (4 mm under the head), 2 locating pins 5.0 mm",
+    "pieces": 1,
+    "volume_change_mm3": 9622.3
+   },
+   "output_part": {
+    "part": "bicep_motor_mate_1",
+    "class": "printed",
+    "pad_mm": 5.0,
+    "bolts": "12 x M4 on PCD 55.0, 2 dowels 4.0 mm",
+    "volume_change_mm3": 6474.8
+   },
+   "still_inside_motor": [],
+   "frame": {
+    "O_m": [
+     -0.034930016845464706,
+     -0.3120299551718558,
+     1.4129559192433483
+    ],
+    "R": [
+     [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     [
+      -0.0,
+      -0.0,
+      -1.0
+     ],
+     [
+      1.0,
+      0.0,
+      -0.0
+     ]
+    ],
+    "joint_anchor_z_mm": 3.0,
+    "mount_face_z_mm": 5.55,
+    "ring_r_mm": [
+     32.8,
+     49.4
+    ],
+    "flange_face_z_mm": 2.55,
+    "flange_r_mm": 32.0,
+    "child_link": "RH_bicep_motor_mate_1",
+    "parent_link": "RH_RMD_X8_Pro_MIR8_MIR1__3__1",
+    "peak_torque_Nm": 120.0
+   },
+   "pin_holes": [
+    {
+     "slot": "RH_elbow_joint",
+     "part": "power_mount_arm_1",
+     "body": "RH_RMD_X8_Pro_MIR8_MIR1__3__1",
+     "action": "pin hole",
+     "pins_deg": [
+      112.52
+     ],
+     "removed_mm3": 45.4
+    }
+   ]
+  },
+  {
+   "joint": "RH_pitch",
+   "slot": "shoulder roll",
+   "motor": "X8-120",
+   "output_face_mm": 2.51,
+   "mates": "shoulder_ex_al_interface__2__1",
+   "mount": "front",
+   "stator_body": "RH_RMD_X8_Pro_MIR8_MIR1__1__1",
+   "output_body": "torso_RMD_X10Rotot_1",
+   "cut": [
+    {
+     "part": "shoulder_motor_bicep_rotor_bracket_1",
+     "body": "RH_RMD_X8_Pro_MIR8_MIR1__1__1",
+     "removed_mm3": 7536.2
+    }
+   ],
+   "remachine": [
+    {
+     "part": "shoulder_ex_al_interface__2__1",
+     "what": "12 x M4 on PCD 55.0, 2 dowels 4.0 mm (clearance holes) for the X8-120 flange"
+    }
+   ],
+   "conflicts": [],
+   "mount_part": {
+    "part": "shoulder_motor_bicep_rotor_bracket_1",
+    "body": "RH_RMD_X8_Pro_MIR8_MIR1__1__1",
+    "class": "printed",
+    "ring_r_mm": [
+     32.8,
+     51.8
+    ],
+    "ring_z_mm": [
+     -4.5,
+     5.5
+    ],
+    "sleeve": true,
+    "bolts": "10 x M3 on PCD 88.0 into the housing face (4 mm under the head), 2 locating pins 5.0 mm",
+    "pieces": 1,
+    "volume_change_mm3": 48037.9
+   },
+   "output_part": {
+    "part": "shoulder_ex_al_interface__2__1",
+    "class": "aluminium",
+    "bolts": "12 x M4 on PCD 55.0, 2 dowels 4.0 mm"
+   },
+   "still_inside_motor": [],
+   "frame": {
+    "O_m": [
+     -0.059430016204714775,
+     -0.3100300117335955,
+     1.6214558976808588
+    ],
+    "R": [
+     [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     [
+      0.0,
+      1.0,
+      -0.0
+     ],
+     [
+      1.0,
+      0.0,
+      -0.0
+     ]
+    ],
+    "joint_anchor_z_mm": 2.5,
+    "mount_face_z_mm": 5.51,
+    "ring_r_mm": [
+     32.8,
+     51.81
+    ],
+    "flange_face_z_mm": 2.51,
+    "flange_r_mm": 32.0,
+    "child_link": "RH_RMD_X8_Pro_MIR8_MIR1__1__1",
+    "parent_link": "torso_RMD_X10Rotot_1",
+    "peak_torque_Nm": 120.0
+   },
+   "pin_holes": []
+  },
+  {
+   "joint": "RH_yaw",
+   "slot": "shoulder pitch",
+   "motor": "X10-200",
+   "output_face_mm": -12.37,
+   "mates": "shoulder_roll_al_mot_MIR1__1__1",
+   "mount": "rear",
+   "stator_body": "world",
+   "output_body": "torso_RMD_X10Rotot_1",
+   "cut": [
+    {
+     "part": "rear_right_shoulder_1",
+     "body": "world",
+     "removed_mm3": 8854.6
+    },
+    {
+     "part": "right_shoulder_motor_adapter_1",
+     "body": "world",
+     "removed_mm3": 25185.2
+    },
+    {
+     "part": "shoulder_motor_bicep_rotor_bracket_1",
+     "body": "RH_RMD_X8_Pro_MIR8_MIR1__1__1",
+     "removed_mm3": 953.4
+    }
+   ],
+   "remachine": [
+    {
+     "part": "rightarm_2020_100mm__9__1",
+     "removed_mm3": 11.8,
+     "what": "bore / relief for the X10-200 (0.8 mm clearance)"
+    },
+    {
+     "part": "shoulder_roll_al_mot_MIR1__1__1",
+     "removed_mm3": 32.7,
+     "what": "bore / relief for the X10-200 (0.8 mm clearance)"
+    },
+    {
+     "part": "shoulder_roll_al_mot_MIR1__2__1",
+     "removed_mm3": 32.7,
+     "what": "bore / relief for the X10-200 (0.8 mm clearance)"
+    },
+    {
+     "part": "shoulder_roll_al_mot_MIR1__2__1",
+     "what": "12 x M5 on PCD 72.0, 3 dowels 4.0 mm (clearance holes) for the X10-200 flange"
+    }
+   ],
+   "conflicts": [],
+   "mount_part": {
+    "part": "right_shoulder_motor_adapter_1",
+    "body": "world",
+    "class": "printed",
+    "ring_r_mm": [
+     10.0,
+     68.2
+    ],
+    "ring_z_mm": [
+     51.1,
+     57.1
+    ],
+    "sleeve": false,
+    "bolts": "8 x M4 on PCD 115.6 into the back face (positions from the official model)",
+    "pieces": 2,
+    "volume_change_mm3": 51742.4
+   },
+   "output_part": {
+    "part": "shoulder_roll_al_mot_MIR1__2__1",
+    "class": "aluminium",
+    "bolts": "12 x M5 on PCD 72.0, 3 dowels 4.0 mm"
+   },
+   "still_inside_motor": [],
+   "frame": {
+    "O_m": [
+     -0.034930016845464706,
+     -0.2477204124523948,
+     1.6214559078216553
+    ],
+    "R": [
+     [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0
+     ],
+     [
+      -1.0,
+      0.0,
+      0.0
+     ]
+    ],
+    "joint_anchor_z_mm": 3.5,
+    "mount_face_z_mm": 51.13,
+    "ring_r_mm": [
+     10.0,
+     68.23
+    ],
+    "flange_face_z_mm": -12.37,
+    "flange_r_mm": 42.5,
+    "child_link": "torso_RMD_X10Rotot_1",
+    "parent_link": "world",
+    "peak_torque_Nm": 170.0
+   }
+  },
+  {
+   "joint": "RL_Revolute67",
+   "slot": "ankle A",
+   "motor": "X6-60",
+   "output_face_mm": 2.5,
+   "mates": "calf_motor_driver_ext_1",
+   "mount": "front",
+   "stator_body": "RL_double_bracket_10deg_MIR_MIR_MIR_1",
+   "output_body": "RL_calf_motor_driver_ext_1",
+   "cut": [
+    {
+     "part": "bearing_sensor_adapter_1",
+     "body": "RL_double_bracket_10deg_MIR_MIR_MIR_1",
+     "removed_mm3": 341.0
+    },
+    {
+     "part": "bearing_sensor_adapter_arm_1",
+     "body": "RL_double_bracket_10deg_MIR_MIR_MIR_1",
+     "removed_mm3": 335.5
+    },
+    {
+     "part": "motor_calf_exal_mount_3",
+     "body": "RL_double_bracket_10deg_MIR_MIR_MIR_1",
+     "removed_mm3": 1671.3
+    },
+    {
+     "part": "calf_motor_driver_ext_1",
+     "body": "RL_calf_motor_driver_ext_1",
+     "removed_mm3": 55.2
+    }
+   ],
+   "remachine": [
+    {
+     "part": "calf_motor_driver_ext_1",
+     "what": "make it in 7075-T6 aluminium (PLA is not strong enough here); 12 x M4 on PCD 44.0 for the X6-60 flange"
+    }
+   ],
+   "conflicts": [],
+   "mount_part": {
+    "part": "motor_calf_exal_mount_4",
+    "body": "RL_double_bracket_10deg_MIR_MIR_MIR_1",
+    "class": "printed",
+    "ring_r_mm": [
+     27.3,
+     41.6
+    ],
+    "ring_z_mm": [
+     -4.5,
+     5.5
+    ],
+    "sleeve": false,
+    "bolts": "10 x M3 on PCD 72.5 into the housing face (4 mm under the head), 2 locating pins 5.0 mm",
+    "pieces": 1,
+    "volume_change_mm3": 25980.1
+   },
+   "output_part": {
+    "part": "calf_motor_driver_ext_1",
+    "class": "aluminium",
+    "material": "7075-T6",
+    "new_part": true,
+    "bolts": "12 x M4 on PCD 44.0",
+    "volume_change_mm3": -1506.8
+   },
+   "still_inside_motor": [],
+   "frame": {
+    "O_m": [
+     0.020899008959531784,
+     -0.13068568407207645,
+     0.4878206954428739
+    ],
+    "R": [
+     [
+      0.0,
+      -1.0000000000000002,
+      0.0
+     ],
+     [
+      -9.999999999995002e-07,
+      -0.0,
+      -0.9999999999995001
+     ],
+     [
+      0.9999999999995001,
+      0.0,
+      -9.999999999995002e-07
+     ]
+    ],
+    "joint_anchor_z_mm": 2.54,
+    "mount_face_z_mm": 5.5,
+    "ring_r_mm": [
+     27.3,
+     41.65
+    ],
+    "flange_face_z_mm": 2.5,
+    "flange_r_mm": 26.5,
+    "child_link": "RL_calf_motor_driver_ext_1",
+    "parent_link": "RL_double_bracket_10deg_MIR_MIR_MIR_1",
+    "peak_torque_Nm": 60.0
+   },
+   "pin_holes": []
+  },
+  {
+   "joint": "RL_Revolute81",
+   "slot": "ankle B",
+   "motor": "X6-60",
+   "output_face_mm": 2.65,
+   "mates": "calf_motor_driver_ext_2",
+   "mount": "front",
+   "stator_body": "RL_double_bracket_10deg_MIR_MIR_MIR_1",
+   "output_body": "RL_calf_motor_driver_ext_2",
+   "cut": [
+    {
+     "part": "motor_calf_exal_mount_1",
+     "body": "RL_double_bracket_10deg_MIR_MIR_MIR_1",
+     "removed_mm3": 1601.3
+    },
+    {
+     "part": "calf_lower_bracket_left_1",
+     "body": "RL_double_bracket_10deg_MIR_MIR_MIR_1",
+     "removed_mm3": 1427.3
+    },
+    {
+     "part": "bearing_sensor_adapter_2",
+     "body": "RL_double_bracket_10deg_MIR_MIR_MIR_1",
+     "removed_mm3": 356.3
+    },
+    {
+     "part": "bearing_sensor_adapter_arm_2",
+     "body": "RL_double_bracket_10deg_MIR_MIR_MIR_1",
+     "removed_mm3": 352.4
+    }
+   ],
+   "remachine": [
+    {
+     "part": "calf_motor_driver_ext_2",
+     "what": "make it in 7075-T6 aluminium (PLA is not strong enough here); 12 x M4 on PCD 44.0 for the X6-60 flange"
+    }
+   ],
+   "conflicts": [],
+   "mount_part": {
+    "part": "motor_calf_exal_mount_2",
+    "body": "RL_double_bracket_10deg_MIR_MIR_MIR_1",
+    "class": "printed",
+    "ring_r_mm": [
+     27.3,
+     41.6
+    ],
+    "ring_z_mm": [
+     -4.3,
+     5.7
+    ],
+    "sleeve": false,
+    "bolts": "10 x M3 on PCD 72.5 into the housing face (4 mm under the head), 2 locating pins 5.0 mm",
+    "pieces": 1,
+    "volume_change_mm3": 24792.7
+   },
+   "output_part": {
+    "part": "calf_motor_driver_ext_2",
+    "class": "aluminium",
+    "material": "7075-T6",
+    "new_part": true,
+    "bolts": "12 x M4 on PCD 44.0",
+    "volume_change_mm3": -1501.9
+   },
+   "still_inside_motor": [],
+   "frame": {
+    "O_m": [
+     0.023015,
+     -0.185793,
+     0.389897
+    ],
+    "R": [
+     [
+      0.0,
+      1.0000000000000002,
+      -0.0
+     ],
+     [
+      -9.999999999995002e-07,
+      0.0,
+      0.9999999999995001
+     ],
+     [
+      0.9999999999995001,
+      0.0,
+      9.999999999995002e-07
+     ]
+    ],
+    "joint_anchor_z_mm": 2.57,
+    "mount_face_z_mm": 5.65,
+    "ring_r_mm": [
+     27.3,
+     41.65
+    ],
+    "flange_face_z_mm": 2.65,
+    "flange_r_mm": 26.5,
+    "child_link": "RL_calf_motor_driver_ext_2",
+    "parent_link": "RL_double_bracket_10deg_MIR_MIR_MIR_1",
+    "peak_torque_Nm": 60.0
+   },
+   "ankle_b_offset_mm": 10.0,
+   "pin_holes": [
+    {
+     "slot": "RL_Revolute81",
+     "part": "motor_calf_exal_mount_2",
+     "body": "RL_double_bracket_10deg_MIR_MIR_MIR_1",
+     "action": "pin hole",
+     "pins_deg": [
+      112.52,
+      292.56
+     ],
+     "removed_mm3": 117.0
+    }
+   ]
+  },
+  {
+   "joint": "RL_hip_joint",
+   "slot": "hip pitch",
+   "motor": "X8-120",
+   "output_face_mm": 0.13,
+   "mates": "motor_yaw_cap_1",
+   "mount": "front",
+   "stator_body": "RL_RMD_X10_S2_MIR4__3_Stator_1",
+   "output_body": "PG_RMD_X10_V3__1_Rotor_1",
+   "cut": [
+    {
+     "part": "motor_yaw_cap_1",
+     "body": "PG_RMD_X10_V3__1_Rotor_1",
+     "removed_mm3": 16163.5
+    },
+    {
+     "part": "knee_bend_motor_bracket_hip__1__1",
+     "body": "RL_RMD_X10_S2_MIR4__3_Stator_1",
+     "removed_mm3": 2001.9
+    },
+    {
+     "part": "hip_motor_bracket_v5_right_MIR__1__1",
+     "body": "RL_RMD_X10_S2_MIR4__3_Stator_1",
+     "removed_mm3": 3356.5
+    }
+   ],
+   "remachine": [
+    {
+     "part": "yaw_waist_adapter_motor_exal_MIR1__3__1",
+     "what": "make it in 7075-T6 aluminium (PLA is not strong enough here); 12 x M4 on PCD 55.0, 2 dowels 4.0 mm for the X8-120 flange"
+    }
+   ],
+   "conflicts": [
+    {
+     "part": "aero_finger_light",
+     "class": "hand",
+     "overlap_mm3": 17.7
+    },
+    {
+     "part": "aero_finger_steel",
+     "class": "hand",
+     "overlap_mm3": 27.2
+    },
+    {
+     "part": "aero_finger_navy",
+     "class": "hand",
+     "overlap_mm3": 1477.0
+    },
+    {
+     "part": "aero_finger_accent",
+     "class": "hand",
+     "overlap_mm3": 2144.8
+    }
+   ],
+   "mount_part": {
+    "part": "hip_motor_bracket_v5_right_MIR_1",
+    "body": "RL_RMD_X10_S2_MIR4__3_Stator_1",
+    "class": "printed",
+    "ring_r_mm": [
+     32.8,
+     49.4
+    ],
+    "ring_z_mm": [
+     -6.9,
+     3.1
+    ],
+    "sleeve": false,
+    "bolts": "10 x M3 on PCD 88.0 into the housing face (4 mm under the head), 2 locating pins 5.0 mm",
+    "pieces": 1,
+    "volume_change_mm3": 4465.5,
+    "boost": {
+     "variant": "lim",
+     "added_cm3": 5.91,
+     "added_g_pla": 7.3,
+     "head_web_mm": 4.0
+    }
+   },
+   "output_part": {
+    "part": "yaw_waist_adapter_motor_exal_MIR1__3__1",
+    "class": "aluminium",
+    "material": "7075-T6",
+    "new_part": true,
+    "bolts": "12 x M4 on PCD 55.0, 2 dowels 4.0 mm",
+    "volume_change_mm3": 5005.5
+   },
+   "still_inside_motor": [
+    {
+     "part": "aero_finger_light",
+     "class": "hand",
+     "overlap_mm3": 16.9
+    },
+    {
+     "part": "aero_finger_steel",
+     "class": "hand",
+     "overlap_mm3": 11.3
+    },
+    {
+     "part": "aero_finger_navy",
+     "class": "hand",
+     "overlap_mm3": 1274.8
+    },
+    {
+     "part": "aero_finger_accent",
+     "class": "hand",
+     "overlap_mm3": 2046.3
+    }
+   ],
+   "frame": {
+    "O_m": [
+     0.041756004095077515,
+     -0.14512695075749177,
+     1.1123729888086227
+    ],
+    "R": [
+     [
+      0.0,
+      1.0000000000000002,
+      -0.0
+     ],
+     [
+      0.17364796311995495,
+      -0.0,
+      -0.9848077908426045
+     ],
+     [
+      -0.9848077908426045,
+      0.0,
+      -0.17364796311995495
+     ]
+    ],
+    "joint_anchor_z_mm": 0.0,
+    "mount_face_z_mm": 3.13,
+    "ring_r_mm": [
+     32.8,
+     49.4
+    ],
+    "flange_face_z_mm": 0.13,
+    "flange_r_mm": 32.0,
+    "child_link": "RL_RMD_X10_S2_MIR4__3_Stator_1",
+    "parent_link": "PG_RMD_X10_V3__1_Rotor_1",
+    "peak_torque_Nm": 120.0
+   },
+   "pins_omitted_deg": [
+    292.5
+   ],
+   "pin_holes": []
+  },
+  {
+   "joint": "RL_knee_actuator_joint",
+   "slot": "knee",
+   "motor": "X10-200",
+   "output_face_mm": -0.87,
+   "mates": "hip_ex_al_base_MIR_1",
+   "mount": "front",
+   "stator_body": "RL_RMD_X10_S2_MIR4__3_Stator_1",
+   "output_body": "RL_RMD_X10_S2_MIR4Rotor_1",
+   "cut": [
+    {
+     "part": "hip_motor_bracket_v5_right_MIR_1",
+     "body": "RL_RMD_X10_S2_MIR4__3_Stator_1",
+     "removed_mm3": 4853.4
+    },
+    {
+     "part": "thigh_outer_encoder_mount__1__1",
+     "body": "RL_RMD_X10_S2_MIR4__3_Stator_1",
+     "removed_mm3": 336.4
+    },
+    {
+     "part": "limit_bracket_knee_1",
+     "body": "RL_RMD_X10_S2_MIR4__3_Stator_1",
+     "removed_mm3": 706.1
+    },
+    {
+     "part": "hip_motor_bracket_v5_right_MIR__1__1",
+     "body": "RL_RMD_X10_S2_MIR4__3_Stator_1",
+     "removed_mm3": 823.3
+    },
+    {
+     "part": "leg_pitch_elastic__3__1",
+     "body": "RL_RMD_X10_S2_MIR4__3_Stator_1",
+     "removed_mm3": 2228.2
+    },
+    {
+     "part": "leg_pitch_elastic_1",
+     "body": "RL_RMD_X10_S2_MIR4__3_Stator_1",
+     "removed_mm3": 2334.0
+    }
+   ],
+   "remachine": [
+    {
+     "part": "hip_ex_al_base_MIR_1",
+     "what": "12 x M5 on PCD 72.0, 3 dowels 4.0 mm (clearance holes) for the X10-200 flange"
+    }
+   ],
+   "conflicts": [],
+   "mount_part": {
+    "part": "hip_motor_bracket_v5_right_MIR__1__1",
+    "body": "RL_RMD_X10_S2_MIR4__3_Stator_1",
+    "class": "printed",
+    "ring_r_mm": [
+     54.3,
+     64.5
+    ],
+    "ring_z_mm": [
+     -1.4,
+     8.6
+    ],
+    "sleeve": false,
+    "bolts": "16 x M4 on PCD 116.5 into the housing face (4 mm under the head)",
+    "pieces": 1,
+    "volume_change_mm3": 17587.9
+   },
+   "output_part": {
+    "part": "hip_ex_al_base_MIR_1",
+    "class": "aluminium",
+    "bolts": "12 x M5 on PCD 72.0, 3 dowels 4.0 mm"
+   },
+   "still_inside_motor": [],
+   "frame": {
+    "O_m": [
+     -0.02995399385690689,
+     -0.19003077325474266,
+     1.0042326180446282
+    ],
+    "R": [
+     [
+      0.0,
+      1.0000000000000002,
+      -0.0
+     ],
+     [
+      -0.17364796311995495,
+      0.0,
+      0.9848077908426045
+     ],
+     [
+      0.9848077908426045,
+      0.0,
+      0.17364796311995495
+     ]
+    ],
+    "joint_anchor_z_mm": 0.0,
+    "mount_face_z_mm": 8.63,
+    "ring_r_mm": [
+     54.3,
+     64.5
+    ],
+    "flange_face_z_mm": -0.87,
+    "flange_r_mm": 42.5,
+    "child_link": "RL_RMD_X10_S2_MIR4Rotor_1",
+    "parent_link": "RL_RMD_X10_S2_MIR4__3_Stator_1",
+    "peak_torque_Nm": 170.0
+   }
+  }
+ ],
+ "parts": {
+  "LH_RMD_X8_Pro_MIR8_MIR1__3__1/arm_cuff_bicep_bracket_1": {
+   "class": "printed",
+   "volume_cm3": 23.5,
+   "old_volume_cm3": 39.61,
+   "pla_g": 29.1,
+   "notes": [
+    "LH_elbow_joint: cleared for the X8-120 (16107 mm3 removed)"
+   ],
+   "stl": "out/cad/parts/LH_elbow_joint/LH_RMD_X8_Pro_MIR8_MIR1__3__1__arm_cuff_bicep_bracket_1.stl"
+  },
+  "LH_RMD_X8_Pro_MIR8_MIR1__3__1/elbow_hangar_1": {
+   "class": "printed",
+   "volume_cm3": 13.38,
+   "old_volume_cm3": 20.41,
+   "pla_g": 16.6,
+   "notes": [
+    "LH_elbow_joint: cleared for the X8-120 (7031 mm3 removed)"
+   ],
+   "stl": "out/cad/parts/LH_elbow_joint/LH_RMD_X8_Pro_MIR8_MIR1__3__1__elbow_hangar_1.stl"
+  },
+  "LH_RMD_X8_Pro_MIR8_MIR1__3__1/elbow_hangar1_1": {
+   "class": "printed",
+   "volume_cm3": 30.06,
+   "old_volume_cm3": 20.66,
+   "pla_g": 37.3,
+   "notes": [
+    "LH_elbow_joint: mount for the X8-120: 10 x M3 on PCD 88.0 into the housing face (4 mm under the head), 2 locating pins 5.0 mm"
+   ],
+   "stl": "out/cad/parts/LH_elbow_joint/LH_RMD_X8_Pro_MIR8_MIR1__3__1__elbow_hangar1_1.stl"
+  },
+  "LH_bicep_motor_mate_1/bicep_motor_mate_1": {
+   "class": "printed",
+   "volume_cm3": 29.85,
+   "old_volume_cm3": 23.4,
+   "pla_g": 37.0,
+   "notes": [
+    "LH_elbow_joint: 5 mm hub pad + 12 x M4 on PCD 55.0, 2 dowels 4.0 mm for the X8-120 flange"
+   ],
+   "stl": "out/cad/parts/LH_elbow_joint/LH_bicep_motor_mate_1__bicep_motor_mate_1.stl"
+  },
+  "torso_RMD_X10__1_Rotor_1/shoulder_ex_al_interface__2__1": {
+   "class": "aluminium",
+   "volume_cm3": 27.38,
+   "old_volume_cm3": 27.9,
+   "pla_g": null,
+   "notes": [
+    "LH_pitch: RE-MACHINE: 85 mm3 relief for the X8-120",
+    "LH_pitch: RE-MACHINE: 12 x M4 on PCD 55.0, 2 dowels 4.0 mm clearance holes for the X8-120 flange"
+   ],
+   "stl": "out/cad/parts/LH_pitch/torso_RMD_X10__1_Rotor_1__shoulder_ex_al_interface__2__1.stl"
+  },
+  "LH_RMD_X8_Pro_MIR8_MIR1__1__1/shoulder_motor_bicep_rotor_bracket_1": {
+   "class": "printed",
+   "volume_cm3": 71.36,
+   "old_volume_cm3": 24.27,
+   "pla_g": 88.5,
+   "notes": [
+    "LH_pitch: cleared for the X8-120 (7520 mm3 removed)",
+    "LH_pitch: mount for the X8-120: 10 x M3 on PCD 88.0 into the housing face (4 mm under the head), 2 locating pins 5.0 mm; sleeve to the old bracket",
+    "LH_yaw: cleared for the X10-200 (897 mm3 removed)"
+   ],
+   "stl": "out/cad/parts/LH_pitch/LH_RMD_X8_Pro_MIR8_MIR1__1__1__shoulder_motor_bicep_rotor_bracket_1.stl"
+  },
+  "world/right_shoulder_motor_adapter_MIR_1": {
+   "class": "printed",
+   "volume_cm3": 74.29,
+   "old_volume_cm3": 99.47,
+   "pla_g": 92.1,
+   "notes": [
+    "LH_yaw: cleared for the X10-200 (25185 mm3 removed)"
+   ],
+   "stl": "out/cad/parts/LH_yaw/world__right_shoulder_motor_adapter_MIR_1.stl"
+  },
+  "world/rear_right_shoulder_MIR_1": {
+   "class": "printed",
+   "volume_cm3": 99.66,
+   "old_volume_cm3": 42.05,
+   "pla_g": 123.6,
+   "notes": [
+    "LH_yaw: cleared for the X10-200 (8940 mm3 removed)",
+    "LH_yaw: mount for the X10-200: 8 x M4 on PCD 115.6 into the back face (positions from the official model)"
+   ],
+   "stl": "out/cad/parts/LH_yaw/world__rear_right_shoulder_MIR_1.stl"
+  },
+  "torso_RMD_X10__1_Rotor_1/shoulder_roll_al_mot_MIR1__2__1": {
+   "class": "aluminium",
+   "volume_cm3": 13.98,
+   "old_volume_cm3": 13.98,
+   "pla_g": null,
+   "notes": [
+    "LH_yaw: RE-MACHINE: 12 x M5 on PCD 72.0, 3 dowels 4.0 mm clearance holes for the X10-200 flange"
+   ],
+   "stl": "out/cad/parts/LH_yaw/torso_RMD_X10__1_Rotor_1__shoulder_roll_al_mot_MIR1__2__1.stl"
+  },
+  "LL_double_bracket_10deg_MIR_MIR_MIR_1/bearing_sensor_adapter_1": {
+   "class": "printed",
+   "volume_cm3": 3.11,
+   "old_volume_cm3": 3.45,
+   "pla_g": 3.9,
+   "notes": [
+    "LL_Revolute67: cleared for the X6-60 (341 mm3 removed)"
+   ],
+   "stl": "out/cad/parts/LL_Revolute67/LL_double_bracket_10deg_MIR_MIR_MIR_1__bearing_sensor_adapter_1.stl"
+  },
+  "LL_double_bracket_10deg_MIR_MIR_MIR_1/bearing_sensor_adapter_arm_1": {
+   "class": "printed",
+   "volume_cm3": 8.24,
+   "old_volume_cm3": 8.58,
+   "pla_g": 10.2,
+   "notes": [
+    "LL_Revolute67: cleared for the X6-60 (335 mm3 removed)"
+   ],
+   "stl": "out/cad/parts/LL_Revolute67/LL_double_bracket_10deg_MIR_MIR_MIR_1__bearing_sensor_adapter_arm_1.stl"
+  },
+  "LL_double_bracket_10deg_MIR_MIR_MIR_1/motor_calf_exal_mount_3": {
+   "class": "printed",
+   "volume_cm3": 12.54,
+   "old_volume_cm3": 14.21,
+   "pla_g": 15.5,
+   "notes": [
+    "LL_Revolute67: cleared for the X6-60 (1671 mm3 removed)"
+   ],
+   "stl": "out/cad/parts/LL_Revolute67/LL_double_bracket_10deg_MIR_MIR_MIR_1__motor_calf_exal_mount_3.stl"
+  },
+  "LL_calf_motor_driver_ext_1/calf_motor_driver_ext_1": {
+   "class": "printed",
+   "volume_cm3": 37.44,
+   "old_volume_cm3": 39.04,
+   "pla_g": 46.4,
+   "notes": [
+    "LL_Revolute67: cleared for the X6-60 (88 mm3 removed)",
+    "LL_Revolute67: NEW PART in 7075-T6: 12 x M4 on PCD 44.0 for the X6-60 flange"
+   ],
+   "stl": "out/cad/parts/LL_Revolute67/LL_calf_motor_driver_ext_1__calf_motor_driver_ext_1.stl"
+  },
+  "LL_double_bracket_10deg_MIR_MIR_MIR_1/motor_calf_exal_mount_4": {
+   "class": "printed",
+   "volume_cm3": 40.15,
+   "old_volume_cm3": 14.21,
+   "pla_g": 49.8,
+   "notes": [
+    "LL_Revolute67: mount for the X6-60: 10 x M3 on PCD 72.5 into the housing face (4 mm under the head), 2 locating pins 5.0 mm"
+   ],
+   "stl": "out/cad/parts/LL_Revolute67/LL_double_bracket_10deg_MIR_MIR_MIR_1__motor_calf_exal_mount_4.stl"
+  },
+  "LL_double_bracket_10deg_MIR_MIR_MIR_1/motor_calf_exal_mount_1": {
+   "class": "printed",
+   "volume_cm3": 12.61,
+   "old_volume_cm3": 14.21,
+   "pla_g": 15.6,
+   "notes": [
+    "LL_Revolute81: cleared for the X6-60 (1601 mm3 removed)"
+   ],
+   "stl": "out/cad/parts/LL_Revolute81/LL_double_bracket_10deg_MIR_MIR_MIR_1__motor_calf_exal_mount_1.stl"
+  },
+  "LL_double_bracket_10deg_MIR_MIR_MIR_1/calf_lower_bracket_left_1": {
+   "class": "printed",
+   "volume_cm3": 33.39,
+   "old_volume_cm3": 34.81,
+   "pla_g": 41.4,
+   "notes": [
+    "LL_Revolute81: cleared for the X6-60 (1427 mm3 removed)"
+   ],
+   "stl": "out/cad/parts/LL_Revolute81/LL_double_bracket_10deg_MIR_MIR_MIR_1__calf_lower_bracket_left_1.stl"
+  },
+  "LL_double_bracket_10deg_MIR_MIR_MIR_1/bearing_sensor_adapter_2": {
+   "class": "printed",
+   "volume_cm3": 3.1,
+   "old_volume_cm3": 3.45,
+   "pla_g": 3.8,
+   "notes": [
+    "LL_Revolute81: cleared for the X6-60 (356 mm3 removed)"
+   ],
+   "stl": "out/cad/parts/LL_Revolute81/LL_double_bracket_10deg_MIR_MIR_MIR_1__bearing_sensor_adapter_2.stl"
+  },
+  "LL_double_bracket_10deg_MIR_MIR_MIR_1/bearing_sensor_adapter_arm_2": {
+   "class": "printed",
+   "volume_cm3": 8.22,
+   "old_volume_cm3": 8.58,
+   "pla_g": 10.2,
+   "notes": [
+    "LL_Revolute81: cleared for the X6-60 (352 mm3 removed)"
+   ],
+   "stl": "out/cad/parts/LL_Revolute81/LL_double_bracket_10deg_MIR_MIR_MIR_1__bearing_sensor_adapter_arm_2.stl"
+  },
+  "LL_double_bracket_10deg_MIR_MIR_MIR_1/motor_calf_exal_mount_2": {
+   "class": "printed",
+   "volume_cm3": 39.0,
+   "old_volume_cm3": 14.21,
+   "pla_g": 48.4,
+   "notes": [
+    "LL_Revolute81: mount for the X6-60: 10 x M3 on PCD 72.5 into the housing face (4 mm under the head), 2 locating pins 5.0 mm"
+   ],
+   "stl": "out/cad/parts/LL_Revolute81/LL_double_bracket_10deg_MIR_MIR_MIR_1__motor_calf_exal_mount_2.stl"
+  },
+  "LL_calf_motor_driver_ext_2/calf_motor_driver_ext_2": {
+   "class": "printed",
+   "volume_cm3": 37.54,
+   "old_volume_cm3": 39.04,
+   "pla_g": 46.5,
+   "notes": [
+    "LL_Revolute81: NEW PART in 7075-T6: 12 x M4 on PCD 44.0 for the X6-60 flange"
+   ],
+   "stl": "out/cad/parts/LL_Revolute81/LL_calf_motor_driver_ext_2__calf_motor_driver_ext_2.stl"
+  },
+  "PG_RMD_X10_V3Rotor_1/motor_yaw_cap__1__1": {
+   "class": "printed",
+   "volume_cm3": 1.37,
+   "old_volume_cm3": 17.55,
+   "pla_g": 1.7,
+   "notes": [
+    "LL_hip_joint: cleared for the X8-120 (16180 mm3 removed)"
+   ],
+   "stl": "out/cad/parts/LL_hip_joint/PG_RMD_X10_V3Rotor_1__motor_yaw_cap__1__1.stl"
+  },
+  "LL_RMD_X10_S2_MIR4__3_Stator_1/knee_bend_motor_bracket_hip__1__1": {
+   "class": "printed",
+   "volume_cm3": 7.17,
+   "old_volume_cm3": 9.17,
+   "pla_g": 8.9,
+   "notes": [
+    "LL_hip_joint: cleared for the X8-120 (2001 mm3 removed)"
+   ],
+   "stl": "out/cad/parts/LL_hip_joint/LL_RMD_X10_S2_MIR4__3_Stator_1__knee_bend_motor_bracket_hip__1__1.stl"
+  },
+  "LL_RMD_X10_S2_MIR4__3_Stator_1/hip_motor_bracket_v5_right_MIR__1__1": {
+   "class": "printed",
+   "volume_cm3": 71.02,
+   "old_volume_cm3": 53.88,
+   "pla_g": 88.1,
+   "notes": [
+    "LL_hip_joint: cleared for the X8-120 (3357 mm3 removed)",
+    "LL_knee_actuator_joint: cleared for the X10-200 (984 mm3 removed)",
+    "LL_knee_actuator_joint: mount for the X10-200: 16 x M4 on PCD 116.5 into the housing face (4 mm under the head)"
+   ],
+   "stl": "out/cad/parts/LL_hip_joint/LL_RMD_X10_S2_MIR4__3_Stator_1__hip_motor_bracket_v5_right_MIR__1__1.stl"
+  },
+  "LL_RMD_X10_S2_MIR4__3_Stator_1/hip_motor_bracket_v5_right_MIR_1": {
+   "class": "printed",
+   "volume_cm3": 53.96,
+   "old_volume_cm3": 53.88,
+   "pla_g": 66.9,
+   "notes": [
+    "LL_hip_joint: mount for the X8-120: 10 x M3 on PCD 88.0 into the housing face (4 mm under the head), 2 locating pins 5.0 mm",
+    "LL_knee_actuator_joint: cleared for the X10-200 (4513 mm3 removed)"
+   ],
+   "stl": "out/cad/parts/LL_hip_joint/LL_RMD_X10_S2_MIR4__3_Stator_1__hip_motor_bracket_v5_right_MIR_1.stl"
+  },
+  "PG_RMD_X10_V3Rotor_1/yaw_waist_adapter_motor_exal_MIR1__4__1": {
+   "class": "printed",
+   "volume_cm3": 42.41,
+   "old_volume_cm3": 37.41,
+   "pla_g": 52.6,
+   "notes": [
+    "LL_hip_joint: NEW PART in 7075-T6: 12 x M4 on PCD 55.0, 2 dowels 4.0 mm for the X8-120 flange"
+   ],
+   "stl": "out/cad/parts/LL_hip_joint/PG_RMD_X10_V3Rotor_1__yaw_waist_adapter_motor_exal_MIR1__4__1.stl"
+  },
+  "LL_RMD_X10_S2_MIR4__3_Stator_1/thigh_outer_encoder_mount__1__1": {
+   "class": "printed",
+   "volume_cm3": 25.07,
+   "old_volume_cm3": 25.47,
+   "pla_g": 31.1,
+   "notes": [
+    "LL_knee_actuator_joint: cleared for the X10-200 (402 mm3 removed)"
+   ],
+   "stl": "out/cad/parts/LL_knee_actuator_joint/LL_RMD_X10_S2_MIR4__3_Stator_1__thigh_outer_encoder_mount__1__1.stl"
+  },
+  "LL_RMD_X10_S2_MIR4__3_Stator_1/limit_bracket_knee_1": {
+   "class": "printed",
+   "volume_cm3": 8.69,
+   "old_volume_cm3": 9.53,
+   "pla_g": 10.8,
+   "notes": [
+    "LL_knee_actuator_joint: cleared for the X10-200 (844 mm3 removed)"
+   ],
+   "stl": "out/cad/parts/LL_knee_actuator_joint/LL_RMD_X10_S2_MIR4__3_Stator_1__limit_bracket_knee_1.stl"
+  },
+  "LL_RMD_X10_S2_MIR4__3_Stator_1/leg_pitch_elastic__3__1": {
+   "class": "printed",
+   "volume_cm3": 18.74,
+   "old_volume_cm3": 20.98,
+   "pla_g": 23.2,
+   "notes": [
+    "LL_knee_actuator_joint: cleared for the X10-200 (2238 mm3 removed)"
+   ],
+   "stl": "out/cad/parts/LL_knee_actuator_joint/LL_RMD_X10_S2_MIR4__3_Stator_1__leg_pitch_elastic__3__1.stl"
+  },
+  "LL_RMD_X10_S2_MIR4__3_Stator_1/leg_pitch_elastic_1": {
+   "class": "printed",
+   "volume_cm3": 18.64,
+   "old_volume_cm3": 20.98,
+   "pla_g": 23.1,
+   "notes": [
+    "LL_knee_actuator_joint: cleared for the X10-200 (2339 mm3 removed)"
+   ],
+   "stl": "out/cad/parts/LL_knee_actuator_joint/LL_RMD_X10_S2_MIR4__3_Stator_1__leg_pitch_elastic_1.stl"
+  },
+  "LL_RMD_X10_S2_MIR4Rotor_1/hip_ex_al_base_MIR_1": {
+   "class": "aluminium",
+   "volume_cm3": 117.22,
+   "old_volume_cm3": 124.41,
+   "pla_g": null,
+   "notes": [
+    "LL_knee_actuator_joint: RE-MACHINE: 178 mm3 relief for the X10-200",
+    "LL_knee_actuator_joint: RE-MACHINE: 12 x M5 on PCD 72.0, 3 dowels 4.0 mm clearance holes for the X10-200 flange"
+   ],
+   "stl": "out/cad/parts/LL_knee_actuator_joint/LL_RMD_X10_S2_MIR4Rotor_1__hip_ex_al_base_MIR_1.stl"
+  },
+  "world/butt_mag__1__1": {
+   "class": "printed",
+   "volume_cm3": 8.4,
+   "old_volume_cm3": 12.94,
+   "pla_g": 10.4,
+   "notes": [
+    "PG_left_leg_pitch: cleared for the X8-120 (4537 mm3 removed)"
+   ],
+   "stl": "out/cad/parts/PG_left_leg_pitch/world__butt_mag__1__1.stl"
+  },
+  "world/hip_motor_bracket_v5_right_MIR_MIR2_1": {
+   "class": "printed",
+   "volume_cm3": 47.17,
+   "old_volume_cm3": 53.88,
+   "pla_g": 58.5,
+   "notes": [
+    "PG_left_leg_pitch: cleared for the X8-120 (3355 mm3 removed)",
+    "PG_right_leg_pitch: cleared for the X8-120 (3355 mm3 removed)"
+   ],
+   "stl": "out/cad/parts/PG_left_leg_pitch/world__hip_motor_bracket_v5_right_MIR_MIR2_1.stl"
+  },
+  "world/bearing_torso_rocker_mount_rear_1": {
+   "class": "printed",
+   "volume_cm3": 13.23,
+   "old_volume_cm3": 14.52,
+   "pla_g": 16.4,
+   "notes": [
+    "PG_left_leg_pitch: cleared for the X8-120 (1287 mm3 removed)"
+   ],
+   "stl": "out/cad/parts/PG_left_leg_pitch/world__bearing_torso_rocker_mount_rear_1.stl"
+  },
+  "world/butt_center_rear_bracket_1": {
+   "class": "printed",
+   "volume_cm3": 111.17,
+   "old_volume_cm3": 22.97,
+   "pla_g": 137.9,
+   "notes": [
+    "PG_left_leg_pitch: mount for the X8-120: 10 x M3 on PCD 88.0 into the housing face (4 mm under the head), 2 locating pins 5.0 mm",
+    "PG_right_leg_pitch: mount for the X8-120: 10 x M3 on PCD 88.0 into the housing face (4 mm under the head), 2 locating pins 5.0 mm"
+   ],
+   "stl": "out/cad/parts/PG_left_leg_pitch/world__butt_center_rear_bracket_1.stl"
+  },
+  "PG_RMD_X10_S2_MIR4__2_Rotor_1/yaw_waist_adapter_motor_exal_MIR1__2__1": {
+   "class": "printed",
+   "volume_cm3": 40.79,
+   "old_volume_cm3": 37.41,
+   "pla_g": 50.6,
+   "notes": [
+    "PG_left_leg_pitch: NEW PART in 7075-T6: 12 x M4 on PCD 55.0, 2 dowels 4.0 mm for the X8-120 flange"
+   ],
+   "stl": "out/cad/parts/PG_left_leg_pitch/PG_RMD_X10_S2_MIR4__2_Rotor_1__yaw_waist_adapter_motor_exal_MIR1__2__1.stl"
+  },
+  "PG_RMD_X10_S2_MIR4__2_Rotor_1/hip_roll_al_bracket_1": {
+   "class": "aluminium",
+   "volume_cm3": 81.16,
+   "old_volume_cm3": 84.33,
+   "pla_g": null,
+   "notes": [
+    "PG_left_leg_roll: RE-MACHINE: 3178 mm3 relief for the X8-120"
+   ],
+   "stl": "out/cad/parts/PG_left_leg_roll/PG_RMD_X10_S2_MIR4__2_Rotor_1__hip_roll_al_bracket_1.stl"
+  },
+  "PG_RMD_X10_S2_MIR4__2_Rotor_1/hip_roll_front_bracket_strap_motor__1__1": {
+   "class": "printed",
+   "volume_cm3": 13.73,
+   "old_volume_cm3": 14.69,
+   "pla_g": 17.0,
+   "notes": [
+    "PG_left_leg_roll: cleared for the X8-120 (955 mm3 removed)"
+   ],
+   "stl": "out/cad/parts/PG_left_leg_roll/PG_RMD_X10_S2_MIR4__2_Rotor_1__hip_roll_front_bracket_strap_motor__1__1.stl"
+  },
+  "PG_RMD_X10_V3Rotor_1/pelvicgirdle_2020_100mm__1___1__1": {
+   "class": "aluminium",
+   "volume_cm3": 19.6,
+   "old_volume_cm3": 19.61,
+   "pla_g": null,
+   "notes": [
+    "PG_left_leg_roll: RE-MACHINE: 18 mm3 relief for the X8-120"
+   ],
+   "stl": "out/cad/parts/PG_left_leg_roll/PG_RMD_X10_V3Rotor_1__pelvicgirdle_2020_100mm__1___1__1.stl"
+  },
+  "PG_RMD_X10_V3Rotor_1/hip_roll_al_mot_MIR2__3__1": {
+   "class": "aluminium",
+   "volume_cm3": 24.63,
+   "old_volume_cm3": 24.67,
+   "pla_g": null,
+   "notes": [
+    "PG_left_leg_roll: RE-MACHINE: 49 mm3 relief for the X8-120"
+   ],
+   "stl": "out/cad/parts/PG_left_leg_roll/PG_RMD_X10_V3Rotor_1__hip_roll_al_mot_MIR2__3__1.stl"
+  },
+  "PG_RMD_X10_V3Rotor_1/hip_roll_al_mot_MIR2_1": {
+   "class": "aluminium",
+   "volume_cm3": 24.18,
+   "old_volume_cm3": 24.67,
+   "pla_g": null,
+   "notes": [
+    "PG_left_leg_roll: RE-MACHINE: 49 mm3 relief for the X8-120",
+    "PG_left_leg_roll: RE-MACHINE: 12 x M4 on PCD 55.0, 2 dowels 4.0 mm clearance holes for the X8-120 flange"
+   ],
+   "stl": "out/cad/parts/PG_left_leg_roll/PG_RMD_X10_V3Rotor_1__hip_roll_al_mot_MIR2_1.stl"
+  },
+  "PG_RMD_X10_S2_MIR4__2_Rotor_1/hip_roll_al_bracket_MIR__1__1": {
+   "class": "aluminium",
+   "volume_cm3": 84.25,
+   "old_volume_cm3": 84.34,
+   "pla_g": null,
+   "notes": [
+    "PG_left_leg_roll: RE-MACHINE as the X8-120 mount: 10 x M3 on PCD 88.0 into the housing face (4 mm under the head), 2 locating pins 5.0 mm"
+   ],
+   "stl": "out/cad/parts/PG_left_leg_roll/PG_RMD_X10_S2_MIR4__2_Rotor_1__hip_roll_al_bracket_MIR__1__1.stl"
+  },
+  "world/butt_mag_1": {
+   "class": "printed",
+   "volume_cm3": 8.59,
+   "old_volume_cm3": 12.94,
+   "pla_g": 10.6,
+   "notes": [
+    "PG_right_leg_pitch: cleared for the X8-120 (4355 mm3 removed)"
+   ],
+   "stl": "out/cad/parts/PG_right_leg_pitch/world__butt_mag_1.stl"
+  },
+  "world/bearing_torso_rocker_mount_rear_MIR_1": {
+   "class": "printed",
+   "volume_cm3": 13.23,
+   "old_volume_cm3": 14.52,
+   "pla_g": 16.4,
+   "notes": [
+    "PG_right_leg_pitch: cleared for the X8-120 (1287 mm3 removed)"
+   ],
+   "stl": "out/cad/parts/PG_right_leg_pitch/world__bearing_torso_rocker_mount_rear_MIR_1.stl"
+  },
+  "PG_RMD_X10_S2_MIR4__1_Rotor_1/yaw_waist_adapter_motor_exal_MIR1__1___1__1": {
+   "class": "printed",
+   "volume_cm3": 40.52,
+   "old_volume_cm3": 37.41,
+   "pla_g": 50.2,
+   "notes": [
+    "PG_right_leg_pitch: cleared for the X8-120 (125 mm3 removed)",
+    "PG_right_leg_pitch: NEW PART in 7075-T6: 12 x M4 on PCD 55.0, 2 dowels 4.0 mm for the X8-120 flange"
+   ],
+   "stl": "out/cad/parts/PG_right_leg_pitch/PG_RMD_X10_S2_MIR4__1_Rotor_1__yaw_waist_adapter_motor_exal_MIR1__1___1__1.stl"
+  },
+  "PG_RMD_X10_S2_MIR4__1_Rotor_1/hip_roll_al_bracket_MIR_1": {
+   "class": "aluminium",
+   "volume_cm3": 81.06,
+   "old_volume_cm3": 84.33,
+   "pla_g": null,
+   "notes": [
+    "PG_right_leg_roll: RE-MACHINE: 3272 mm3 relief for the X8-120"
+   ],
+   "stl": "out/cad/parts/PG_right_leg_roll/PG_RMD_X10_S2_MIR4__1_Rotor_1__hip_roll_al_bracket_MIR_1.stl"
+  },
+  "PG_RMD_X10_S2_MIR4__1_Rotor_1/hip_roll_front_bracket_strap_motor__2__1": {
+   "class": "printed",
+   "volume_cm3": 13.7,
+   "old_volume_cm3": 14.69,
+   "pla_g": 17.0,
+   "notes": [
+    "PG_right_leg_roll: cleared for the X8-120 (984 mm3 removed)"
+   ],
+   "stl": "out/cad/parts/PG_right_leg_roll/PG_RMD_X10_S2_MIR4__1_Rotor_1__hip_roll_front_bracket_strap_motor__2__1.stl"
+  },
+  "PG_RMD_X10_S2_MIR4__1_Rotor_1/hip_roll_al_bracket__1__1": {
+   "class": "aluminium",
+   "volume_cm3": 84.25,
+   "old_volume_cm3": 84.34,
+   "pla_g": null,
+   "notes": [
+    "PG_right_leg_roll: RE-MACHINE as the X8-120 mount: 10 x M3 on PCD 88.0 into the housing face (4 mm under the head), 2 locating pins 5.0 mm"
+   ],
+   "stl": "out/cad/parts/PG_right_leg_roll/PG_RMD_X10_S2_MIR4__1_Rotor_1__hip_roll_al_bracket__1__1.stl"
+  },
+  "PG_RMD_X10_V3__1_Rotor_1/hip_roll_al_mot_MIR2__2__1": {
+   "class": "aluminium",
+   "volume_cm3": 24.24,
+   "old_volume_cm3": 24.67,
+   "pla_g": null,
+   "notes": [
+    "PG_right_leg_roll: RE-MACHINE: 12 x M4 on PCD 55.0, 2 dowels 4.0 mm clearance holes for the X8-120 flange"
+   ],
+   "stl": "out/cad/parts/PG_right_leg_roll/PG_RMD_X10_V3__1_Rotor_1__hip_roll_al_mot_MIR2__2__1.stl"
+  },
+  "RH_RMD_X8_Pro_MIR8_MIR1__3__1/arm_cuff_bicep_bracket_1": {
+   "class": "printed",
+   "volume_cm3": 23.5,
+   "old_volume_cm3": 39.61,
+   "pla_g": 29.1,
+   "notes": [
+    "RH_elbow_joint: cleared for the X8-120 (16108 mm3 removed)"
+   ],
+   "stl": "out/cad/parts/LH_elbow_joint/RH_RMD_X8_Pro_MIR8_MIR1__3__1__arm_cuff_bicep_bracket_1.stl"
+  },
+  "RH_RMD_X8_Pro_MIR8_MIR1__3__1/elbow_hangar_1": {
+   "class": "printed",
+   "volume_cm3": 13.37,
+   "old_volume_cm3": 20.41,
+   "pla_g": 16.6,
+   "notes": [
+    "RH_elbow_joint: cleared for the X8-120 (7035 mm3 removed)"
+   ],
+   "stl": "out/cad/parts/LH_elbow_joint/RH_RMD_X8_Pro_MIR8_MIR1__3__1__elbow_hangar_1.stl"
+  },
+  "RH_RMD_X8_Pro_MIR8_MIR1__3__1/elbow_hangar1_1": {
+   "class": "printed",
+   "volume_cm3": 30.28,
+   "old_volume_cm3": 20.66,
+   "pla_g": 37.6,
+   "notes": [
+    "RH_elbow_joint: mount for the X8-120: 10 x M3 on PCD 88.0 into the housing face (4 mm under the head), 2 locating pins 5.0 mm"
+   ],
+   "stl": "out/cad/parts/LH_elbow_joint/RH_RMD_X8_Pro_MIR8_MIR1__3__1__elbow_hangar1_1.stl"
+  },
+  "RH_bicep_motor_mate_1/bicep_motor_mate_1": {
+   "class": "printed",
+   "volume_cm3": 29.88,
+   "old_volume_cm3": 23.4,
+   "pla_g": 37.0,
+   "notes": [
+    "RH_elbow_joint: 5 mm hub pad + 12 x M4 on PCD 55.0, 2 dowels 4.0 mm for the X8-120 flange"
+   ],
+   "stl": "out/cad/parts/LH_elbow_joint/RH_bicep_motor_mate_1__bicep_motor_mate_1.stl"
+  },
+  "RH_RMD_X8_Pro_MIR8_MIR1__1__1/shoulder_motor_bicep_rotor_bracket_1": {
+   "class": "printed",
+   "volume_cm3": 71.36,
+   "old_volume_cm3": 24.27,
+   "pla_g": 88.5,
+   "notes": [
+    "RH_pitch: cleared for the X8-120 (7536 mm3 removed)",
+    "RH_pitch: mount for the X8-120: 10 x M3 on PCD 88.0 into the housing face (4 mm under the head), 2 locating pins 5.0 mm; sleeve to the old bracket",
+    "RH_yaw: cleared for the X10-200 (953 mm3 removed)"
+   ],
+   "stl": "out/cad/parts/LH_pitch/RH_RMD_X8_Pro_MIR8_MIR1__1__1__shoulder_motor_bicep_rotor_bracket_1.stl"
+  },
+  "torso_RMD_X10Rotot_1/shoulder_ex_al_interface__2__1": {
+   "class": "aluminium",
+   "volume_cm3": 27.46,
+   "old_volume_cm3": 27.9,
+   "pla_g": null,
+   "notes": [
+    "RH_pitch: RE-MACHINE: 12 x M4 on PCD 55.0, 2 dowels 4.0 mm clearance holes for the X8-120 flange"
+   ],
+   "stl": "out/cad/parts/LH_pitch/torso_RMD_X10Rotot_1__shoulder_ex_al_interface__2__1.stl"
+  },
+  "world/rear_right_shoulder_1": {
+   "class": "printed",
+   "volume_cm3": 33.2,
+   "old_volume_cm3": 42.05,
+   "pla_g": 41.2,
+   "notes": [
+    "RH_yaw: cleared for the X10-200 (8855 mm3 removed)"
+   ],
+   "stl": "out/cad/parts/RH_yaw/world__rear_right_shoulder_1.stl"
+  },
+  "world/right_shoulder_motor_adapter_1": {
+   "class": "printed",
+   "volume_cm3": 151.22,
+   "old_volume_cm3": 99.47,
+   "pla_g": 187.5,
+   "notes": [
+    "RH_yaw: cleared for the X10-200 (25185 mm3 removed)",
+    "RH_yaw: mount for the X10-200: 8 x M4 on PCD 115.6 into the back face (positions from the official model)"
+   ],
+   "stl": "out/cad/parts/RH_yaw/world__right_shoulder_motor_adapter_1.stl"
+  },
+  "torso_RMD_X10Rotot_1/rightarm_2020_100mm__9__1": {
+   "class": "aluminium",
+   "volume_cm3": 19.6,
+   "old_volume_cm3": 19.61,
+   "pla_g": null,
+   "notes": [
+    "RH_yaw: RE-MACHINE: 12 mm3 relief for the X10-200"
+   ],
+   "stl": "out/cad/parts/RH_yaw/torso_RMD_X10Rotot_1__rightarm_2020_100mm__9__1.stl"
+  },
+  "torso_RMD_X10Rotot_1/shoulder_roll_al_mot_MIR1__1__1": {
+   "class": "aluminium",
+   "volume_cm3": 13.95,
+   "old_volume_cm3": 13.98,
+   "pla_g": null,
+   "notes": [
+    "RH_yaw: RE-MACHINE: 33 mm3 relief for the X10-200"
+   ],
+   "stl": "out/cad/parts/RH_yaw/torso_RMD_X10Rotot_1__shoulder_roll_al_mot_MIR1__1__1.stl"
+  },
+  "torso_RMD_X10Rotot_1/shoulder_roll_al_mot_MIR1__2__1": {
+   "class": "aluminium",
+   "volume_cm3": 13.95,
+   "old_volume_cm3": 13.98,
+   "pla_g": null,
+   "notes": [
+    "RH_yaw: RE-MACHINE: 33 mm3 relief for the X10-200",
+    "RH_yaw: RE-MACHINE: 12 x M5 on PCD 72.0, 3 dowels 4.0 mm clearance holes for the X10-200 flange"
+   ],
+   "stl": "out/cad/parts/LH_yaw/torso_RMD_X10Rotot_1__shoulder_roll_al_mot_MIR1__2__1.stl"
+  },
+  "RL_double_bracket_10deg_MIR_MIR_MIR_1/bearing_sensor_adapter_1": {
+   "class": "printed",
+   "volume_cm3": 3.11,
+   "old_volume_cm3": 3.45,
+   "pla_g": 3.9,
+   "notes": [
+    "RL_Revolute67: cleared for the X6-60 (341 mm3 removed)"
+   ],
+   "stl": "out/cad/parts/LL_Revolute67/RL_double_bracket_10deg_MIR_MIR_MIR_1__bearing_sensor_adapter_1.stl"
+  },
+  "RL_double_bracket_10deg_MIR_MIR_MIR_1/bearing_sensor_adapter_arm_1": {
+   "class": "printed",
+   "volume_cm3": 8.24,
+   "old_volume_cm3": 8.58,
+   "pla_g": 10.2,
+   "notes": [
+    "RL_Revolute67: cleared for the X6-60 (335 mm3 removed)"
+   ],
+   "stl": "out/cad/parts/LL_Revolute67/RL_double_bracket_10deg_MIR_MIR_MIR_1__bearing_sensor_adapter_arm_1.stl"
+  },
+  "RL_double_bracket_10deg_MIR_MIR_MIR_1/motor_calf_exal_mount_3": {
+   "class": "printed",
+   "volume_cm3": 12.54,
+   "old_volume_cm3": 14.21,
+   "pla_g": 15.5,
+   "notes": [
+    "RL_Revolute67: cleared for the X6-60 (1671 mm3 removed)"
+   ],
+   "stl": "out/cad/parts/LL_Revolute67/RL_double_bracket_10deg_MIR_MIR_MIR_1__motor_calf_exal_mount_3.stl"
+  },
+  "RL_calf_motor_driver_ext_1/calf_motor_driver_ext_1": {
+   "class": "printed",
+   "volume_cm3": 37.47,
+   "old_volume_cm3": 39.04,
+   "pla_g": 46.5,
+   "notes": [
+    "RL_Revolute67: cleared for the X6-60 (55 mm3 removed)",
+    "RL_Revolute67: NEW PART in 7075-T6: 12 x M4 on PCD 44.0 for the X6-60 flange"
+   ],
+   "stl": "out/cad/parts/LL_Revolute67/RL_calf_motor_driver_ext_1__calf_motor_driver_ext_1.stl"
+  },
+  "RL_double_bracket_10deg_MIR_MIR_MIR_1/motor_calf_exal_mount_4": {
+   "class": "printed",
+   "volume_cm3": 40.19,
+   "old_volume_cm3": 14.21,
+   "pla_g": 49.8,
+   "notes": [
+    "RL_Revolute67: mount for the X6-60: 10 x M3 on PCD 72.5 into the housing face (4 mm under the head), 2 locating pins 5.0 mm"
+   ],
+   "stl": "out/cad/parts/LL_Revolute67/RL_double_bracket_10deg_MIR_MIR_MIR_1__motor_calf_exal_mount_4.stl"
+  },
+  "RL_double_bracket_10deg_MIR_MIR_MIR_1/motor_calf_exal_mount_1": {
+   "class": "printed",
+   "volume_cm3": 12.61,
+   "old_volume_cm3": 14.21,
+   "pla_g": 15.6,
+   "notes": [
+    "RL_Revolute81: cleared for the X6-60 (1601 mm3 removed)"
+   ],
+   "stl": "out/cad/parts/LL_Revolute81/RL_double_bracket_10deg_MIR_MIR_MIR_1__motor_calf_exal_mount_1.stl"
+  },
+  "RL_double_bracket_10deg_MIR_MIR_MIR_1/calf_lower_bracket_left_1": {
+   "class": "printed",
+   "volume_cm3": 33.39,
+   "old_volume_cm3": 34.81,
+   "pla_g": 41.4,
+   "notes": [
+    "RL_Revolute81: cleared for the X6-60 (1427 mm3 removed)"
+   ],
+   "stl": "out/cad/parts/LL_Revolute81/RL_double_bracket_10deg_MIR_MIR_MIR_1__calf_lower_bracket_left_1.stl"
+  },
+  "RL_double_bracket_10deg_MIR_MIR_MIR_1/bearing_sensor_adapter_2": {
+   "class": "printed",
+   "volume_cm3": 3.1,
+   "old_volume_cm3": 3.45,
+   "pla_g": 3.8,
+   "notes": [
+    "RL_Revolute81: cleared for the X6-60 (356 mm3 removed)"
+   ],
+   "stl": "out/cad/parts/LL_Revolute81/RL_double_bracket_10deg_MIR_MIR_MIR_1__bearing_sensor_adapter_2.stl"
+  },
+  "RL_double_bracket_10deg_MIR_MIR_MIR_1/bearing_sensor_adapter_arm_2": {
+   "class": "printed",
+   "volume_cm3": 8.22,
+   "old_volume_cm3": 8.58,
+   "pla_g": 10.2,
+   "notes": [
+    "RL_Revolute81: cleared for the X6-60 (352 mm3 removed)"
+   ],
+   "stl": "out/cad/parts/LL_Revolute81/RL_double_bracket_10deg_MIR_MIR_MIR_1__bearing_sensor_adapter_arm_2.stl"
+  },
+  "RL_double_bracket_10deg_MIR_MIR_MIR_1/motor_calf_exal_mount_2": {
+   "class": "printed",
+   "volume_cm3": 39.0,
+   "old_volume_cm3": 14.21,
+   "pla_g": 48.4,
+   "notes": [
+    "RL_Revolute81: mount for the X6-60: 10 x M3 on PCD 72.5 into the housing face (4 mm under the head), 2 locating pins 5.0 mm"
+   ],
+   "stl": "out/cad/parts/LL_Revolute81/RL_double_bracket_10deg_MIR_MIR_MIR_1__motor_calf_exal_mount_2.stl"
+  },
+  "RL_calf_motor_driver_ext_2/calf_motor_driver_ext_2": {
+   "class": "printed",
+   "volume_cm3": 37.54,
+   "old_volume_cm3": 39.04,
+   "pla_g": 46.5,
+   "notes": [
+    "RL_Revolute81: NEW PART in 7075-T6: 12 x M4 on PCD 44.0 for the X6-60 flange"
+   ],
+   "stl": "out/cad/parts/LL_Revolute81/RL_calf_motor_driver_ext_2__calf_motor_driver_ext_2.stl"
+  },
+  "PG_RMD_X10_V3__1_Rotor_1/motor_yaw_cap_1": {
+   "class": "printed",
+   "volume_cm3": 1.39,
+   "old_volume_cm3": 17.55,
+   "pla_g": 1.7,
+   "notes": [
+    "RL_hip_joint: cleared for the X8-120 (16163 mm3 removed)"
+   ],
+   "stl": "out/cad/parts/RL_hip_joint/PG_RMD_X10_V3__1_Rotor_1__motor_yaw_cap_1.stl"
+  },
+  "RL_RMD_X10_S2_MIR4__3_Stator_1/knee_bend_motor_bracket_hip__1__1": {
+   "class": "printed",
+   "volume_cm3": 7.17,
+   "old_volume_cm3": 9.17,
+   "pla_g": 8.9,
+   "notes": [
+    "RL_hip_joint: cleared for the X8-120 (2002 mm3 removed)"
+   ],
+   "stl": "out/cad/parts/LL_hip_joint/RL_RMD_X10_S2_MIR4__3_Stator_1__knee_bend_motor_bracket_hip__1__1.stl"
+  },
+  "RL_RMD_X10_S2_MIR4__3_Stator_1/hip_motor_bracket_v5_right_MIR__1__1": {
+   "class": "printed",
+   "volume_cm3": 71.47,
+   "old_volume_cm3": 53.88,
+   "pla_g": 88.6,
+   "notes": [
+    "RL_hip_joint: cleared for the X8-120 (3357 mm3 removed)",
+    "RL_knee_actuator_joint: cleared for the X10-200 (823 mm3 removed)",
+    "RL_knee_actuator_joint: mount for the X10-200: 16 x M4 on PCD 116.5 into the housing face (4 mm under the head)"
+   ],
+   "stl": "out/cad/parts/LL_hip_joint/RL_RMD_X10_S2_MIR4__3_Stator_1__hip_motor_bracket_v5_right_MIR__1__1.stl"
+  },
+  "RL_RMD_X10_S2_MIR4__3_Stator_1/hip_motor_bracket_v5_right_MIR_1": {
+   "class": "printed",
+   "volume_cm3": 53.49,
+   "old_volume_cm3": 53.88,
+   "pla_g": 66.3,
+   "notes": [
+    "RL_hip_joint: mount for the X8-120: 10 x M3 on PCD 88.0 into the housing face (4 mm under the head), 2 locating pins 5.0 mm",
+    "RL_knee_actuator_joint: cleared for the X10-200 (4853 mm3 removed)"
+   ],
+   "stl": "out/cad/parts/LL_hip_joint/RL_RMD_X10_S2_MIR4__3_Stator_1__hip_motor_bracket_v5_right_MIR_1.stl"
+  },
+  "PG_RMD_X10_V3__1_Rotor_1/yaw_waist_adapter_motor_exal_MIR1__3__1": {
+   "class": "printed",
+   "volume_cm3": 42.42,
+   "old_volume_cm3": 37.41,
+   "pla_g": 52.6,
+   "notes": [
+    "RL_hip_joint: NEW PART in 7075-T6: 12 x M4 on PCD 55.0, 2 dowels 4.0 mm for the X8-120 flange"
+   ],
+   "stl": "out/cad/parts/RL_hip_joint/PG_RMD_X10_V3__1_Rotor_1__yaw_waist_adapter_motor_exal_MIR1__3__1.stl"
+  },
+  "RL_RMD_X10_S2_MIR4__3_Stator_1/thigh_outer_encoder_mount__1__1": {
+   "class": "printed",
+   "volume_cm3": 25.13,
+   "old_volume_cm3": 25.47,
+   "pla_g": 31.2,
+   "notes": [
+    "RL_knee_actuator_joint: cleared for the X10-200 (336 mm3 removed)"
+   ],
+   "stl": "out/cad/parts/LL_knee_actuator_joint/RL_RMD_X10_S2_MIR4__3_Stator_1__thigh_outer_encoder_mount__1__1.stl"
+  },
+  "RL_RMD_X10_S2_MIR4__3_Stator_1/limit_bracket_knee_1": {
+   "class": "printed",
+   "volume_cm3": 8.83,
+   "old_volume_cm3": 9.53,
+   "pla_g": 10.9,
+   "notes": [
+    "RL_knee_actuator_joint: cleared for the X10-200 (706 mm3 removed)"
+   ],
+   "stl": "out/cad/parts/LL_knee_actuator_joint/RL_RMD_X10_S2_MIR4__3_Stator_1__limit_bracket_knee_1.stl"
+  },
+  "RL_RMD_X10_S2_MIR4__3_Stator_1/leg_pitch_elastic__3__1": {
+   "class": "printed",
+   "volume_cm3": 18.75,
+   "old_volume_cm3": 20.98,
+   "pla_g": 23.3,
+   "notes": [
+    "RL_knee_actuator_joint: cleared for the X10-200 (2228 mm3 removed)"
+   ],
+   "stl": "out/cad/parts/LL_knee_actuator_joint/RL_RMD_X10_S2_MIR4__3_Stator_1__leg_pitch_elastic__3__1.stl"
+  },
+  "RL_RMD_X10_S2_MIR4__3_Stator_1/leg_pitch_elastic_1": {
+   "class": "printed",
+   "volume_cm3": 18.65,
+   "old_volume_cm3": 20.98,
+   "pla_g": 23.1,
+   "notes": [
+    "RL_knee_actuator_joint: cleared for the X10-200 (2334 mm3 removed)"
+   ],
+   "stl": "out/cad/parts/LL_knee_actuator_joint/RL_RMD_X10_S2_MIR4__3_Stator_1__leg_pitch_elastic_1.stl"
+  },
+  "RL_RMD_X10_S2_MIR4Rotor_1/hip_ex_al_base_MIR_1": {
+   "class": "aluminium",
+   "volume_cm3": 117.45,
+   "old_volume_cm3": 124.41,
+   "pla_g": null,
+   "notes": [
+    "RL_knee_actuator_joint: RE-MACHINE: 12 x M5 on PCD 72.0, 3 dowels 4.0 mm clearance holes for the X10-200 flange"
+   ],
+   "stl": "out/cad/parts/LL_knee_actuator_joint/RL_RMD_X10_S2_MIR4Rotor_1__hip_ex_al_base_MIR_1.stl"
+  },
+  "LH_RMD_X8_Pro_MIR8_MIR1__3__1/ACT_X8-120_LH_elbow_joint": {
+   "class": "motor",
+   "volume_cm3": 83.81,
+   "old_volume_cm3": null,
+   "pla_g": null,
+   "notes": [],
+   "stl": "out/cad/parts/misc/LH_RMD_X8_Pro_MIR8_MIR1__3__1__ACT_X8-120_LH_elbow_joint.stl"
+  },
+  "LH_bicep_motor_mate_1/ACT_X8-120_LH_elbow_joint_flange": {
+   "class": "motor",
+   "volume_cm3": 25.27,
+   "old_volume_cm3": null,
+   "pla_g": null,
+   "notes": [],
+   "stl": "out/cad/parts/misc/LH_bicep_motor_mate_1__ACT_X8-120_LH_elbow_joint_flange.stl"
+  },
+  "LH_RMD_X8_Pro_MIR8_MIR1__1__1/ACT_X8-120_LH_pitch": {
+   "class": "motor",
+   "volume_cm3": 83.81,
+   "old_volume_cm3": null,
+   "pla_g": null,
+   "notes": [],
+   "stl": "out/cad/parts/misc/LH_RMD_X8_Pro_MIR8_MIR1__1__1__ACT_X8-120_LH_pitch.stl"
+  },
+  "torso_RMD_X10__1_Rotor_1/ACT_X8-120_LH_pitch_flange": {
+   "class": "motor",
+   "volume_cm3": 25.27,
+   "old_volume_cm3": null,
+   "pla_g": null,
+   "notes": [],
+   "stl": "out/cad/parts/misc/torso_RMD_X10__1_Rotor_1__ACT_X8-120_LH_pitch_flange.stl"
+  },
+  "world/ACT_X10-200_LH_yaw": {
+   "class": "motor",
+   "volume_cm3": 139.58,
+   "old_volume_cm3": null,
+   "pla_g": null,
+   "notes": [],
+   "stl": "out/cad/parts/misc/world__ACT_X10-200_LH_yaw.stl"
+  },
+  "torso_RMD_X10__1_Rotor_1/ACT_X10-200_LH_yaw_flange": {
+   "class": "motor",
+   "volume_cm3": 32.16,
+   "old_volume_cm3": null,
+   "pla_g": null,
+   "notes": [],
+   "stl": "out/cad/parts/misc/torso_RMD_X10__1_Rotor_1__ACT_X10-200_LH_yaw_flange.stl"
+  },
+  "LL_double_bracket_10deg_MIR_MIR_MIR_1/ACT_X6-60_LL_Revolute67": {
+   "class": "motor",
+   "volume_cm3": 55.57,
+   "old_volume_cm3": null,
+   "pla_g": null,
+   "notes": [],
+   "stl": "out/cad/parts/misc/LL_double_bracket_10deg_MIR_MIR_MIR_1__ACT_X6-60_LL_Revolute67.stl"
+  },
+  "LL_calf_motor_driver_ext_1/ACT_X6-60_LL_Revolute67_flange": {
+   "class": "motor",
+   "volume_cm3": 11.98,
+   "old_volume_cm3": null,
+   "pla_g": null,
+   "notes": [],
+   "stl": "out/cad/parts/misc/LL_calf_motor_driver_ext_1__ACT_X6-60_LL_Revolute67_flange.stl"
+  },
+  "LL_double_bracket_10deg_MIR_MIR_MIR_1/ACT_X6-60_LL_Revolute81": {
+   "class": "motor",
+   "volume_cm3": 55.57,
+   "old_volume_cm3": null,
+   "pla_g": null,
+   "notes": [],
+   "stl": "out/cad/parts/misc/LL_double_bracket_10deg_MIR_MIR_MIR_1__ACT_X6-60_LL_Revolute81.stl"
+  },
+  "LL_calf_motor_driver_ext_2/ACT_X6-60_LL_Revolute81_flange": {
+   "class": "motor",
+   "volume_cm3": 11.98,
+   "old_volume_cm3": null,
+   "pla_g": null,
+   "notes": [],
+   "stl": "out/cad/parts/misc/LL_calf_motor_driver_ext_2__ACT_X6-60_LL_Revolute81_flange.stl"
+  },
+  "LL_RMD_X10_S2_MIR4__3_Stator_1/ACT_X8-120_LL_hip_joint": {
+   "class": "motor",
+   "volume_cm3": 83.81,
+   "old_volume_cm3": null,
+   "pla_g": null,
+   "notes": [],
+   "stl": "out/cad/parts/misc/LL_RMD_X10_S2_MIR4__3_Stator_1__ACT_X8-120_LL_hip_joint.stl"
+  },
+  "PG_RMD_X10_V3Rotor_1/ACT_X8-120_LL_hip_joint_flange": {
+   "class": "motor",
+   "volume_cm3": 25.27,
+   "old_volume_cm3": null,
+   "pla_g": null,
+   "notes": [],
+   "stl": "out/cad/parts/misc/PG_RMD_X10_V3Rotor_1__ACT_X8-120_LL_hip_joint_flange.stl"
+  },
+  "LL_RMD_X10_S2_MIR4__3_Stator_1/ACT_X10-200_LL_knee_actuator_joint": {
+   "class": "motor",
+   "volume_cm3": 139.58,
+   "old_volume_cm3": null,
+   "pla_g": null,
+   "notes": [],
+   "stl": "out/cad/parts/misc/LL_RMD_X10_S2_MIR4__3_Stator_1__ACT_X10-200_LL_knee_actuator_joint.stl"
+  },
+  "LL_RMD_X10_S2_MIR4Rotor_1/ACT_X10-200_LL_knee_actuator_joint_flange": {
+   "class": "motor",
+   "volume_cm3": 32.16,
+   "old_volume_cm3": null,
+   "pla_g": null,
+   "notes": [],
+   "stl": "out/cad/parts/misc/LL_RMD_X10_S2_MIR4Rotor_1__ACT_X10-200_LL_knee_actuator_joint_flange.stl"
+  },
+  "world/ACT_X8-120_PG_left_leg_pitch": {
+   "class": "motor",
+   "volume_cm3": 83.81,
+   "old_volume_cm3": null,
+   "pla_g": null,
+   "notes": [],
+   "stl": "out/cad/parts/misc/world__ACT_X8-120_PG_left_leg_pitch.stl"
+  },
+  "PG_RMD_X10_S2_MIR4__2_Rotor_1/ACT_X8-120_PG_left_leg_pitch_flange": {
+   "class": "motor",
+   "volume_cm3": 25.27,
+   "old_volume_cm3": null,
+   "pla_g": null,
+   "notes": [],
+   "stl": "out/cad/parts/misc/PG_RMD_X10_S2_MIR4__2_Rotor_1__ACT_X8-120_PG_left_leg_pitch_flange.stl"
+  },
+  "PG_RMD_X10_S2_MIR4__2_Rotor_1/ACT_X8-120_PG_left_leg_roll": {
+   "class": "motor",
+   "volume_cm3": 83.81,
+   "old_volume_cm3": null,
+   "pla_g": null,
+   "notes": [],
+   "stl": "out/cad/parts/misc/PG_RMD_X10_S2_MIR4__2_Rotor_1__ACT_X8-120_PG_left_leg_roll.stl"
+  },
+  "PG_RMD_X10_V3Rotor_1/ACT_X8-120_PG_left_leg_roll_flange": {
+   "class": "motor",
+   "volume_cm3": 25.27,
+   "old_volume_cm3": null,
+   "pla_g": null,
+   "notes": [],
+   "stl": "out/cad/parts/misc/PG_RMD_X10_V3Rotor_1__ACT_X8-120_PG_left_leg_roll_flange.stl"
+  },
+  "world/ACT_X8-120_PG_right_leg_pitch": {
+   "class": "motor",
+   "volume_cm3": 83.81,
+   "old_volume_cm3": null,
+   "pla_g": null,
+   "notes": [],
+   "stl": "out/cad/parts/misc/world__ACT_X8-120_PG_right_leg_pitch.stl"
+  },
+  "PG_RMD_X10_S2_MIR4__1_Rotor_1/ACT_X8-120_PG_right_leg_pitch_flange": {
+   "class": "motor",
+   "volume_cm3": 25.27,
+   "old_volume_cm3": null,
+   "pla_g": null,
+   "notes": [],
+   "stl": "out/cad/parts/misc/PG_RMD_X10_S2_MIR4__1_Rotor_1__ACT_X8-120_PG_right_leg_pitch_flange.stl"
+  },
+  "PG_RMD_X10_S2_MIR4__1_Rotor_1/ACT_X8-120_PG_right_leg_roll": {
+   "class": "motor",
+   "volume_cm3": 83.81,
+   "old_volume_cm3": null,
+   "pla_g": null,
+   "notes": [],
+   "stl": "out/cad/parts/misc/PG_RMD_X10_S2_MIR4__1_Rotor_1__ACT_X8-120_PG_right_leg_roll.stl"
+  },
+  "PG_RMD_X10_V3__1_Rotor_1/ACT_X8-120_PG_right_leg_roll_flange": {
+   "class": "motor",
+   "volume_cm3": 25.27,
+   "old_volume_cm3": null,
+   "pla_g": null,
+   "notes": [],
+   "stl": "out/cad/parts/misc/PG_RMD_X10_V3__1_Rotor_1__ACT_X8-120_PG_right_leg_roll_flange.stl"
+  },
+  "RH_RMD_X8_Pro_MIR8_MIR1__3__1/ACT_X8-120_RH_elbow_joint": {
+   "class": "motor",
+   "volume_cm3": 83.81,
+   "old_volume_cm3": null,
+   "pla_g": null,
+   "notes": [],
+   "stl": "out/cad/parts/misc/RH_RMD_X8_Pro_MIR8_MIR1__3__1__ACT_X8-120_RH_elbow_joint.stl"
+  },
+  "RH_bicep_motor_mate_1/ACT_X8-120_RH_elbow_joint_flange": {
+   "class": "motor",
+   "volume_cm3": 25.27,
+   "old_volume_cm3": null,
+   "pla_g": null,
+   "notes": [],
+   "stl": "out/cad/parts/misc/RH_bicep_motor_mate_1__ACT_X8-120_RH_elbow_joint_flange.stl"
+  },
+  "RH_RMD_X8_Pro_MIR8_MIR1__1__1/ACT_X8-120_RH_pitch": {
+   "class": "motor",
+   "volume_cm3": 83.81,
+   "old_volume_cm3": null,
+   "pla_g": null,
+   "notes": [],
+   "stl": "out/cad/parts/misc/RH_RMD_X8_Pro_MIR8_MIR1__1__1__ACT_X8-120_RH_pitch.stl"
+  },
+  "torso_RMD_X10Rotot_1/ACT_X8-120_RH_pitch_flange": {
+   "class": "motor",
+   "volume_cm3": 25.27,
+   "old_volume_cm3": null,
+   "pla_g": null,
+   "notes": [],
+   "stl": "out/cad/parts/misc/torso_RMD_X10Rotot_1__ACT_X8-120_RH_pitch_flange.stl"
+  },
+  "world/ACT_X10-200_RH_yaw": {
+   "class": "motor",
+   "volume_cm3": 139.58,
+   "old_volume_cm3": null,
+   "pla_g": null,
+   "notes": [],
+   "stl": "out/cad/parts/misc/world__ACT_X10-200_RH_yaw.stl"
+  },
+  "torso_RMD_X10Rotot_1/ACT_X10-200_RH_yaw_flange": {
+   "class": "motor",
+   "volume_cm3": 32.16,
+   "old_volume_cm3": null,
+   "pla_g": null,
+   "notes": [],
+   "stl": "out/cad/parts/misc/torso_RMD_X10Rotot_1__ACT_X10-200_RH_yaw_flange.stl"
+  },
+  "RL_double_bracket_10deg_MIR_MIR_MIR_1/ACT_X6-60_RL_Revolute67": {
+   "class": "motor",
+   "volume_cm3": 55.57,
+   "old_volume_cm3": null,
+   "pla_g": null,
+   "notes": [],
+   "stl": "out/cad/parts/misc/RL_double_bracket_10deg_MIR_MIR_MIR_1__ACT_X6-60_RL_Revolute67.stl"
+  },
+  "RL_calf_motor_driver_ext_1/ACT_X6-60_RL_Revolute67_flange": {
+   "class": "motor",
+   "volume_cm3": 11.98,
+   "old_volume_cm3": null,
+   "pla_g": null,
+   "notes": [],
+   "stl": "out/cad/parts/misc/RL_calf_motor_driver_ext_1__ACT_X6-60_RL_Revolute67_flange.stl"
+  },
+  "RL_double_bracket_10deg_MIR_MIR_MIR_1/ACT_X6-60_RL_Revolute81": {
+   "class": "motor",
+   "volume_cm3": 55.57,
+   "old_volume_cm3": null,
+   "pla_g": null,
+   "notes": [],
+   "stl": "out/cad/parts/misc/RL_double_bracket_10deg_MIR_MIR_MIR_1__ACT_X6-60_RL_Revolute81.stl"
+  },
+  "RL_calf_motor_driver_ext_2/ACT_X6-60_RL_Revolute81_flange": {
+   "class": "motor",
+   "volume_cm3": 11.98,
+   "old_volume_cm3": null,
+   "pla_g": null,
+   "notes": [],
+   "stl": "out/cad/parts/misc/RL_calf_motor_driver_ext_2__ACT_X6-60_RL_Revolute81_flange.stl"
+  },
+  "RL_RMD_X10_S2_MIR4__3_Stator_1/ACT_X8-120_RL_hip_joint": {
+   "class": "motor",
+   "volume_cm3": 83.81,
+   "old_volume_cm3": null,
+   "pla_g": null,
+   "notes": [],
+   "stl": "out/cad/parts/misc/RL_RMD_X10_S2_MIR4__3_Stator_1__ACT_X8-120_RL_hip_joint.stl"
+  },
+  "PG_RMD_X10_V3__1_Rotor_1/ACT_X8-120_RL_hip_joint_flange": {
+   "class": "motor",
+   "volume_cm3": 25.27,
+   "old_volume_cm3": null,
+   "pla_g": null,
+   "notes": [],
+   "stl": "out/cad/parts/misc/PG_RMD_X10_V3__1_Rotor_1__ACT_X8-120_RL_hip_joint_flange.stl"
+  },
+  "RL_RMD_X10_S2_MIR4__3_Stator_1/ACT_X10-200_RL_knee_actuator_joint": {
+   "class": "motor",
+   "volume_cm3": 139.58,
+   "old_volume_cm3": null,
+   "pla_g": null,
+   "notes": [],
+   "stl": "out/cad/parts/misc/RL_RMD_X10_S2_MIR4__3_Stator_1__ACT_X10-200_RL_knee_actuator_joint.stl"
+  },
+  "RL_RMD_X10_S2_MIR4Rotor_1/ACT_X10-200_RL_knee_actuator_joint_flange": {
+   "class": "motor",
+   "volume_cm3": 32.16,
+   "old_volume_cm3": null,
+   "pla_g": null,
+   "notes": [],
+   "stl": "out/cad/parts/misc/RL_RMD_X10_S2_MIR4Rotor_1__ACT_X10-200_RL_knee_actuator_joint_flange.stl"
+  }
+ },
+ "voxel_remeshed": [],
+ "moved_bodies_mm": {
+  "torso_RMD_X10__1_Rotor_1": [
+   -0.0,
+   15.74,
+   0.0
+  ],
+  "LH_6mm_bearing__4__1": [
+   -0.0,
+   15.74,
+   0.0
+  ],
+  "LH_shoulder_ex_al_interface_1": [
+   -0.0,
+   15.74,
+   0.0
+  ],
+  "LH_elbow_rear_hanger_1": [
+   -0.0,
+   15.74,
+   0.0
+  ],
+  "LH_RMD_X8_Pro_MIR8_MIR1__3__1": [
+   -0.0,
+   15.74,
+   0.0
+  ],
+  "LH_elbow_rear_hanger__1__1": [
+   -0.0,
+   15.74,
+   0.0
+  ],
+  "LH_bicep_motor_mate_1": [
+   -0.0,
+   15.74,
+   0.0
+  ],
+  "LH_RMD_X8_Pro_MIR8_MIR1__1__1": [
+   -0.0,
+   15.74,
+   0.0
+  ],
+  "LH_bicep_1": [
+   -0.0,
+   15.74,
+   0.0
+  ],
+  "LH_6mm_bearing__9__1": [
+   -0.0,
+   15.74,
+   0.0
+  ],
+  "RH_elbow_rear_hanger__1__1": [
+   -0.0,
+   -15.81,
+   -0.0
+  ],
+  "RH_RMD_X8_Pro_MIR8_MIR1__3__1": [
+   -0.0,
+   -15.81,
+   -0.0
+  ],
+  "torso_RMD_X10Rotot_1": [
+   -0.0,
+   -15.81,
+   -0.0
+  ],
+  "RH_bicep_motor_mate_1": [
+   -0.0,
+   -15.81,
+   -0.0
+  ],
+  "RH_bicep_1": [
+   -0.0,
+   -15.81,
+   -0.0
+  ],
+  "RH_elbow_rear_hanger_1": [
+   -0.0,
+   -15.81,
+   -0.0
+  ],
+  "RH_RMD_X8_Pro_MIR8_MIR1__1__1": [
+   -0.0,
+   -15.81,
+   -0.0
+  ],
+  "RH_6mm_bearing__9__1": [
+   -0.0,
+   -15.81,
+   -0.0
+  ],
+  "RH_shoulder_ex_al_interface_1": [
+   -0.0,
+   -15.81,
+   -0.0
+  ],
+  "RH_6mm_bearing__4__1": [
+   -0.0,
+   -15.81,
+   -0.0
+  ]
+ },
+ "removed": [
+  "LH_RMD_X8_Pro_MIR8_MIR1__1__1/RMD_X8_Pro_MIR8_MIR1__1__1",
+  "LH_RMD_X8_Pro_MIR8_MIR1__3__1/RMD_X8_Pro_MIR8_MIR1__2__1",
+  "LL_RMD_X10_S2_MIR4Rotor_1/RMD_X10_S2_MIR4Rotor_1",
+  "LL_RMD_X10_S2_MIR4__3_Stator_1/RMD_X10_S2_MIR4Stator_1",
+  "LL_RMD_X10_S2_MIR4__3_Stator_1/RMD_X10_S2_MIR4__3_Stator_1",
+  "LL_double_bracket_10deg_MIR_MIR_MIR_1/RMD_X8_Pro_MIR8_MIR1_1",
+  "LL_double_bracket_10deg_MIR_MIR_MIR_1/RMD_X8_Pro_MIR8_MIR1_2",
+  "PG_RMD_X10_S2_MIR4__1_Rotor_1/RMD_X10_S2_MIR4__1_Rotor_1",
+  "PG_RMD_X10_S2_MIR4__1_Rotor_1/RMD_X10_V3__1_Stator_1",
+  "PG_RMD_X10_S2_MIR4__2_Rotor_1/RMD_X10_S2_MIR4__2_Rotor_1",
+  "PG_RMD_X10_S2_MIR4__2_Rotor_1/RMD_X10_V3Stator_1",
+  "PG_RMD_X10_V3Rotor_1/RMD_X10_S2_MIR4__3_Rotor_1",
+  "PG_RMD_X10_V3Rotor_1/RMD_X10_V3Rotor_1",
+  "PG_RMD_X10_V3__1_Rotor_1/RMD_X10_S2_MIR4__3_Rotor_1",
+  "PG_RMD_X10_V3__1_Rotor_1/RMD_X10_V3__1_Rotor_1",
+  "RH_RMD_X8_Pro_MIR8_MIR1__1__1/RMD_X8_Pro_MIR8_MIR1__1__1",
+  "RH_RMD_X8_Pro_MIR8_MIR1__3__1/RMD_X8_Pro_MIR8_MIR1__2__1",
+  "RL_RMD_X10_S2_MIR4Rotor_1/RMD_X10_S2_MIR4Rotor_1",
+  "RL_RMD_X10_S2_MIR4__3_Stator_1/RMD_X10_S2_MIR4Stator_1",
+  "RL_RMD_X10_S2_MIR4__3_Stator_1/RMD_X10_S2_MIR4__3_Stator_1",
+  "RL_double_bracket_10deg_MIR_MIR_MIR_1/RMD_X8_Pro_MIR8_MIR1_1",
+  "RL_double_bracket_10deg_MIR_MIR_MIR_1/RMD_X8_Pro_MIR8_MIR1_2",
+  "torso_RMD_X10Rotot_1/RMD_X10Rotot_1",
+  "torso_RMD_X10__1_Rotor_1/RMD_X10__1_Rotor_1",
+  "world/RMD_X10Stator_1",
+  "world/RMD_X10_S2_MIR4__1_Stator_1",
+  "world/RMD_X10_S2_MIR4__2_Stator_1",
+  "world/RMD_X10__1_Stator_1"
+ ],
+ "log": [
+  "LH_yaw: back face 51.2 mm (old 50.2), output face -12.3, driven side mates at 3.4 (shoulder_roll_al_mot_MIR1__2__1) -> 10 arm bodies move -15.7 mm",
+  "RH_yaw: back face 51.2 mm (old 50.2), output face -12.3, driven side mates at 3.5 (shoulder_roll_al_mot_MIR1__1__1) -> 10 arm bodies move -15.8 mm",
+  "LH_elbow_joint           X8-120   face  +2.5  mount elbow_hangar1_1                    (pri, 1 pc)  out bicep_motor_mate_1             cut 2 remach 0 conflict 0 inside 0",
+  "LH_pitch                 X8-120   face  +2.4  mount shoulder_motor_bicep_rotor_bracket (pri, 1 pc)  out shoulder_ex_al_interface__2__1 cut 1 remach 2 conflict 0 inside 0",
+  "LH_yaw                   X10-200  face -12.2  mount rear_right_shoulder_MIR_1          (pri, 1 pc)  out shoulder_roll_al_mot_MIR1__2__ cut 3 remach 1 conflict 0 inside 0",
+  "LL_Revolute67            X6-60    face  +2.5  mount motor_calf_exal_mount_4            (pri, 1 pc)  out calf_motor_driver_ext_1        cut 4 remach 1 conflict 0 inside 0",
+  "LL_Revolute81            X6-60    face  +2.6  mount motor_calf_exal_mount_2            (pri, 1 pc)  out calf_motor_driver_ext_2        cut 4 remach 1 conflict 0 inside 0",
+  "LL_hip_joint             X8-120   face  +0.1  mount hip_motor_bracket_v5_right_MIR_1   (pri, 1 pc)  out yaw_waist_adapter_motor_exal_M cut 3 remach 1 conflict 0 inside 0",
+  "LL_knee_actuator_joint   X10-200  face  -1.0  mount hip_motor_bracket_v5_right_MIR__1_ (pri, 1 pc)  out hip_ex_al_base_MIR_1           cut 6 remach 2 conflict 0 inside 0",
+  "PG_left_leg_pitch        X8-120   face  +0.1  mount butt_center_rear_bracket_1         (pri, 1 pc)  out yaw_waist_adapter_motor_exal_M cut 3 remach 1 conflict 0 inside 0",
+  "PG_left_leg_roll         X8-120   face  -0.1  mount hip_roll_al_bracket_MIR__1__1      (alu, 1 pc)  out hip_roll_al_mot_MIR2_1         cut 1 remach 6 conflict 0 inside 0",
+  "PG_right_leg_pitch       X8-120   face  -0.1  mount butt_center_rear_bracket_1         (pri, 1 pc)  out yaw_waist_adapter_motor_exal_M cut 4 remach 1 conflict 0 inside 0",
+  "PG_right_leg_roll        X8-120   face  +0.1  mount hip_roll_al_bracket__1__1          (alu, 1 pc)  out hip_roll_al_mot_MIR2__2__1     cut 1 remach 3 conflict 0 inside 0",
+  "RH_elbow_joint           X8-120   face  +2.5  mount elbow_hangar1_1                    (pri, 1 pc)  out bicep_motor_mate_1             cut 2 remach 0 conflict 0 inside 0",
+  "RH_pitch                 X8-120   face  +2.5  mount shoulder_motor_bicep_rotor_bracket (pri, 1 pc)  out shoulder_ex_al_interface__2__1 cut 1 remach 1 conflict 0 inside 0",
+  "RH_yaw                   X10-200  face -12.4  mount right_shoulder_motor_adapter_1     (pri, 2 pc)  out shoulder_roll_al_mot_MIR1__2__ cut 3 remach 4 conflict 0 inside 0",
+  "RL_Revolute67            X6-60    face  +2.5  mount motor_calf_exal_mount_4            (pri, 1 pc)  out calf_motor_driver_ext_1        cut 4 remach 1 conflict 0 inside 0",
+  "RL_Revolute81            X6-60    face  +2.6  mount motor_calf_exal_mount_2            (pri, 1 pc)  out calf_motor_driver_ext_2        cut 4 remach 1 conflict 0 inside 0",
+  "RL_hip_joint             X8-120   face  +0.1  mount hip_motor_bracket_v5_right_MIR_1   (pri, 1 pc)  out yaw_waist_adapter_motor_exal_M cut 3 remach 1 conflict 4 inside 4",
+  "RL_knee_actuator_joint   X10-200  face  -0.9  mount hip_motor_bracket_v5_right_MIR__1_ (pri, 1 pc)  out hip_ex_al_base_MIR_1           cut 6 remach 1 conflict 0 inside 0"
+ ],
+ "ankle_b_offset": {
+  "delta_mm": 10.0,
+  "sides": {
+   "LL": {
+    "log": [
+     "motor_calf_exal_mount_2: swept 10 mm outboard into a standoff; 39.0 -> 48.6 cm3 (+12 g PLA), 1 piece(s)",
+     "LL_210mm_tie_rod_v1_1: top end 10 mm outboard; the rod tilts 2.7 deg about its bottom ball and is 0.02 mm longer (centre to centre 211.0 -> 211.0 mm)"
+    ],
+    "cuts": [
+     {
+      "part": "calf_lower_bracket_1",
+      "removed_mm3": 1548.7
+     }
+    ],
+    "conflicts": [],
+    "sensor_parts": [
+     "bearing_sensor_adapter_1",
+     "bearing_sensor_adapter_arm_1"
+    ],
+    "mount_cm3": [
+     39.0,
+     48.6
+    ],
+    "rod_210": {
+     "tilt_deg": 2.72,
+     "lengthen_mm": 0.02
+    }
+   },
+   "RL": {
+    "log": [
+     "motor_calf_exal_mount_2: swept 10 mm outboard into a standoff; 39.0 -> 48.6 cm3 (+12 g PLA), 1 piece(s)",
+     "RL_210mm_tie_rod_v1_1: top end 10 mm outboard; the rod tilts 2.7 deg about its bottom ball and is 0.01 mm longer (centre to centre 209.2 -> 209.2 mm)"
+    ],
+    "cuts": [
+     {
+      "part": "calf_lower_bracket_1",
+      "removed_mm3": 1548.8
+     }
+    ],
+    "conflicts": [],
+    "sensor_parts": [
+     "bearing_sensor_adapter_1",
+     "bearing_sensor_adapter_arm_1"
+    ],
+    "mount_cm3": [
+     39.0,
+     48.6
+    ],
+    "rod_210": {
+     "tilt_deg": 2.74,
+     "lengthen_mm": 0.01
+    }
+   }
+  }
+ }
+}

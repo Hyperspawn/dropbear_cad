@@ -1,0 +1,566 @@
+{
+ "slug": "x6-7-details",
+ "pageTitle": "V2-X6-7 Details",
+ "fullName": "RMD-X6-P6-7-R-N / RMD-X6-P6-7-C-N",
+ "variants": [
+  {
+   "fullName": "RMD-X6-P6-7-R-N",
+   "productCode": "1102150060230100",
+   "brake": "N (without brake)"
+  },
+  {
+   "fullName": "RMD-X6-P6-7-C-N",
+   "productCode": "1102150060130100",
+   "brake": "N (without brake)"
+  }
+ ],
+ "shortName": "X6-7",
+ "version": "V2",
+ "brake": "N (without brake)",
+ "comms": "CAN:1M/RS485:115200/500K/1M/2.5M",
+ "encoderTag": "Single Encoder",
+ "productNotes": [
+  "* 1. The standard motor doesn't support brake, support customization.",
+  "* 2. The standard motor doesn't support IP54, support customization.",
+  "* 3. The standard motor support CAN BUS and RS485."
+ ],
+ "params": [
+  {
+   "label": "Gear ratio",
+   "unit": "",
+   "value": "6"
+  },
+  {
+   "label": "Input Voltage",
+   "unit": "V",
+   "value": "48"
+  },
+  {
+   "label": "Rated Speed",
+   "unit": "RPM",
+   "value": "400"
+  },
+  {
+   "label": "Rated Torque",
+   "unit": "N.m",
+   "value": "3.5"
+  },
+  {
+   "label": "Rated Power",
+   "unit": "W",
+   "value": "150"
+  },
+  {
+   "label": "Rated Current",
+   "unit": "A",
+   "value": "4"
+  },
+  {
+   "label": "Peak Torque",
+   "unit": "N.m",
+   "value": "7"
+  },
+  {
+   "label": "Peak Current",
+   "unit": "A",
+   "value": "9"
+  },
+  {
+   "label": "Efficiency",
+   "unit": "%",
+   "value": "70"
+  },
+  {
+   "label": "Pole Pair",
+   "unit": "—",
+   "value": "14"
+  },
+  {
+   "label": "Anti-Force Torque",
+   "unit": "N.m",
+   "value": "0.08"
+  },
+  {
+   "label": "Backlash",
+   "unit": "Arcmin",
+   "value": "10"
+  },
+  {
+   "label": "Axial Payload",
+   "unit": "N",
+   "value": "775"
+  },
+  {
+   "label": "Radial Payload",
+   "unit": "N",
+   "value": "1250"
+  },
+  {
+   "label": "Inertia",
+   "unit": "Kg.cm²",
+   "value": "4.8"
+  },
+  {
+   "label": "Encoder Type",
+   "unit": "bit",
+   "value": "18"
+  },
+  {
+   "label": "Communication",
+   "unit": "—",
+   "value": "CAN:1M/RS485:115200/500K/1M/2.5M"
+  },
+  {
+   "label": "Weight",
+   "unit": "kg",
+   "value": "0.35"
+  }
+ ],
+ "notes": [
+  "* Rated torque test method: When the ambient temperature is 24 degrees Celsius (no other heat dissipation methods), the test is performed at the rated speed. The motor torque reaches temperature balance under the condition of a temperature rise of 60 degrees Celsius, and the long-term working point is the rated torque value of the motor."
+ ],
+ "stall": [],
+ "otherTables": [
+  {
+   "title": "Motor characteristic curve — axis scales (chart itself not digitized)",
+   "rows": [
+    [
+     "Left axes",
+     "Pin(W) 0-550.0 (55.0/div)",
+     "U(V) 0-55.0 (5.5/div)",
+     "I(A) 0-12.0 (1.2/div)"
+    ],
+    [
+     "Right axes",
+     "Pout(W) 0-550.0 (55.0/div)",
+     "N(r/min) 0-800 (80/div)",
+     "Eff(%) 0-100 (10/div)"
+    ],
+    [
+     "X axis",
+     "T(N.m) 0-7.00 (ticks 0, 1.40, 2.80, 4.20, 5.60, 7.00)"
+    ]
+   ]
+  },
+  {
+   "title": "Motor characteristic curve — test data points",
+   "rows": [
+    [
+     "T(N.m)",
+     "N(r/min)",
+     "Pout(W)",
+     "U(V)",
+     "I(A)",
+     "Pin(W)",
+     "Eff(%)"
+    ],
+    [
+     "0.028",
+     "670",
+     "1.96",
+     "48.13",
+     "0.578",
+     "27.82",
+     "7.0"
+    ],
+    [
+     "0.059",
+     "670",
+     "4.15",
+     "48.13",
+     "0.632",
+     "30.41",
+     "12.0"
+    ],
+    [
+     "0.102",
+     "670",
+     "7.13",
+     "48.13",
+     "0.704",
+     "33.90",
+     "18.0"
+    ],
+    [
+     "0.165",
+     "669",
+     "11.53",
+     "48.12",
+     "0.810",
+     "38.96",
+     "25.2"
+    ],
+    [
+     "0.254",
+     "668",
+     "17.70",
+     "48.12",
+     "0.955",
+     "45.95",
+     "33.5"
+    ],
+    [
+     "0.372",
+     "665",
+     "25.79",
+     "48.11",
+     "1.143",
+     "54.98",
+     "41.9"
+    ],
+    [
+     "0.519",
+     "662",
+     "35.71",
+     "48.10",
+     "1.373",
+     "66.03",
+     "49.8"
+    ],
+    [
+     "0.692",
+     "657",
+     "47.27",
+     "48.09",
+     "1.642",
+     "78.96",
+     "56.5"
+    ],
+    [
+     "0.890",
+     "651",
+     "60.14",
+     "48.08",
+     "1.947",
+     "93.60",
+     "61.8"
+    ],
+    [
+     "1.109",
+     "643",
+     "73.99",
+     "48.07",
+     "2.281",
+     "109.66",
+     "65.8"
+    ],
+    [
+     "1.348",
+     "634",
+     "88.48",
+     "48.06",
+     "2.640",
+     "126.85",
+     "68.7"
+    ],
+    [
+     "1.604",
+     "622",
+     "103.32",
+     "48.04",
+     "3.016",
+     "144.91",
+     "70.7"
+    ],
+    [
+     "1.876",
+     "609",
+     "118.29",
+     "48.03",
+     "3.409",
+     "163.71",
+     "71.9"
+    ],
+    [
+     "2.164",
+     "595",
+     "133.27",
+     "48.01",
+     "3.816",
+     "183.21",
+     "72.6"
+    ],
+    [
+     "2.468",
+     "580",
+     "148.16",
+     "48.00",
+     "4.241",
+     "203.54",
+     "72.8"
+    ],
+    [
+     "2.786",
+     "564",
+     "162.94",
+     "47.98",
+     "4.686",
+     "224.84",
+     "72.6"
+    ],
+    [
+     "3.118",
+     "549",
+     "177.55",
+     "47.96",
+     "5.156",
+     "247.28",
+     "72.0"
+    ],
+    [
+     "3.461",
+     "534",
+     "191.92",
+     "47.94",
+     "5.651",
+     "270.94",
+     "71.2"
+    ],
+    [
+     "3.814",
+     "520",
+     "205.94",
+     "47.92",
+     "6.172",
+     "295.80",
+     "70.0"
+    ],
+    [
+     "4.174",
+     "506",
+     "219.50",
+     "47.90",
+     "6.719",
+     "321.87",
+     "68.6"
+    ],
+    [
+     "4.541",
+     "493",
+     "232.54",
+     "47.88",
+     "7.294",
+     "349.25",
+     "67.0"
+    ],
+    [
+     "4.916",
+     "479",
+     "245.06",
+     "47.86",
+     "7.901",
+     "378.14",
+     "65.3"
+    ],
+    [
+     "5.297",
+     "466",
+     "257.15",
+     "47.84",
+     "8.543",
+     "408.66",
+     "63.4"
+    ],
+    [
+     "5.685",
+     "454",
+     "268.94",
+     "47.81",
+     "9.216",
+     "440.63",
+     "61.3"
+    ],
+    [
+     "6.076",
+     "441",
+     "280.59",
+     "47.79",
+     "9.907",
+     "473.47",
+     "59.3"
+    ]
+   ]
+  },
+  {
+   "title": "Motor characteristic curve — summary",
+   "rows": [
+    [
+     "(Project)",
+     "T(N.m)",
+     "N(r/min)",
+     "Pout(W)",
+     "U(V)",
+     "I(A)",
+     "Pin(W)",
+     "Eff(%)"
+    ],
+    [
+     "(No_Load)",
+     "0.028",
+     "670",
+     "1.96",
+     "48.13",
+     "0.578",
+     "27.82",
+     "7.0"
+    ],
+    [
+     "(Max_Eff)",
+     "2.468",
+     "580",
+     "148.16",
+     "48.00",
+     "4.241",
+     "203.54",
+     "72.8"
+    ],
+    [
+     "(Max_Pout)",
+     "6.076",
+     "441",
+     "280.59",
+     "47.79",
+     "9.907",
+     "473.47",
+     "59.3"
+    ],
+    [
+     "(Max_Torque)",
+     "6.076",
+     "441",
+     "280.59",
+     "47.79",
+     "9.907",
+     "473.47",
+     "59.3"
+    ],
+    [
+     "(The End)",
+     "6.076",
+     "441",
+     "280.59",
+     "47.79",
+     "9.907",
+     "473.47",
+     "59.3"
+    ]
+   ]
+  }
+ ],
+ "drawing": {
+  "views": "Four views (1200 px V2 sheet): top-left = rear face (Ø60 rear cap with connector notch), top-right = side elevation (output on the left, Ø60 rear cap on the right), bottom-left = enlarged detail of the output flange centre (not to the same scale, ~2.2x), bottom-right = full output face (marked with a letter 'A' at its right edge).",
+  "annotations": [
+   {
+    "text": "6×M3↓3 PCD Ø68",
+    "view": "rear",
+    "meaning": "6 threaded M3 holes, 3 deep, on P.C.D. Ø68 on the rear shoulder of the Ø76 housing (annulus outside the Ø60 cap), 60° spacing incl. 12 and 6 o'clock"
+   },
+   {
+    "text": "38",
+    "view": "side",
+    "meaning": "overall axial length from the output face (leftmost) to the end of the Ø60 rear cap"
+   },
+   {
+    "text": "(1.50)",
+    "view": "side",
+    "meaning": "reference dimension: axial protrusion of the output face beyond the Ø76 housing front face"
+   },
+   {
+    "text": "24.50",
+    "view": "side",
+    "meaning": "axial length of the Ø76 housing body"
+   },
+   {
+    "text": "12",
+    "view": "side",
+    "meaning": "axial length of the Ø60 rear cap beyond the housing rear shoulder"
+   },
+   {
+    "text": "0.50",
+    "view": "side",
+    "meaning": "small axial step at the output face (most likely the Ø41 output disc standing 0.5 proud of the housing front face; the remaining ~1.0 of the (1.50) being the Ø28 face above the Ø41 face)"
+   },
+   {
+    "text": "Ø41",
+    "view": "side",
+    "meaning": "outer diameter of the rotating output disc on the front face"
+   },
+   {
+    "text": "Ø28",
+    "view": "side",
+    "meaning": "diameter of the inner (outermost-protruding) output step / pilot"
+   },
+   {
+    "text": "Ø60",
+    "view": "side",
+    "meaning": "diameter of the rear cap"
+   },
+   {
+    "text": "Ø76",
+    "view": "side",
+    "meaning": "housing outer diameter (max diameter)"
+   },
+   {
+    "text": "6×M3↓5 PCD Ø20",
+    "view": "front-detail",
+    "meaning": "6 threaded M3 holes, 5 deep, on output P.C.D. Ø20, 60° spacing (12 and 6 o'clock plus ±30° either side)"
+   },
+   {
+    "text": "Ø3 H7↓3",
+    "view": "front-detail",
+    "meaning": "1 dowel-pin hole Ø3 H7, 3 deep, on the same P.C.D. Ø20 at 9 o'clock (between two M3 holes)"
+   },
+   {
+    "text": "6×M3↓3 PCD Ø68",
+    "view": "front",
+    "meaning": "6 threaded M3 holes, 3 deep, on P.C.D. Ø68 on the housing front face (annulus outside the Ø41 output disc), 60° spacing incl. 12 and 6 o'clock"
+   }
+  ],
+  "derived": {
+   "maxDiameterMm": 76,
+   "axialLengthMm": 38,
+   "axialLengthNote": "38 = (1.50) output protrusion + 24.50 Ø76 body + 12 Ø60 rear cap (1.5 + 24.5 + 12 = 38, consistent). The connector notch is inside the Ø60 cap outline; no other axial protrusion drawn.",
+   "outputFlange": {
+    "pcdMm": 20,
+    "holes": "6×M3↓5 + 1 x Ø3 H7↓3 (pin on the same PCD)",
+    "pilotDiameterMm": 28,
+    "pilotNote": "Output disc is Ø41 with an inner Ø28 step; the Ø28 face is the leftmost (output) face. No diameter tolerances are printed on this V2 sheet. A central bore (two circles, ~Ø9 and ~Ø13 by scale) is drawn but not dimensioned."
+   },
+   "frontHousingMount": {
+    "pcdMm": 68,
+    "holes": "6×M3↓3",
+    "note": "Front (output-side) face of the Ø76 housing, outside the Ø41 output disc."
+   },
+   "rearMount": {
+    "pcdMm": 68,
+    "holes": "6×M3↓3",
+    "note": "Rear shoulder of the Ø76 housing, outside the Ø60 rear cap (cap protrudes 12 mm, so screw access is around the cap). Two screw heads on the Ø60 cap at 12/6 o'clock are assembly screws."
+   },
+   "throughHoleMm": null,
+   "throughHoleNote": "Not a hollow-shaft unit: rear view shows a closed Ø60 cap. Output centre bore is undimensioned (~Ø9/~Ø13 by scale)."
+  }
+ },
+ "uncertain": [
+  {
+   "field": "drawing annotation '0.50'",
+   "reading": "0.50",
+   "why": "Text is clear, but at this sheet's resolution (~3.5 px/mm) the two extension lines cannot be resolved; it is either the Ø41 disc's protrusion beyond the housing face or the step between the Ø28 and Ø41 faces."
+  },
+  {
+   "field": "drawing view assignment",
+   "reading": "top-left = rear, bottom-left = enlarged output detail, bottom-right = output face",
+   "why": "Views are not labeled except a letter 'A' beside the bottom-right view; assignment inferred from geometry (Ø60 cap with connector notch at rear; Ø41/Ø28/PCD Ø20 at output). The bottom-left detail is at a larger scale than the other views."
+  },
+  {
+   "field": "drawing.derived.outputFlange.pilotDiameterMm",
+   "reading": "28 (Ø41 outer disc)",
+   "why": "No tolerance printed, so it is unclear whether Ø28 or Ø41 is intended as the locating pilot."
+  },
+  {
+   "field": "comms per variant",
+   "reading": "-R-N likely RS485, -C-N likely CAN",
+   "why": "The product-number table has no communication column; inferred from the R/C suffix and note 3 only."
+  }
+ ],
+ "specImage": "https://static.wixstatic.com/media/cab28a_e0316306b6464088a860aefc28ae1f53~mv2.jpg"
+}

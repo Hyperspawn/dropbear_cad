@@ -1,0 +1,5858 @@
+{
+ "method": "Each motor is its turned envelope (the drawing's profile for the X6-60 / X8-120 / X10-200; a 3 mm output spigot at two thirds of the housing diameter plus the housing cylinder for the others), on the slot's axis with its output face on the driven part's mating face (out/cad/redesign.json; the CAD motor's own face for the slots that keep theirs). The CAD motor comes out. Whatever else it runs into decides the answer:",
+ "slots": {
+  "PG_left_leg_pitch": {
+   "slot": "hip roll",
+   "face_mm": 0.1,
+   "motors": {
+    "myactuator-x2-7": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x6-7": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x6-8": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x4-10-l": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x4-10": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-ak80-9": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-ak45-36": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x8-25": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-ak70-9": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x4-36-l": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x8-32": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x4-36": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x10-40": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x6-40": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-ak10-9": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x6-60": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-ak60-39": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-akh70-16": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x10-100": {
+     "verdict": "brackets",
+     "printed_mm": 12.1,
+     "hard_mm": 0.0,
+     "hits": [
+      "hip_motor_bracket_v5_right_MIR_MIR2_1 (printed, 12.1 mm)",
+      "bearing_torso_rocker_mount_rear_1 (printed, 12.1 mm)",
+      "butt_mag__1__1 (printed, 12.0 mm)",
+      "encoder_butt_1 (printed, 2.0 mm)"
+     ]
+    },
+    "myactuator-x8-120": {
+     "verdict": "designed",
+     "printed_mm": 3.1,
+     "hard_mm": 0.0,
+     "hits": [
+      "its brackets were re-made around it in the CAD"
+     ]
+    },
+    "myactuator-x8-150": {
+     "verdict": "brackets",
+     "printed_mm": 3.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "butt_mag__1__1 (printed, 3.0 mm)",
+      "hip_motor_bracket_v5_right_MIR_MIR2_1 (printed, 3.0 mm)",
+      "bearing_torso_rocker_mount_rear_1 (printed, 3.0 mm)"
+     ]
+    },
+    "cubemars-ak80-64": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x10-200": {
+     "verdict": "brackets",
+     "printed_mm": 1.6,
+     "hard_mm": 0.0,
+     "hits": [
+      "butt_mag__1__1 (printed, 1.6 mm)",
+      "hip_motor_bracket_v5_right_MIR_MIR2_1 (printed, 1.6 mm)",
+      "bearing_torso_rocker_mount_rear_1 (printed, 1.6 mm)",
+      "butt_adapter_large_motor__1__1 (printed, 0.5 mm)"
+     ]
+    },
+    "cubemars-akh70-48": {
+     "verdict": "brackets",
+     "printed_mm": 7.1,
+     "hard_mm": 0.0,
+     "hits": [
+      "butt_mag__1__1 (printed, 7.1 mm)",
+      "encoder_butt_1 (printed, 2.1 mm)"
+     ]
+    },
+    "myactuator-x12-320": {
+     "verdict": "brackets",
+     "printed_mm": 17.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "butt_mag__1__1 (printed, 17.0 mm)",
+      "hip_motor_bracket_v5_right_MIR_MIR2_1 (printed, 17.0 mm)",
+      "bearing_torso_rocker_mount_rear_1 (printed, 17.0 mm)",
+      "encoder_butt_1 (printed, 8.2 mm)"
+     ]
+    },
+    "myactuator-x15-450": {
+     "verdict": "blocked",
+     "printed_mm": 28.1,
+     "hard_mm": 21.5,
+     "hits": [
+      "RMD_X10_S2_MIR4__1_Stator_1 (motor, 21.5 mm)",
+      "bearing_rocker_rear_1 (steel, 21.5 mm)",
+      "pelvicgirdle_100m__3__1 (aluminium, 6.4 mm)",
+      "pelvicgirdle_2020_200mm__1___1__1 (aluminium, 6.4 mm)"
+     ]
+    },
+    "legacy-x8-pro": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "legacy-x10-17": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "legacy-x10-s2": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "legacy-cem-60": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "legacy-eps-cem-60-v2": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    }
+   }
+  },
+  "PG_left_leg_roll": {
+   "slot": "hip yaw",
+   "face_mm": -0.09,
+   "motors": {
+    "myactuator-x2-7": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x6-7": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x6-8": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x4-10-l": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x4-10": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-ak80-9": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-ak45-36": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x8-25": {
+     "verdict": "brackets",
+     "printed_mm": 4.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "hip_roll_al_bracket_1 (aluminium, re-machine, 4.0 mm)",
+      "hip_roll_front_bracket_strap_motor__1__1 (printed, 4.0 mm)"
+     ]
+    },
+    "cubemars-ak70-9": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x4-36-l": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x8-32": {
+     "verdict": "brackets",
+     "printed_mm": 2.1,
+     "hard_mm": 0.0,
+     "hits": [
+      "hip_roll_front_bracket_strap_motor__1__1 (printed, 2.1 mm)",
+      "hip_roll_al_bracket_1 (aluminium, re-machine, 2.0 mm)"
+     ]
+    },
+    "myactuator-x4-36": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x10-40": {
+     "verdict": "brackets",
+     "printed_mm": 13.9,
+     "hard_mm": 0.0,
+     "hits": [
+      "hip_roll_front_bracket_strap_motor__1__1 (printed, 13.9 mm)",
+      "hip_roll_al_bracket_1 (aluminium, re-machine, 13.8 mm)"
+     ]
+    },
+    "myactuator-x6-40": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-ak10-9": {
+     "verdict": "brackets",
+     "printed_mm": 4.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "hip_roll_al_bracket_1 (aluminium, re-machine, 4.0 mm)",
+      "hip_roll_front_bracket_strap_motor__1__1 (printed, 4.0 mm)"
+     ]
+    },
+    "myactuator-x6-60": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-ak60-39": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-akh70-16": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x10-100": {
+     "verdict": "brackets",
+     "printed_mm": 16.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "hip_roll_al_bracket_1 (aluminium, re-machine, 16.0 mm)",
+      "hip_roll_front_bracket_strap_motor__1__1 (printed, 16.0 mm)"
+     ]
+    },
+    "myactuator-x8-120": {
+     "verdict": "designed",
+     "printed_mm": 3.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "its brackets were re-made around it in the CAD"
+     ]
+    },
+    "myactuator-x8-150": {
+     "verdict": "brackets",
+     "printed_mm": 3.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "hip_roll_al_bracket_1 (aluminium, re-machine, 3.0 mm)",
+      "hip_roll_front_bracket_strap_motor__1__1 (printed, 3.0 mm)"
+     ]
+    },
+    "cubemars-ak80-64": {
+     "verdict": "brackets",
+     "printed_mm": 4.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "hip_roll_al_bracket_1 (aluminium, re-machine, 4.0 mm)",
+      "hip_roll_front_bracket_strap_motor__1__1 (printed, 4.0 mm)"
+     ]
+    },
+    "myactuator-x10-200": {
+     "verdict": "brackets",
+     "printed_mm": 17.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "hip_roll_al_bracket_1 (aluminium, re-machine, 17.0 mm)",
+      "hip_roll_front_bracket_strap_motor__1__1 (printed, 17.0 mm)",
+      "front_motor_roll_nut_1 (printed, 0.5 mm)"
+     ]
+    },
+    "cubemars-akh70-48": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x12-320": {
+     "verdict": "brackets",
+     "printed_mm": 17.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "hip_roll_al_bracket_1 (aluminium, re-machine, 17.0 mm)",
+      "hip_roll_front_bracket_strap_motor__1__1 (printed, 17.0 mm)",
+      "front_motor_roll_nut_1 (printed, 0.5 mm)"
+     ]
+    },
+    "myactuator-x15-450": {
+     "verdict": "blocked",
+     "printed_mm": 38.0,
+     "hard_mm": 17.7,
+     "hits": [
+      "pelvicgirdle_100m_1 (aluminium, 17.7 mm)",
+      "pelvicgirdle_2020_200mm__1___1__1 (aluminium, 17.4 mm)",
+      "pelvicgirdle_100m__3__1 (aluminium, 14.6 mm)",
+      "RMD_X10_V3__1_Stator_1 (motor, 5.7 mm)"
+     ]
+    },
+    "legacy-x8-pro": {
+     "verdict": "brackets",
+     "printed_mm": 3.7,
+     "hard_mm": 0.0,
+     "hits": [
+      "hip_roll_al_bracket_1 (aluminium, re-machine, 3.7 mm)",
+      "hip_roll_front_bracket_strap_motor__1__1 (printed, 3.7 mm)"
+     ]
+    },
+    "legacy-x10-17": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "legacy-x10-s2": {
+     "verdict": "brackets",
+     "printed_mm": 16.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "hip_roll_al_bracket_1 (aluminium, re-machine, 16.0 mm)",
+      "hip_roll_front_bracket_strap_motor__1__1 (printed, 16.0 mm)"
+     ]
+    },
+    "legacy-cem-60": {
+     "verdict": "brackets",
+     "printed_mm": 5.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "hip_roll_al_bracket_1 (aluminium, re-machine, 5.0 mm)",
+      "hip_roll_front_bracket_strap_motor__1__1 (printed, 5.0 mm)"
+     ]
+    },
+    "legacy-eps-cem-60-v2": {
+     "verdict": "brackets",
+     "printed_mm": 5.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "hip_roll_al_bracket_1 (aluminium, re-machine, 5.0 mm)",
+      "hip_roll_front_bracket_strap_motor__1__1 (printed, 5.0 mm)"
+     ]
+    }
+   }
+  },
+  "PG_right_leg_pitch": {
+   "slot": "hip roll",
+   "face_mm": -0.07,
+   "motors": {
+    "myactuator-x2-7": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x6-7": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x6-8": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x4-10-l": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x4-10": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-ak80-9": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-ak45-36": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x8-25": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-ak70-9": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x4-36-l": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x8-32": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x4-36": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x10-40": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x6-40": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-ak10-9": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x6-60": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-ak60-39": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-akh70-16": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x10-100": {
+     "verdict": "brackets",
+     "printed_mm": 11.9,
+     "hard_mm": 0.0,
+     "hits": [
+      "bearing_torso_rocker_mount_rear_MIR_1 (printed, 11.9 mm)",
+      "hip_motor_bracket_v5_right_MIR_MIR2_1 (printed, 11.9 mm)",
+      "butt_mag_1 (printed, 11.8 mm)",
+      "encoder_butt__1__1 (printed, 1.8 mm)"
+     ]
+    },
+    "myactuator-x8-120": {
+     "verdict": "designed",
+     "printed_mm": 3.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "its brackets were re-made around it in the CAD"
+     ]
+    },
+    "myactuator-x8-150": {
+     "verdict": "brackets",
+     "printed_mm": 3.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "butt_mag_1 (printed, 3.0 mm)",
+      "bearing_torso_rocker_mount_rear_MIR_1 (printed, 3.0 mm)",
+      "hip_motor_bracket_v5_right_MIR_MIR2_1 (printed, 3.0 mm)"
+     ]
+    },
+    "cubemars-ak80-64": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x10-200": {
+     "verdict": "brackets",
+     "printed_mm": 1.4,
+     "hard_mm": 0.0,
+     "hits": [
+      "bearing_torso_rocker_mount_rear_MIR_1 (printed, 1.4 mm)",
+      "hip_motor_bracket_v5_right_MIR_MIR2_1 (printed, 1.4 mm)",
+      "butt_mag_1 (printed, 1.3 mm)",
+      "butt_adapter_large_motor_1 (printed, 0.5 mm)"
+     ]
+    },
+    "cubemars-akh70-48": {
+     "verdict": "brackets",
+     "printed_mm": 6.9,
+     "hard_mm": 0.0,
+     "hits": [
+      "butt_mag_1 (printed, 6.9 mm)",
+      "encoder_butt__1__1 (printed, 1.9 mm)"
+     ]
+    },
+    "myactuator-x12-320": {
+     "verdict": "brackets",
+     "printed_mm": 17.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "butt_mag_1 (printed, 17.0 mm)",
+      "bearing_torso_rocker_mount_rear_MIR_1 (printed, 17.0 mm)",
+      "hip_motor_bracket_v5_right_MIR_MIR2_1 (printed, 17.0 mm)",
+      "encoder_butt__1__1 (printed, 8.1 mm)"
+     ]
+    },
+    "myactuator-x15-450": {
+     "verdict": "blocked",
+     "printed_mm": 27.9,
+     "hard_mm": 21.5,
+     "hits": [
+      "bearing_rocker_rear__1__1 (steel, 21.5 mm)",
+      "RMD_X10_S2_MIR4__2_Stator_1 (motor, 21.5 mm)",
+      "pelvicgirdle_100m__3__1 (aluminium, 6.6 mm)",
+      "pelvicgirdle_2020_200mm__1___1__1 (aluminium, 6.6 mm)"
+     ]
+    },
+    "legacy-x8-pro": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "legacy-x10-17": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "legacy-x10-s2": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "legacy-cem-60": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "legacy-eps-cem-60-v2": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    }
+   }
+  },
+  "PG_right_leg_roll": {
+   "slot": "hip yaw",
+   "face_mm": 0.12,
+   "motors": {
+    "myactuator-x2-7": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x6-7": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x6-8": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x4-10-l": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x4-10": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-ak80-9": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-ak45-36": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x8-25": {
+     "verdict": "brackets",
+     "printed_mm": 4.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "hip_roll_al_bracket_MIR_1 (aluminium, re-machine, 4.0 mm)",
+      "hip_roll_front_bracket_strap_motor__2__1 (printed, 4.0 mm)"
+     ]
+    },
+    "cubemars-ak70-9": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x4-36-l": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x8-32": {
+     "verdict": "brackets",
+     "printed_mm": 2.3,
+     "hard_mm": 0.0,
+     "hits": [
+      "hip_roll_al_bracket_MIR_1 (aluminium, re-machine, 2.3 mm)",
+      "hip_roll_front_bracket_strap_motor__2__1 (printed, 2.2 mm)"
+     ]
+    },
+    "myactuator-x4-36": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x10-40": {
+     "verdict": "brackets",
+     "printed_mm": 14.1,
+     "hard_mm": 0.0,
+     "hits": [
+      "hip_roll_al_bracket_MIR_1 (aluminium, re-machine, 14.1 mm)",
+      "hip_roll_front_bracket_strap_motor__2__1 (printed, 14.0 mm)"
+     ]
+    },
+    "myactuator-x6-40": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-ak10-9": {
+     "verdict": "brackets",
+     "printed_mm": 4.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "hip_roll_al_bracket_MIR_1 (aluminium, re-machine, 4.0 mm)",
+      "hip_roll_front_bracket_strap_motor__2__1 (printed, 4.0 mm)"
+     ]
+    },
+    "myactuator-x6-60": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-ak60-39": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-akh70-16": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x10-100": {
+     "verdict": "brackets",
+     "printed_mm": 16.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "hip_roll_al_bracket_MIR_1 (aluminium, re-machine, 16.0 mm)",
+      "hip_roll_front_bracket_strap_motor__2__1 (printed, 16.0 mm)"
+     ]
+    },
+    "myactuator-x8-120": {
+     "verdict": "designed",
+     "printed_mm": 3.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "its brackets were re-made around it in the CAD"
+     ]
+    },
+    "myactuator-x8-150": {
+     "verdict": "brackets",
+     "printed_mm": 3.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "hip_roll_al_bracket_MIR_1 (aluminium, re-machine, 3.0 mm)",
+      "hip_roll_front_bracket_strap_motor__2__1 (printed, 3.0 mm)"
+     ]
+    },
+    "cubemars-ak80-64": {
+     "verdict": "brackets",
+     "printed_mm": 4.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "hip_roll_al_bracket_MIR_1 (aluminium, re-machine, 4.0 mm)",
+      "hip_roll_front_bracket_strap_motor__2__1 (printed, 4.0 mm)"
+     ]
+    },
+    "myactuator-x10-200": {
+     "verdict": "brackets",
+     "printed_mm": 17.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "hip_roll_al_bracket_MIR_1 (aluminium, re-machine, 17.0 mm)",
+      "hip_roll_front_bracket_strap_motor__2__1 (printed, 17.0 mm)",
+      "front_motor_roll_nut__1__1 (printed, 0.5 mm)"
+     ]
+    },
+    "cubemars-akh70-48": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x12-320": {
+     "verdict": "brackets",
+     "printed_mm": 17.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "hip_roll_al_bracket_MIR_1 (aluminium, re-machine, 17.0 mm)",
+      "hip_roll_front_bracket_strap_motor__2__1 (printed, 17.0 mm)",
+      "front_motor_roll_nut__1__1 (printed, 0.5 mm)"
+     ]
+    },
+    "myactuator-x15-450": {
+     "verdict": "blocked",
+     "printed_mm": 38.0,
+     "hard_mm": 17.3,
+     "hits": [
+      "pelvicgirdle_100m_1 (aluminium, 17.3 mm)",
+      "pelvicgirdle_2020_200mm__1___1__1 (aluminium, 17.3 mm)",
+      "pelvicgirdle_100m__3__1 (aluminium, 14.6 mm)",
+      "RMD_X10_V3Stator_1 (motor, 5.1 mm)"
+     ]
+    },
+    "legacy-x8-pro": {
+     "verdict": "brackets",
+     "printed_mm": 3.7,
+     "hard_mm": 0.0,
+     "hits": [
+      "hip_roll_al_bracket_MIR_1 (aluminium, re-machine, 3.7 mm)",
+      "hip_roll_front_bracket_strap_motor__2__1 (printed, 3.7 mm)"
+     ]
+    },
+    "legacy-x10-17": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "legacy-x10-s2": {
+     "verdict": "brackets",
+     "printed_mm": 16.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "hip_roll_al_bracket_MIR_1 (aluminium, re-machine, 16.0 mm)",
+      "hip_roll_front_bracket_strap_motor__2__1 (printed, 16.0 mm)"
+     ]
+    },
+    "legacy-cem-60": {
+     "verdict": "brackets",
+     "printed_mm": 5.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "hip_roll_al_bracket_MIR_1 (aluminium, re-machine, 5.0 mm)",
+      "hip_roll_front_bracket_strap_motor__2__1 (printed, 5.0 mm)"
+     ]
+    },
+    "legacy-eps-cem-60-v2": {
+     "verdict": "brackets",
+     "printed_mm": 5.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "hip_roll_al_bracket_MIR_1 (aluminium, re-machine, 5.0 mm)",
+      "hip_roll_front_bracket_strap_motor__2__1 (printed, 5.0 mm)"
+     ]
+    }
+   }
+  },
+  "LL_hip_joint": {
+   "slot": "hip pitch",
+   "face_mm": 0.12,
+   "motors": {
+    "myactuator-x2-7": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x6-7": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x6-8": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x4-10-l": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x4-10": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-ak80-9": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-ak45-36": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x8-25": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-ak70-9": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x4-36-l": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x8-32": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x4-36": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x10-40": {
+     "verdict": "brackets",
+     "printed_mm": 0.9,
+     "hard_mm": 0.0,
+     "hits": [
+      "motor_yaw_cap__1__1 (printed, 0.9 mm)"
+     ]
+    },
+    "myactuator-x6-40": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-ak10-9": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x6-60": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-ak60-39": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-akh70-16": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x10-100": {
+     "verdict": "brackets",
+     "printed_mm": 12.1,
+     "hard_mm": 0.0,
+     "hits": [
+      "knee_bend_motor_bracket_hip__1__1 (printed, 12.1 mm)",
+      "hip_motor_bracket_v5_right_MIR__1__1 (printed, 12.1 mm)",
+      "motor_yaw_cap__1__1 (printed, 0.9 mm)"
+     ]
+    },
+    "myactuator-x8-120": {
+     "verdict": "designed",
+     "printed_mm": 3.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "its brackets were re-made around it in the CAD"
+     ]
+    },
+    "myactuator-x8-150": {
+     "verdict": "brackets",
+     "printed_mm": 3.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "knee_bend_motor_bracket_hip__1__1 (printed, 3.0 mm)",
+      "hip_motor_bracket_v5_right_MIR__1__1 (printed, 3.0 mm)"
+     ]
+    },
+    "cubemars-ak80-64": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x10-200": {
+     "verdict": "brackets",
+     "printed_mm": 1.6,
+     "hard_mm": 0.0,
+     "hits": [
+      "knee_bend_motor_bracket_hip__1__1 (printed, 1.6 mm)",
+      "hip_motor_bracket_v5_right_MIR__1__1 (printed, 1.6 mm)",
+      "leg_pitch_elastic__1__1 (printed, 1.0 mm)",
+      "motor_yaw_cap__1__1 (printed, 0.9 mm)"
+     ]
+    },
+    "cubemars-akh70-48": {
+     "verdict": "blocked",
+     "printed_mm": 0.0,
+     "hard_mm": 1.6,
+     "hits": [
+      "skateboard_bearing__15__1 (steel, 1.6 mm)",
+      "bearingstrap_1 (steel, 1.6 mm)"
+     ]
+    },
+    "myactuator-x12-320": {
+     "verdict": "blocked",
+     "printed_mm": 17.0,
+     "hard_mm": 5.1,
+     "hits": [
+      "skateboard_bearing__15__1 (steel, 5.1 mm)",
+      "bearingstrap_1 (steel, 5.1 mm)",
+      "leftleg_2020_300mm__2__1 (aluminium, 5.1 mm)",
+      "knee_bend_motor_bracket_hip__1__1 (printed, 17.0 mm)"
+     ]
+    },
+    "myactuator-x15-450": {
+     "verdict": "blocked",
+     "printed_mm": 28.1,
+     "hard_mm": 21.5,
+     "hits": [
+      "RMD_X10_S2_MIR4Stator_1 (motor, 21.5 mm)",
+      "RMD_X10_V3Stator_1 (motor, 19.5 mm)",
+      "skateboard_bearing__15__1 (steel, 10.1 mm)",
+      "bearingstrap_1 (steel, 10.1 mm)"
+     ]
+    },
+    "legacy-x8-pro": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "legacy-x10-17": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "legacy-x10-s2": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "legacy-cem-60": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "legacy-eps-cem-60-v2": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    }
+   }
+  },
+  "LL_knee_actuator_joint": {
+   "slot": "knee",
+   "face_mm": -1.04,
+   "motors": {
+    "myactuator-x2-7": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x6-7": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x6-8": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x4-10-l": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x4-10": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-ak80-9": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-ak45-36": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x8-25": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-ak70-9": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x4-36-l": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x8-32": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x4-36": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x10-40": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x6-40": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-ak10-9": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x6-60": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-ak60-39": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-akh70-16": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x10-100": {
+     "verdict": "brackets",
+     "printed_mm": 10.8,
+     "hard_mm": 0.0,
+     "hits": [
+      "hip_motor_bracket_v5_right_MIR_1 (printed, 10.8 mm)"
+     ]
+    },
+    "myactuator-x8-120": {
+     "verdict": "brackets",
+     "printed_mm": 3.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "hip_motor_bracket_v5_right_MIR_1 (printed, 3.0 mm)"
+     ]
+    },
+    "myactuator-x8-150": {
+     "verdict": "brackets",
+     "printed_mm": 3.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "hip_motor_bracket_v5_right_MIR_1 (printed, 3.0 mm)"
+     ]
+    },
+    "cubemars-ak80-64": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x10-200": {
+     "verdict": "designed",
+     "printed_mm": 1.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "its brackets were re-made around it in the CAD"
+     ]
+    },
+    "cubemars-akh70-48": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x12-320": {
+     "verdict": "brackets",
+     "printed_mm": 17.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "hip_motor_bracket_v5_right_MIR_1 (printed, 17.0 mm)",
+      "limit_bracket_knee_1 (printed, 1.0 mm)",
+      "leg_pitch_elastic__3__1 (printed, 1.0 mm)",
+      "leg_pitch_elastic_1 (printed, 1.0 mm)"
+     ]
+    },
+    "myactuator-x15-450": {
+     "verdict": "blocked",
+     "printed_mm": 26.8,
+     "hard_mm": 21.5,
+     "hits": [
+      "RMD_X10_S2_MIR4__3_Stator_1 (motor, 21.5 mm)",
+      "pelvicgirdle_2020_100mm__1___1__1 (aluminium, 7.6 mm)",
+      "hip_motor_bracket_v5_right_MIR_1 (printed, 26.8 mm)",
+      "leg_pitch_elastic_1 (printed, 22.0 mm)"
+     ]
+    },
+    "legacy-x8-pro": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "legacy-x10-17": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "legacy-x10-s2": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "legacy-cem-60": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "legacy-eps-cem-60-v2": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    }
+   }
+  },
+  "LL_Revolute67": {
+   "slot": "ankle A",
+   "face_mm": 2.47,
+   "motors": {
+    "myactuator-x2-7": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x6-7": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x6-8": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x4-10-l": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x4-10": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-ak80-9": {
+     "verdict": "brackets",
+     "printed_mm": 0.6,
+     "hard_mm": 0.0,
+     "hits": [
+      "motor_calf_exal_mount_4 (printed, 0.6 mm)"
+     ]
+    },
+    "cubemars-ak45-36": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x8-25": {
+     "verdict": "brackets",
+     "printed_mm": 5.9,
+     "hard_mm": 0.0,
+     "hits": [
+      "motor_calf_exal_mount_3 (printed, 5.9 mm)",
+      "motor_calf_exal_mount_4 (printed, 0.6 mm)"
+     ]
+    },
+    "cubemars-ak70-9": {
+     "verdict": "brackets",
+     "printed_mm": 1.4,
+     "hard_mm": 0.0,
+     "hits": [
+      "motor_calf_exal_mount_3 (printed, 1.4 mm)"
+     ]
+    },
+    "myactuator-x4-36-l": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x8-32": {
+     "verdict": "brackets",
+     "printed_mm": 1.5,
+     "hard_mm": 0.0,
+     "hits": [
+      "motor_calf_exal_mount_3 (printed, 1.5 mm)",
+      "motor_calf_exal_mount_4 (printed, 0.6 mm)"
+     ]
+    },
+    "myactuator-x4-36": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x10-40": {
+     "verdict": "blocked",
+     "printed_mm": 13.3,
+     "hard_mm": 11.7,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1_1 (motor, 11.7 mm)",
+      "motor_calf_exal_mount_3 (printed, 13.3 mm)",
+      "leftleg_400mmexal_MIR2_MIR3_1 (printed, 11.4 mm)",
+      "leftleg_2020_400mm_1 (aluminium, re-machine, 11.4 mm)"
+     ]
+    },
+    "myactuator-x6-40": {
+     "verdict": "brackets",
+     "printed_mm": 2.9,
+     "hard_mm": 0.0,
+     "hits": [
+      "bearing_sensor_adapter_1 (printed, 2.9 mm)"
+     ]
+    },
+    "cubemars-ak10-9": {
+     "verdict": "brackets",
+     "printed_mm": 9.2,
+     "hard_mm": 0.0,
+     "hits": [
+      "bearing_sensor_adapter_1 (printed, 9.2 mm)",
+      "motor_calf_exal_mount_3 (printed, 5.9 mm)",
+      "bearing_sensor_adapter_arm_1 (printed, 1.7 mm)",
+      "motor_calf_exal_mount_4 (printed, 0.6 mm)"
+     ]
+    },
+    "myactuator-x6-60": {
+     "verdict": "designed",
+     "printed_mm": 4.9,
+     "hard_mm": 0.0,
+     "hits": [
+      "its brackets were re-made around it in the CAD"
+     ]
+    },
+    "cubemars-ak60-39": {
+     "verdict": "brackets",
+     "printed_mm": 4.4,
+     "hard_mm": 0.0,
+     "hits": [
+      "bearing_sensor_adapter_1 (printed, 4.4 mm)",
+      "bearing_sensor_adapter_arm_1 (printed, 4.4 mm)"
+     ]
+    },
+    "cubemars-akh70-16": {
+     "verdict": "brackets",
+     "printed_mm": 8.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "bearing_sensor_adapter_1 (printed, 8.0 mm)",
+      "motor_calf_exal_mount_3 (printed, 1.9 mm)",
+      "bearing_sensor_adapter_arm_1 (printed, 0.5 mm)"
+     ]
+    },
+    "myactuator-x10-100": {
+     "verdict": "blocked",
+     "printed_mm": 21.5,
+     "hard_mm": 11.7,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1_1 (motor, 11.7 mm)",
+      "bearing_sensor_adapter_1 (printed, 21.5 mm)",
+      "motor_calf_exal_mount_3 (printed, 17.9 mm)",
+      "bearing_sensor_adapter_arm_1 (printed, 14.0 mm)"
+     ]
+    },
+    "myactuator-x8-120": {
+     "verdict": "brackets",
+     "printed_mm": 12.9,
+     "hard_mm": 0.0,
+     "hits": [
+      "bearing_sensor_adapter_1 (printed, 12.9 mm)",
+      "bearing_sensor_adapter_arm_1 (printed, 12.9 mm)",
+      "motor_calf_exal_mount_3 (printed, 4.9 mm)",
+      "motor_calf_exal_mount_4 (printed, 0.6 mm)"
+     ]
+    },
+    "myactuator-x8-150": {
+     "verdict": "brackets",
+     "printed_mm": 12.9,
+     "hard_mm": 0.0,
+     "hits": [
+      "bearing_sensor_adapter_1 (printed, 12.9 mm)",
+      "bearing_sensor_adapter_arm_1 (printed, 11.0 mm)",
+      "motor_calf_exal_mount_3 (printed, 4.9 mm)",
+      "motor_calf_exal_mount_4 (printed, 0.6 mm)"
+     ]
+    },
+    "cubemars-ak80-64": {
+     "verdict": "brackets",
+     "printed_mm": 9.4,
+     "hard_mm": 0.0,
+     "hits": [
+      "bearing_sensor_adapter_1 (printed, 9.4 mm)",
+      "motor_calf_exal_mount_3 (printed, 5.9 mm)",
+      "bearing_sensor_adapter_arm_1 (printed, 1.9 mm)",
+      "motor_calf_exal_mount_4 (printed, 0.6 mm)"
+     ]
+    },
+    "myactuator-x10-200": {
+     "verdict": "blocked",
+     "printed_mm": 18.9,
+     "hard_mm": 12.7,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1_1 (motor, 12.7 mm)",
+      "motor_calf_exal_mount_3 (printed, 18.9 mm)",
+      "leftleg_400mmexal_MIR2_MIR3_1 (printed, 12.4 mm)",
+      "leftleg_2020_400mm_1 (aluminium, re-machine, 12.4 mm)"
+     ]
+    },
+    "cubemars-akh70-48": {
+     "verdict": "brackets",
+     "printed_mm": 9.9,
+     "hard_mm": 0.0,
+     "hits": [
+      "bearing_sensor_adapter_1 (printed, 9.9 mm)",
+      "bearing_sensor_adapter_arm_1 (printed, 9.9 mm)",
+      "motor_calf_exal_mount_3 (printed, 1.9 mm)"
+     ]
+    },
+    "myactuator-x12-320": {
+     "verdict": "blocked",
+     "printed_mm": 26.9,
+     "hard_mm": 12.7,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1_1 (motor, 12.7 mm)",
+      "bearing_sensor_adapter_1 (printed, 26.9 mm)",
+      "bearing_sensor_adapter_arm_1 (printed, 25.0 mm)",
+      "motor_calf_exal_mount_3 (printed, 18.9 mm)"
+     ]
+    },
+    "myactuator-x15-450": {
+     "verdict": "blocked",
+     "printed_mm": 39.7,
+     "hard_mm": 33.7,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1_1 (motor, 33.7 mm)",
+      "motor_calf_exal_mount_3 (printed, 39.7 mm)",
+      "bearing_sensor_adapter_1 (printed, 37.5 mm)",
+      "bearing_sensor_adapter_arm_1 (printed, 30.0 mm)"
+     ]
+    },
+    "legacy-x8-pro": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "legacy-x10-17": {
+     "verdict": "blocked",
+     "printed_mm": 11.4,
+     "hard_mm": 11.3,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1_1 (motor, 11.3 mm)",
+      "leftleg_400mmexal_MIR2_MIR3_1 (printed, 11.4 mm)",
+      "leftleg_2020_400mm_1 (aluminium, re-machine, 11.4 mm)",
+      "motor_calf_exal_mount_4 (printed, 11.4 mm)"
+     ]
+    },
+    "legacy-x10-s2": {
+     "verdict": "blocked",
+     "printed_mm": 20.0,
+     "hard_mm": 11.7,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1_1 (motor, 11.7 mm)",
+      "bearing_sensor_adapter_1 (printed, 20.0 mm)",
+      "motor_calf_exal_mount_3 (printed, 17.9 mm)",
+      "leftleg_400mmexal_MIR2_MIR3_1 (printed, 11.4 mm)"
+     ]
+    },
+    "legacy-cem-60": {
+     "verdict": "brackets",
+     "printed_mm": 6.9,
+     "hard_mm": 0.0,
+     "hits": [
+      "motor_calf_exal_mount_3 (printed, 6.9 mm)",
+      "bearing_sensor_adapter_1 (printed, 3.5 mm)",
+      "motor_calf_exal_mount_4 (printed, 1.2 mm)"
+     ]
+    },
+    "legacy-eps-cem-60-v2": {
+     "verdict": "brackets",
+     "printed_mm": 6.9,
+     "hard_mm": 0.0,
+     "hits": [
+      "motor_calf_exal_mount_3 (printed, 6.9 mm)",
+      "bearing_sensor_adapter_1 (printed, 3.5 mm)",
+      "motor_calf_exal_mount_4 (printed, 1.2 mm)"
+     ]
+    }
+   }
+  },
+  "LL_Revolute81": {
+   "slot": "ankle B",
+   "face_mm": 2.65,
+   "motors": {
+    "myactuator-x2-7": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x6-7": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x6-8": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x4-10-l": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x4-10": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-ak80-9": {
+     "verdict": "brackets",
+     "printed_mm": 0.7,
+     "hard_mm": 0.0,
+     "hits": [
+      "calf_lower_bracket_left_1 (printed, 0.7 mm)",
+      "motor_calf_exal_mount_2 (printed, 0.6 mm)"
+     ]
+    },
+    "cubemars-ak45-36": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x8-25": {
+     "verdict": "brackets",
+     "printed_mm": 6.1,
+     "hard_mm": 0.0,
+     "hits": [
+      "motor_calf_exal_mount_1 (printed, 6.1 mm)",
+      "calf_lower_bracket_left_1 (printed, 6.1 mm)",
+      "motor_calf_exal_mount_2 (printed, 0.6 mm)"
+     ]
+    },
+    "cubemars-ak70-9": {
+     "verdict": "brackets",
+     "printed_mm": 1.6,
+     "hard_mm": 0.0,
+     "hits": [
+      "motor_calf_exal_mount_1 (printed, 1.6 mm)",
+      "calf_lower_bracket_left_1 (printed, 1.6 mm)"
+     ]
+    },
+    "myactuator-x4-36-l": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x8-32": {
+     "verdict": "brackets",
+     "printed_mm": 2.8,
+     "hard_mm": 0.0,
+     "hits": [
+      "calf_lower_bracket_left_1 (printed, 2.8 mm)",
+      "motor_calf_exal_mount_1 (printed, 2.7 mm)",
+      "motor_calf_exal_mount_2 (printed, 0.6 mm)"
+     ]
+    },
+    "myactuator-x4-36": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x10-40": {
+     "verdict": "blocked",
+     "printed_mm": 14.6,
+     "hard_mm": 11.6,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1_2 (motor, 11.6 mm)",
+      "calf_lower_bracket_left_1 (printed, 14.6 mm)",
+      "motor_calf_exal_mount_1 (printed, 14.5 mm)",
+      "leftleg_2020_400mm_1 (aluminium, re-machine, 11.4 mm)"
+     ]
+    },
+    "myactuator-x6-40": {
+     "verdict": "brackets",
+     "printed_mm": 3.1,
+     "hard_mm": 0.0,
+     "hits": [
+      "bearing_sensor_adapter_2 (printed, 3.1 mm)",
+      "bearing_sensor_adapter_arm_2 (printed, 0.6 mm)"
+     ]
+    },
+    "cubemars-ak10-9": {
+     "verdict": "brackets",
+     "printed_mm": 9.3,
+     "hard_mm": 0.0,
+     "hits": [
+      "bearing_sensor_adapter_2 (printed, 9.3 mm)",
+      "motor_calf_exal_mount_1 (printed, 6.1 mm)",
+      "calf_lower_bracket_left_1 (printed, 6.1 mm)",
+      "bearing_sensor_adapter_arm_2 (printed, 1.8 mm)"
+     ]
+    },
+    "myactuator-x6-60": {
+     "verdict": "designed",
+     "printed_mm": 5.1,
+     "hard_mm": 0.0,
+     "hits": [
+      "its brackets were re-made around it in the CAD; it sits 10 mm further out (a printed standoff) to clear the 290 mm tie rod"
+     ]
+    },
+    "cubemars-ak60-39": {
+     "verdict": "brackets",
+     "printed_mm": 4.6,
+     "hard_mm": 0.0,
+     "hits": [
+      "bearing_sensor_adapter_2 (printed, 4.6 mm)",
+      "bearing_sensor_adapter_arm_2 (printed, 4.6 mm)"
+     ]
+    },
+    "cubemars-akh70-16": {
+     "verdict": "brackets",
+     "printed_mm": 8.1,
+     "hard_mm": 0.0,
+     "hits": [
+      "bearing_sensor_adapter_2 (printed, 8.1 mm)",
+      "motor_calf_exal_mount_1 (printed, 2.1 mm)",
+      "calf_lower_bracket_left_1 (printed, 2.1 mm)",
+      "bearing_sensor_adapter_arm_2 (printed, 0.6 mm)"
+     ]
+    },
+    "myactuator-x10-100": {
+     "verdict": "blocked",
+     "printed_mm": 21.6,
+     "hard_mm": 11.6,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1_2 (motor, 11.6 mm)",
+      "leftleg_290mm_tie_rod_v1_1 (steel, 4.0 mm)",
+      "bearing_sensor_adapter_2 (printed, 21.6 mm)",
+      "motor_calf_exal_mount_1 (printed, 18.1 mm)"
+     ]
+    },
+    "myactuator-x8-120": {
+     "verdict": "blocked",
+     "printed_mm": 13.1,
+     "hard_mm": 6.0,
+     "hits": [
+      "leftleg_290mm_tie_rod_v1_1 (steel, 6.0 mm)",
+      "bearing_sensor_adapter_2 (printed, 13.1 mm)",
+      "bearing_sensor_adapter_arm_2 (printed, 13.1 mm)",
+      "motor_calf_exal_mount_1 (printed, 5.1 mm)"
+     ]
+    },
+    "myactuator-x8-150": {
+     "verdict": "blocked",
+     "printed_mm": 13.1,
+     "hard_mm": 1.0,
+     "hits": [
+      "leftleg_290mm_tie_rod_v1_1 (steel, 1.0 mm)",
+      "bearing_sensor_adapter_2 (printed, 13.1 mm)",
+      "bearing_sensor_adapter_arm_2 (printed, 11.0 mm)",
+      "motor_calf_exal_mount_1 (printed, 5.1 mm)"
+     ]
+    },
+    "cubemars-ak80-64": {
+     "verdict": "brackets",
+     "printed_mm": 9.5,
+     "hard_mm": 0.0,
+     "hits": [
+      "bearing_sensor_adapter_2 (printed, 9.5 mm)",
+      "motor_calf_exal_mount_1 (printed, 6.1 mm)",
+      "calf_lower_bracket_left_1 (printed, 6.1 mm)",
+      "bearing_sensor_adapter_arm_2 (printed, 2.0 mm)"
+     ]
+    },
+    "myactuator-x10-200": {
+     "verdict": "blocked",
+     "printed_mm": 19.1,
+     "hard_mm": 12.6,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1_2 (motor, 12.6 mm)",
+      "motor_calf_exal_mount_1 (printed, 19.1 mm)",
+      "calf_lower_bracket_left_1 (printed, 19.1 mm)",
+      "leftleg_2020_400mm_1 (aluminium, re-machine, 12.4 mm)"
+     ]
+    },
+    "cubemars-akh70-48": {
+     "verdict": "blocked",
+     "printed_mm": 10.1,
+     "hard_mm": 11.5,
+     "hits": [
+      "leftleg_290mm_tie_rod_v1_1 (steel, 11.5 mm)",
+      "bearing_sensor_adapter_2 (printed, 10.1 mm)",
+      "bearing_sensor_adapter_arm_2 (printed, 10.1 mm)",
+      "motor_calf_exal_mount_1 (printed, 2.1 mm)"
+     ]
+    },
+    "myactuator-x12-320": {
+     "verdict": "blocked",
+     "printed_mm": 27.1,
+     "hard_mm": 15.0,
+     "hits": [
+      "leftleg_290mm_tie_rod_v1_1 (steel, 15.0 mm)",
+      "RMD_X8_Pro_MIR8_MIR1_2 (motor, 12.6 mm)",
+      "bearing_sensor_adapter_2 (printed, 27.1 mm)",
+      "bearing_sensor_adapter_arm_2 (printed, 25.0 mm)"
+     ]
+    },
+    "myactuator-x15-450": {
+     "verdict": "blocked",
+     "printed_mm": 40.1,
+     "hard_mm": 33.6,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1_2 (motor, 33.6 mm)",
+      "leftleg_290mm_tie_rod_v1_1 (steel, 20.0 mm)",
+      "calf_lower_bracket_left_1 (printed, 40.1 mm)",
+      "motor_calf_exal_mount_1 (printed, 39.3 mm)"
+     ]
+    },
+    "legacy-x8-pro": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "legacy-x10-17": {
+     "verdict": "blocked",
+     "printed_mm": 11.4,
+     "hard_mm": 11.4,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1_2 (motor, 11.4 mm)",
+      "leftleg_2020_400mm_1 (aluminium, re-machine, 11.4 mm)",
+      "motor_calf_exal_mount_1 (printed, 11.4 mm)",
+      "motor_calf_exal_mount_2 (printed, 11.4 mm)"
+     ]
+    },
+    "legacy-x10-s2": {
+     "verdict": "blocked",
+     "printed_mm": 19.9,
+     "hard_mm": 11.5,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1_2 (motor, 11.5 mm)",
+      "leftleg_290mm_tie_rod_v1_1 (steel, 2.4 mm)",
+      "bearing_sensor_adapter_2 (printed, 19.9 mm)",
+      "motor_calf_exal_mount_1 (printed, 18.1 mm)"
+     ]
+    },
+    "legacy-cem-60": {
+     "verdict": "brackets",
+     "printed_mm": 7.1,
+     "hard_mm": 0.0,
+     "hits": [
+      "motor_calf_exal_mount_1 (printed, 7.1 mm)",
+      "calf_lower_bracket_left_1 (printed, 7.1 mm)",
+      "bearing_sensor_adapter_2 (printed, 3.6 mm)",
+      "motor_calf_exal_mount_2 (printed, 0.6 mm)"
+     ]
+    },
+    "legacy-eps-cem-60-v2": {
+     "verdict": "brackets",
+     "printed_mm": 7.1,
+     "hard_mm": 0.0,
+     "hits": [
+      "motor_calf_exal_mount_1 (printed, 7.1 mm)",
+      "calf_lower_bracket_left_1 (printed, 7.1 mm)",
+      "bearing_sensor_adapter_2 (printed, 3.6 mm)",
+      "motor_calf_exal_mount_2 (printed, 0.6 mm)"
+     ]
+    }
+   }
+  },
+  "RL_hip_joint": {
+   "slot": "hip pitch",
+   "face_mm": 0.13,
+   "motors": {
+    "myactuator-x2-7": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x6-7": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x6-8": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x4-10-l": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x4-10": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-ak80-9": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-ak45-36": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x8-25": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-ak70-9": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x4-36-l": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x8-32": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x4-36": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x10-40": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x6-40": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-ak10-9": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x6-60": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-ak60-39": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-akh70-16": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x10-100": {
+     "verdict": "brackets",
+     "printed_mm": 12.1,
+     "hard_mm": 0.0,
+     "hits": [
+      "knee_bend_motor_bracket_hip__1__1 (printed, 12.1 mm)",
+      "hip_motor_bracket_v5_right_MIR__1__1 (printed, 12.1 mm)"
+     ]
+    },
+    "myactuator-x8-120": {
+     "verdict": "designed",
+     "printed_mm": 3.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "its brackets were re-made around it in the CAD"
+     ]
+    },
+    "myactuator-x8-150": {
+     "verdict": "brackets",
+     "printed_mm": 3.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "knee_bend_motor_bracket_hip__1__1 (printed, 3.0 mm)",
+      "hip_motor_bracket_v5_right_MIR__1__1 (printed, 3.0 mm)"
+     ]
+    },
+    "cubemars-ak80-64": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x10-200": {
+     "verdict": "brackets",
+     "printed_mm": 1.6,
+     "hard_mm": 0.0,
+     "hits": [
+      "knee_bend_motor_bracket_hip__1__1 (printed, 1.6 mm)",
+      "hip_motor_bracket_v5_right_MIR__1__1 (printed, 1.6 mm)",
+      "leg_pitch_elastic__1__1 (printed, 1.0 mm)",
+      "leg_pitch_elastic__2__1 (printed, 0.5 mm)"
+     ]
+    },
+    "cubemars-akh70-48": {
+     "verdict": "blocked",
+     "printed_mm": 0.0,
+     "hard_mm": 1.6,
+     "hits": [
+      "skateboard_bearing__15__1 (steel, 1.6 mm)",
+      "bearingstrap_1 (steel, 1.6 mm)"
+     ]
+    },
+    "myactuator-x12-320": {
+     "verdict": "blocked",
+     "printed_mm": 17.0,
+     "hard_mm": 5.1,
+     "hits": [
+      "skateboard_bearing__15__1 (steel, 5.1 mm)",
+      "bearingstrap_1 (steel, 5.1 mm)",
+      "rightleg_2020_300mm__2__1 (aluminium, 5.1 mm)",
+      "knee_bend_motor_bracket_hip__1__1 (printed, 17.0 mm)"
+     ]
+    },
+    "myactuator-x15-450": {
+     "verdict": "blocked",
+     "printed_mm": 28.1,
+     "hard_mm": 21.4,
+     "hits": [
+      "RMD_X10_S2_MIR4Stator_1 (motor, 21.4 mm)",
+      "RMD_X10_V3__1_Stator_1 (motor, 19.5 mm)",
+      "skateboard_bearing__15__1 (steel, 10.1 mm)",
+      "bearingstrap_1 (steel, 10.1 mm)"
+     ]
+    },
+    "legacy-x8-pro": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "legacy-x10-17": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "legacy-x10-s2": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "legacy-cem-60": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "legacy-eps-cem-60-v2": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    }
+   }
+  },
+  "RL_knee_actuator_joint": {
+   "slot": "knee",
+   "face_mm": -0.87,
+   "motors": {
+    "myactuator-x2-7": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x6-7": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x6-8": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x4-10-l": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x4-10": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-ak80-9": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-ak45-36": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x8-25": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-ak70-9": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x4-36-l": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x8-32": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x4-36": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x10-40": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x6-40": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-ak10-9": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x6-60": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-ak60-39": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-akh70-16": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x10-100": {
+     "verdict": "brackets",
+     "printed_mm": 11.1,
+     "hard_mm": 0.0,
+     "hits": [
+      "hip_motor_bracket_v5_right_MIR_1 (printed, 11.1 mm)"
+     ]
+    },
+    "myactuator-x8-120": {
+     "verdict": "brackets",
+     "printed_mm": 3.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "hip_motor_bracket_v5_right_MIR_1 (printed, 3.0 mm)"
+     ]
+    },
+    "myactuator-x8-150": {
+     "verdict": "brackets",
+     "printed_mm": 3.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "hip_motor_bracket_v5_right_MIR_1 (printed, 3.0 mm)"
+     ]
+    },
+    "cubemars-ak80-64": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x10-200": {
+     "verdict": "designed",
+     "printed_mm": 1.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "its brackets were re-made around it in the CAD"
+     ]
+    },
+    "cubemars-akh70-48": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x12-320": {
+     "verdict": "brackets",
+     "printed_mm": 17.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "hip_motor_bracket_v5_right_MIR_1 (printed, 17.0 mm)",
+      "leg_pitch_elastic_1 (printed, 1.0 mm)",
+      "innner_thigh_magnet_encoder__1__1 (printed, 1.0 mm)",
+      "limit_bracket_knee_1 (printed, 0.8 mm)"
+     ]
+    },
+    "myactuator-x15-450": {
+     "verdict": "blocked",
+     "printed_mm": 27.1,
+     "hard_mm": 21.5,
+     "hits": [
+      "RMD_X10_S2_MIR4__3_Stator_1 (motor, 21.5 mm)",
+      "pelvicgirdle_2020_100mm__6___1__1 (aluminium, 7.6 mm)",
+      "hip_motor_bracket_v5_right_MIR_1 (printed, 27.1 mm)",
+      "leg_pitch_elastic_1 (printed, 22.0 mm)"
+     ]
+    },
+    "legacy-x8-pro": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "legacy-x10-17": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "legacy-x10-s2": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "legacy-cem-60": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "legacy-eps-cem-60-v2": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    }
+   }
+  },
+  "RL_Revolute67": {
+   "slot": "ankle A",
+   "face_mm": 2.5,
+   "motors": {
+    "myactuator-x2-7": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x6-7": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x6-8": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x4-10-l": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x4-10": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-ak80-9": {
+     "verdict": "brackets",
+     "printed_mm": 0.7,
+     "hard_mm": 0.0,
+     "hits": [
+      "motor_calf_exal_mount_3 (printed, 0.7 mm)",
+      "motor_calf_exal_mount_4 (printed, 0.6 mm)"
+     ]
+    },
+    "cubemars-ak45-36": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x8-25": {
+     "verdict": "brackets",
+     "printed_mm": 5.8,
+     "hard_mm": 0.0,
+     "hits": [
+      "motor_calf_exal_mount_3 (printed, 5.8 mm)",
+      "motor_calf_exal_mount_4 (printed, 0.6 mm)"
+     ]
+    },
+    "cubemars-ak70-9": {
+     "verdict": "brackets",
+     "printed_mm": 1.3,
+     "hard_mm": 0.0,
+     "hits": [
+      "motor_calf_exal_mount_3 (printed, 1.3 mm)"
+     ]
+    },
+    "myactuator-x4-36-l": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x8-32": {
+     "verdict": "brackets",
+     "printed_mm": 2.7,
+     "hard_mm": 0.0,
+     "hits": [
+      "motor_calf_exal_mount_3 (printed, 2.7 mm)",
+      "motor_calf_exal_mount_4 (printed, 0.6 mm)"
+     ]
+    },
+    "myactuator-x4-36": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x10-40": {
+     "verdict": "blocked",
+     "printed_mm": 14.5,
+     "hard_mm": 11.6,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1_1 (motor, 11.6 mm)",
+      "motor_calf_exal_mount_3 (printed, 14.5 mm)",
+      "rightleg_400mmexal_MIR2_MIR3_1 (printed, 11.4 mm)",
+      "rightleg_2020_400mm_1 (aluminium, re-machine, 11.4 mm)"
+     ]
+    },
+    "myactuator-x6-40": {
+     "verdict": "brackets",
+     "printed_mm": 2.9,
+     "hard_mm": 0.0,
+     "hits": [
+      "bearing_sensor_adapter_1 (printed, 2.9 mm)",
+      "bearing_sensor_adapter_arm_1 (printed, 0.5 mm)"
+     ]
+    },
+    "cubemars-ak10-9": {
+     "verdict": "brackets",
+     "printed_mm": 9.2,
+     "hard_mm": 0.0,
+     "hits": [
+      "bearing_sensor_adapter_1 (printed, 9.2 mm)",
+      "motor_calf_exal_mount_3 (printed, 5.8 mm)",
+      "bearing_sensor_adapter_arm_1 (printed, 1.8 mm)",
+      "motor_calf_exal_mount_4 (printed, 0.6 mm)"
+     ]
+    },
+    "myactuator-x6-60": {
+     "verdict": "designed",
+     "printed_mm": 4.9,
+     "hard_mm": 0.0,
+     "hits": [
+      "its brackets were re-made around it in the CAD"
+     ]
+    },
+    "cubemars-ak60-39": {
+     "verdict": "brackets",
+     "printed_mm": 4.4,
+     "hard_mm": 0.0,
+     "hits": [
+      "bearing_sensor_adapter_1 (printed, 4.4 mm)",
+      "bearing_sensor_adapter_arm_1 (printed, 4.4 mm)"
+     ]
+    },
+    "cubemars-akh70-16": {
+     "verdict": "brackets",
+     "printed_mm": 8.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "bearing_sensor_adapter_1 (printed, 8.0 mm)",
+      "motor_calf_exal_mount_3 (printed, 1.8 mm)",
+      "bearing_sensor_adapter_arm_1 (printed, 0.5 mm)"
+     ]
+    },
+    "myactuator-x10-100": {
+     "verdict": "blocked",
+     "printed_mm": 21.5,
+     "hard_mm": 11.6,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1_1 (motor, 11.6 mm)",
+      "bearing_sensor_adapter_1 (printed, 21.5 mm)",
+      "motor_calf_exal_mount_3 (printed, 17.8 mm)",
+      "bearing_sensor_adapter_arm_1 (printed, 14.1 mm)"
+     ]
+    },
+    "myactuator-x8-120": {
+     "verdict": "brackets",
+     "printed_mm": 12.9,
+     "hard_mm": 0.0,
+     "hits": [
+      "bearing_sensor_adapter_1 (printed, 12.9 mm)",
+      "bearing_sensor_adapter_arm_1 (printed, 12.9 mm)",
+      "motor_calf_exal_mount_3 (printed, 4.8 mm)",
+      "motor_calf_exal_mount_4 (printed, 0.6 mm)"
+     ]
+    },
+    "myactuator-x8-150": {
+     "verdict": "brackets",
+     "printed_mm": 12.9,
+     "hard_mm": 0.0,
+     "hits": [
+      "bearing_sensor_adapter_1 (printed, 12.9 mm)",
+      "bearing_sensor_adapter_arm_1 (printed, 11.0 mm)",
+      "motor_calf_exal_mount_3 (printed, 4.8 mm)",
+      "motor_calf_exal_mount_4 (printed, 0.6 mm)"
+     ]
+    },
+    "cubemars-ak80-64": {
+     "verdict": "brackets",
+     "printed_mm": 9.4,
+     "hard_mm": 0.0,
+     "hits": [
+      "bearing_sensor_adapter_1 (printed, 9.4 mm)",
+      "motor_calf_exal_mount_3 (printed, 5.8 mm)",
+      "bearing_sensor_adapter_arm_1 (printed, 2.0 mm)",
+      "motor_calf_exal_mount_4 (printed, 0.6 mm)"
+     ]
+    },
+    "myactuator-x10-200": {
+     "verdict": "blocked",
+     "printed_mm": 18.8,
+     "hard_mm": 12.6,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1_1 (motor, 12.6 mm)",
+      "motor_calf_exal_mount_3 (printed, 18.8 mm)",
+      "rightleg_400mmexal_MIR2_MIR3_1 (printed, 12.4 mm)",
+      "rightleg_2020_400mm_1 (aluminium, re-machine, 12.4 mm)"
+     ]
+    },
+    "cubemars-akh70-48": {
+     "verdict": "brackets",
+     "printed_mm": 9.9,
+     "hard_mm": 0.0,
+     "hits": [
+      "bearing_sensor_adapter_1 (printed, 9.9 mm)",
+      "bearing_sensor_adapter_arm_1 (printed, 9.9 mm)",
+      "motor_calf_exal_mount_3 (printed, 1.8 mm)"
+     ]
+    },
+    "myactuator-x12-320": {
+     "verdict": "blocked",
+     "printed_mm": 26.9,
+     "hard_mm": 12.6,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1_1 (motor, 12.6 mm)",
+      "bearing_sensor_adapter_1 (printed, 26.9 mm)",
+      "bearing_sensor_adapter_arm_1 (printed, 25.0 mm)",
+      "motor_calf_exal_mount_3 (printed, 18.8 mm)"
+     ]
+    },
+    "myactuator-x15-450": {
+     "verdict": "blocked",
+     "printed_mm": 39.7,
+     "hard_mm": 33.6,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1_1 (motor, 33.6 mm)",
+      "motor_calf_exal_mount_3 (printed, 39.7 mm)",
+      "bearing_sensor_adapter_1 (printed, 37.6 mm)",
+      "bearing_sensor_adapter_arm_1 (printed, 30.1 mm)"
+     ]
+    },
+    "legacy-x8-pro": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "legacy-x10-17": {
+     "verdict": "blocked",
+     "printed_mm": 11.4,
+     "hard_mm": 11.3,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1_1 (motor, 11.3 mm)",
+      "rightleg_400mmexal_MIR2_MIR3_1 (printed, 11.4 mm)",
+      "rightleg_2020_400mm_1 (aluminium, re-machine, 11.4 mm)",
+      "motor_calf_exal_mount_3 (printed, 11.4 mm)"
+     ]
+    },
+    "legacy-x10-s2": {
+     "verdict": "blocked",
+     "printed_mm": 20.0,
+     "hard_mm": 11.6,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1_1 (motor, 11.6 mm)",
+      "bearing_sensor_adapter_1 (printed, 20.0 mm)",
+      "motor_calf_exal_mount_3 (printed, 17.8 mm)",
+      "rightleg_400mmexal_MIR2_MIR3_1 (printed, 11.4 mm)"
+     ]
+    },
+    "legacy-cem-60": {
+     "verdict": "brackets",
+     "printed_mm": 6.8,
+     "hard_mm": 0.0,
+     "hits": [
+      "motor_calf_exal_mount_3 (printed, 6.8 mm)",
+      "bearing_sensor_adapter_1 (printed, 3.6 mm)",
+      "motor_calf_exal_mount_4 (printed, 0.6 mm)"
+     ]
+    },
+    "legacy-eps-cem-60-v2": {
+     "verdict": "brackets",
+     "printed_mm": 6.8,
+     "hard_mm": 0.0,
+     "hits": [
+      "motor_calf_exal_mount_3 (printed, 6.8 mm)",
+      "bearing_sensor_adapter_1 (printed, 3.6 mm)",
+      "motor_calf_exal_mount_4 (printed, 0.6 mm)"
+     ]
+    }
+   }
+  },
+  "RL_Revolute81": {
+   "slot": "ankle B",
+   "face_mm": 2.65,
+   "motors": {
+    "myactuator-x2-7": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x6-7": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x6-8": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x4-10-l": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x4-10": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-ak80-9": {
+     "verdict": "brackets",
+     "printed_mm": 1.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "motor_calf_exal_mount_2 (printed, 1.0 mm)",
+      "calf_lower_bracket_left_1 (printed, 0.7 mm)"
+     ]
+    },
+    "cubemars-ak45-36": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x8-25": {
+     "verdict": "brackets",
+     "printed_mm": 6.1,
+     "hard_mm": 0.0,
+     "hits": [
+      "motor_calf_exal_mount_1 (printed, 6.1 mm)",
+      "calf_lower_bracket_left_1 (printed, 6.1 mm)",
+      "motor_calf_exal_mount_2 (printed, 1.0 mm)"
+     ]
+    },
+    "cubemars-ak70-9": {
+     "verdict": "brackets",
+     "printed_mm": 1.6,
+     "hard_mm": 0.0,
+     "hits": [
+      "motor_calf_exal_mount_1 (printed, 1.6 mm)",
+      "calf_lower_bracket_left_1 (printed, 1.6 mm)"
+     ]
+    },
+    "myactuator-x4-36-l": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x8-32": {
+     "verdict": "brackets",
+     "printed_mm": 2.8,
+     "hard_mm": 0.0,
+     "hits": [
+      "calf_lower_bracket_left_1 (printed, 2.8 mm)",
+      "motor_calf_exal_mount_1 (printed, 2.6 mm)"
+     ]
+    },
+    "myactuator-x4-36": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x10-40": {
+     "verdict": "blocked",
+     "printed_mm": 14.6,
+     "hard_mm": 11.6,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1_2 (motor, 11.6 mm)",
+      "calf_lower_bracket_left_1 (printed, 14.6 mm)",
+      "motor_calf_exal_mount_1 (printed, 14.4 mm)",
+      "rightleg_400mmexal_MIR2_MIR3_1 (printed, 11.4 mm)"
+     ]
+    },
+    "myactuator-x6-40": {
+     "verdict": "brackets",
+     "printed_mm": 3.1,
+     "hard_mm": 0.0,
+     "hits": [
+      "bearing_sensor_adapter_2 (printed, 3.1 mm)",
+      "bearing_sensor_adapter_arm_2 (printed, 0.6 mm)"
+     ]
+    },
+    "cubemars-ak10-9": {
+     "verdict": "brackets",
+     "printed_mm": 9.3,
+     "hard_mm": 0.0,
+     "hits": [
+      "bearing_sensor_adapter_2 (printed, 9.3 mm)",
+      "motor_calf_exal_mount_1 (printed, 6.1 mm)",
+      "calf_lower_bracket_left_1 (printed, 6.1 mm)",
+      "bearing_sensor_adapter_arm_2 (printed, 1.8 mm)"
+     ]
+    },
+    "myactuator-x6-60": {
+     "verdict": "designed",
+     "printed_mm": 5.1,
+     "hard_mm": 0.0,
+     "hits": [
+      "its brackets were re-made around it in the CAD; it sits 10 mm further out (a printed standoff) to clear the 290 mm tie rod"
+     ]
+    },
+    "cubemars-ak60-39": {
+     "verdict": "brackets",
+     "printed_mm": 4.6,
+     "hard_mm": 0.0,
+     "hits": [
+      "bearing_sensor_adapter_2 (printed, 4.6 mm)",
+      "bearing_sensor_adapter_arm_2 (printed, 4.6 mm)"
+     ]
+    },
+    "cubemars-akh70-16": {
+     "verdict": "brackets",
+     "printed_mm": 8.1,
+     "hard_mm": 0.0,
+     "hits": [
+      "bearing_sensor_adapter_2 (printed, 8.1 mm)",
+      "motor_calf_exal_mount_1 (printed, 2.1 mm)",
+      "calf_lower_bracket_left_1 (printed, 2.1 mm)",
+      "bearing_sensor_adapter_arm_2 (printed, 0.6 mm)"
+     ]
+    },
+    "myactuator-x10-100": {
+     "verdict": "blocked",
+     "printed_mm": 21.6,
+     "hard_mm": 11.6,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1_2 (motor, 11.6 mm)",
+      "rightleg_290mm_tie_rod_v1_1 (steel, 4.0 mm)",
+      "bearing_sensor_adapter_2 (printed, 21.6 mm)",
+      "motor_calf_exal_mount_1 (printed, 18.1 mm)"
+     ]
+    },
+    "myactuator-x8-120": {
+     "verdict": "blocked",
+     "printed_mm": 13.1,
+     "hard_mm": 6.0,
+     "hits": [
+      "rightleg_290mm_tie_rod_v1_1 (steel, 6.0 mm)",
+      "bearing_sensor_adapter_2 (printed, 13.1 mm)",
+      "bearing_sensor_adapter_arm_2 (printed, 13.1 mm)",
+      "motor_calf_exal_mount_1 (printed, 5.1 mm)"
+     ]
+    },
+    "myactuator-x8-150": {
+     "verdict": "blocked",
+     "printed_mm": 13.1,
+     "hard_mm": 1.0,
+     "hits": [
+      "rightleg_290mm_tie_rod_v1_1 (steel, 1.0 mm)",
+      "bearing_sensor_adapter_2 (printed, 13.1 mm)",
+      "bearing_sensor_adapter_arm_2 (printed, 11.0 mm)",
+      "motor_calf_exal_mount_1 (printed, 5.1 mm)"
+     ]
+    },
+    "cubemars-ak80-64": {
+     "verdict": "brackets",
+     "printed_mm": 9.5,
+     "hard_mm": 0.0,
+     "hits": [
+      "bearing_sensor_adapter_2 (printed, 9.5 mm)",
+      "motor_calf_exal_mount_1 (printed, 6.1 mm)",
+      "calf_lower_bracket_left_1 (printed, 6.1 mm)",
+      "bearing_sensor_adapter_arm_2 (printed, 2.0 mm)"
+     ]
+    },
+    "myactuator-x10-200": {
+     "verdict": "blocked",
+     "printed_mm": 19.1,
+     "hard_mm": 12.6,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1_2 (motor, 12.6 mm)",
+      "motor_calf_exal_mount_1 (printed, 19.1 mm)",
+      "calf_lower_bracket_left_1 (printed, 19.1 mm)",
+      "rightleg_2020_400mm_1 (aluminium, re-machine, 12.4 mm)"
+     ]
+    },
+    "cubemars-akh70-48": {
+     "verdict": "blocked",
+     "printed_mm": 10.1,
+     "hard_mm": 11.5,
+     "hits": [
+      "rightleg_290mm_tie_rod_v1_1 (steel, 11.5 mm)",
+      "bearing_sensor_adapter_2 (printed, 10.1 mm)",
+      "bearing_sensor_adapter_arm_2 (printed, 10.1 mm)",
+      "motor_calf_exal_mount_1 (printed, 2.1 mm)"
+     ]
+    },
+    "myactuator-x12-320": {
+     "verdict": "blocked",
+     "printed_mm": 27.1,
+     "hard_mm": 15.0,
+     "hits": [
+      "rightleg_290mm_tie_rod_v1_1 (steel, 15.0 mm)",
+      "RMD_X8_Pro_MIR8_MIR1_2 (motor, 12.6 mm)",
+      "bearing_sensor_adapter_2 (printed, 27.1 mm)",
+      "bearing_sensor_adapter_arm_2 (printed, 25.0 mm)"
+     ]
+    },
+    "myactuator-x15-450": {
+     "verdict": "blocked",
+     "printed_mm": 40.1,
+     "hard_mm": 33.6,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1_2 (motor, 33.6 mm)",
+      "rightleg_290mm_tie_rod_v1_1 (steel, 20.0 mm)",
+      "calf_lower_bracket_left_1 (printed, 40.1 mm)",
+      "motor_calf_exal_mount_1 (printed, 39.3 mm)"
+     ]
+    },
+    "legacy-x8-pro": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "legacy-x10-17": {
+     "verdict": "blocked",
+     "printed_mm": 11.4,
+     "hard_mm": 11.4,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1_2 (motor, 11.4 mm)",
+      "rightleg_400mmexal_MIR2_MIR3_1 (printed, 11.4 mm)",
+      "rightleg_2020_400mm_1 (aluminium, re-machine, 11.4 mm)",
+      "motor_calf_exal_mount_1 (printed, 11.3 mm)"
+     ]
+    },
+    "legacy-x10-s2": {
+     "verdict": "blocked",
+     "printed_mm": 19.9,
+     "hard_mm": 11.5,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1_2 (motor, 11.5 mm)",
+      "rightleg_290mm_tie_rod_v1_1 (steel, 2.4 mm)",
+      "bearing_sensor_adapter_2 (printed, 19.9 mm)",
+      "motor_calf_exal_mount_1 (printed, 18.1 mm)"
+     ]
+    },
+    "legacy-cem-60": {
+     "verdict": "brackets",
+     "printed_mm": 7.1,
+     "hard_mm": 0.0,
+     "hits": [
+      "motor_calf_exal_mount_1 (printed, 7.1 mm)",
+      "calf_lower_bracket_left_1 (printed, 7.1 mm)",
+      "bearing_sensor_adapter_2 (printed, 3.6 mm)",
+      "motor_calf_exal_mount_2 (printed, 1.1 mm)"
+     ]
+    },
+    "legacy-eps-cem-60-v2": {
+     "verdict": "brackets",
+     "printed_mm": 7.1,
+     "hard_mm": 0.0,
+     "hits": [
+      "motor_calf_exal_mount_1 (printed, 7.1 mm)",
+      "calf_lower_bracket_left_1 (printed, 7.1 mm)",
+      "bearing_sensor_adapter_2 (printed, 3.6 mm)",
+      "motor_calf_exal_mount_2 (printed, 1.1 mm)"
+     ]
+    }
+   }
+  },
+  "LH_yaw": {
+   "slot": "shoulder pitch",
+   "face_mm": 3.4,
+   "motors": {
+    "myactuator-x2-7": {
+     "verdict": "blocked",
+     "printed_mm": 11.9,
+     "hard_mm": 10.5,
+     "hits": [
+      "stepper_1 (motor, 10.5 mm)",
+      "base_stepper_mount__2__1 (printed, 11.9 mm)",
+      "rear_right_shoulder_MIR_1 (printed, 2.0 mm)"
+     ]
+    },
+    "myactuator-x6-7": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x6-8": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x4-10-l": {
+     "verdict": "blocked",
+     "printed_mm": 6.4,
+     "hard_mm": 6.7,
+     "hits": [
+      "stepper_1 (motor, 6.7 mm)",
+      "base_stepper_mount__2__1 (printed, 6.4 mm)",
+      "rear_right_shoulder_MIR_1 (printed, 2.8 mm)",
+      "neck_chest_interface2_1 (printed, 1.0 mm)"
+     ]
+    },
+    "myactuator-x4-10": {
+     "verdict": "blocked",
+     "printed_mm": 6.4,
+     "hard_mm": 6.7,
+     "hits": [
+      "stepper_1 (motor, 6.7 mm)",
+      "base_stepper_mount__2__1 (printed, 6.4 mm)",
+      "rear_right_shoulder_MIR_1 (printed, 2.8 mm)",
+      "neck_chest_interface2_1 (printed, 1.0 mm)"
+     ]
+    },
+    "cubemars-ak80-9": {
+     "verdict": "brackets",
+     "printed_mm": 2.9,
+     "hard_mm": 0.0,
+     "hits": [
+      "right_shoulder_motor_adapter_MIR_1 (printed, 2.9 mm)",
+      "rear_right_shoulder_MIR_1 (printed, 2.9 mm)"
+     ]
+    },
+    "cubemars-ak45-36": {
+     "verdict": "blocked",
+     "printed_mm": 7.4,
+     "hard_mm": 7.7,
+     "hits": [
+      "stepper_1 (motor, 7.7 mm)",
+      "base_stepper_mount__2__1 (printed, 7.4 mm)",
+      "rear_right_shoulder_MIR_1 (printed, 2.9 mm)",
+      "neck_chest_interface2_1 (printed, 1.0 mm)"
+     ]
+    },
+    "myactuator-x8-25": {
+     "verdict": "blocked",
+     "printed_mm": 4.0,
+     "hard_mm": 2.2,
+     "hits": [
+      "stepper_1 (motor, 2.2 mm)",
+      "right_shoulder_motor_adapter_MIR_1 (printed, 4.0 mm)",
+      "rear_right_shoulder_MIR_1 (printed, 4.0 mm)",
+      "base_stepper_mount__2__1 (printed, 1.9 mm)"
+     ]
+    },
+    "cubemars-ak70-9": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x4-36-l": {
+     "verdict": "blocked",
+     "printed_mm": 11.9,
+     "hard_mm": 12.2,
+     "hits": [
+      "stepper_1 (motor, 12.2 mm)",
+      "base_stepper_mount__2__1 (printed, 11.9 mm)",
+      "rear_right_shoulder_MIR_1 (printed, 4.9 mm)",
+      "neck_chest_interface2_1 (printed, 2.8 mm)"
+     ]
+    },
+    "myactuator-x8-32": {
+     "verdict": "brackets",
+     "printed_mm": 3.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "right_shoulder_motor_adapter_MIR_1 (printed, 3.0 mm)",
+      "rear_right_shoulder_MIR_1 (printed, 3.0 mm)"
+     ]
+    },
+    "myactuator-x4-36": {
+     "verdict": "blocked",
+     "printed_mm": 11.9,
+     "hard_mm": 12.2,
+     "hits": [
+      "stepper_1 (motor, 12.2 mm)",
+      "base_stepper_mount__2__1 (printed, 11.9 mm)",
+      "rear_right_shoulder_MIR_1 (printed, 4.9 mm)",
+      "neck_chest_interface2_1 (printed, 2.8 mm)"
+     ]
+    },
+    "myactuator-x10-40": {
+     "verdict": "blocked",
+     "printed_mm": 16.0,
+     "hard_mm": 4.2,
+     "hits": [
+      "stepper_1 (motor, 4.2 mm)",
+      "right_shoulder_motor_adapter_MIR_1 (printed, 16.0 mm)",
+      "rear_right_shoulder_MIR_1 (printed, 16.0 mm)",
+      "base_stepper_mount__2__1 (printed, 3.9 mm)"
+     ]
+    },
+    "myactuator-x6-40": {
+     "verdict": "blocked",
+     "printed_mm": 11.4,
+     "hard_mm": 11.7,
+     "hits": [
+      "stepper_1 (motor, 11.7 mm)",
+      "base_stepper_mount__2__1 (printed, 11.4 mm)",
+      "rear_right_shoulder_MIR_1 (printed, 9.2 mm)",
+      "neck_chest_interface2_1 (printed, 8.6 mm)"
+     ]
+    },
+    "cubemars-ak10-9": {
+     "verdict": "blocked",
+     "printed_mm": 12.6,
+     "hard_mm": 12.9,
+     "hits": [
+      "stepper_1 (motor, 12.9 mm)",
+      "base_stepper_mount__2__1 (printed, 12.6 mm)",
+      "rear_right_shoulder_MIR_1 (printed, 10.7 mm)",
+      "neck_chest_interface2_1 (printed, 10.6 mm)"
+     ]
+    },
+    "myactuator-x6-60": {
+     "verdict": "blocked",
+     "printed_mm": 18.4,
+     "hard_mm": 18.7,
+     "hits": [
+      "stepper_1 (motor, 18.7 mm)",
+      "base_stepper_mount__2__1 (printed, 18.4 mm)",
+      "rear_right_shoulder_MIR_1 (printed, 14.8 mm)",
+      "neck_chest_interface2_1 (printed, 13.4 mm)"
+     ]
+    },
+    "cubemars-ak60-39": {
+     "verdict": "blocked",
+     "printed_mm": 17.9,
+     "hard_mm": 18.2,
+     "hits": [
+      "stepper_1 (motor, 18.2 mm)",
+      "base_stepper_mount__2__1 (printed, 17.9 mm)",
+      "rear_right_shoulder_MIR_1 (printed, 14.3 mm)",
+      "neck_chest_interface2_1 (printed, 12.9 mm)"
+     ]
+    },
+    "cubemars-akh70-16": {
+     "verdict": "blocked",
+     "printed_mm": 11.4,
+     "hard_mm": 11.7,
+     "hits": [
+      "stepper_1 (motor, 11.7 mm)",
+      "base_stepper_mount__2__1 (printed, 11.4 mm)",
+      "neck_chest_interface2_1 (printed, 9.4 mm)",
+      "rear_right_shoulder_MIR_1 (printed, 9.4 mm)"
+     ]
+    },
+    "myactuator-x10-100": {
+     "verdict": "blocked",
+     "printed_mm": 24.9,
+     "hard_mm": 25.2,
+     "hits": [
+      "stepper_1 (motor, 25.2 mm)",
+      "u_joint_center__3__1 (steel, 6.6 mm)",
+      "head_5mm_ujoint_base__1__1 (steel, 6.5 mm)",
+      "screw_reciever__1__1 (steel, 4.5 mm)"
+     ]
+    },
+    "myactuator-x8-120": {
+     "verdict": "blocked",
+     "printed_mm": 26.9,
+     "hard_mm": 27.2,
+     "hits": [
+      "stepper_1 (motor, 27.2 mm)",
+      "u_joint_center__3__1 (steel, 8.6 mm)",
+      "head_5mm_ujoint_base__1__1 (steel, 8.5 mm)",
+      "head_8mm_ujoint_base__5__1 (steel, 6.2 mm)"
+     ]
+    },
+    "myactuator-x8-150": {
+     "verdict": "blocked",
+     "printed_mm": 21.9,
+     "hard_mm": 22.2,
+     "hits": [
+      "stepper_1 (motor, 22.2 mm)",
+      "u_joint_center__3__1 (steel, 3.6 mm)",
+      "head_5mm_ujoint_base__1__1 (steel, 3.5 mm)",
+      "head_8mm_ujoint_base__5__1 (steel, 1.2 mm)"
+     ]
+    },
+    "cubemars-ak80-64": {
+     "verdict": "blocked",
+     "printed_mm": 12.8,
+     "hard_mm": 13.1,
+     "hits": [
+      "stepper_1 (motor, 13.1 mm)",
+      "base_stepper_mount__2__1 (printed, 12.8 mm)",
+      "neck_chest_interface2_1 (printed, 10.8 mm)",
+      "rear_right_shoulder_MIR_1 (printed, 10.8 mm)"
+     ]
+    },
+    "myactuator-x10-200": {
+     "verdict": "designed",
+     "printed_mm": 17.0,
+     "hard_mm": 14.7,
+     "hits": [
+      "its brackets were re-made around it in the CAD; the arm sits 15.7 mm further out to clear the neck motors"
+     ]
+    },
+    "cubemars-akh70-48": {
+     "verdict": "blocked",
+     "printed_mm": 32.4,
+     "hard_mm": 31.4,
+     "hits": [
+      "stepper_1 (motor, 31.4 mm)",
+      "u_joint_center__3__1 (steel, 14.1 mm)",
+      "head_5mm_ujoint_base__1__1 (steel, 14.0 mm)",
+      "head_8mm_ujoint_base__5__1 (steel, 10.6 mm)"
+     ]
+    },
+    "myactuator-x12-320": {
+     "verdict": "blocked",
+     "printed_mm": 35.9,
+     "hard_mm": 36.2,
+     "hits": [
+      "stepper_1 (motor, 36.2 mm)",
+      "u_joint_center__3__1 (steel, 17.6 mm)",
+      "head_5mm_ujoint_base__1__1 (steel, 17.5 mm)",
+      "head_8mm_ujoint_base__5__1 (steel, 15.2 mm)"
+     ]
+    },
+    "myactuator-x15-450": {
+     "verdict": "blocked",
+     "printed_mm": 40.9,
+     "hard_mm": 41.2,
+     "hits": [
+      "stepper_1 (motor, 41.2 mm)",
+      "torso_2020_100mm__8__1 (aluminium, 25.1 mm)",
+      "u_joint_center__3__1 (steel, 22.6 mm)",
+      "head_5mm_ujoint_base__1__1 (steel, 22.5 mm)"
+     ]
+    },
+    "legacy-x8-pro": {
+     "verdict": "brackets",
+     "printed_mm": 3.6,
+     "hard_mm": 0.0,
+     "hits": [
+      "right_shoulder_motor_adapter_MIR_1 (printed, 3.6 mm)",
+      "rear_right_shoulder_MIR_1 (printed, 3.5 mm)",
+      "shoulder_roll_al_mot_MIR1__1__1 (aluminium, re-machine, 3.0 mm)",
+      "shoulder_roll_al_mot_MIR1__2__1 (aluminium, re-machine, 3.0 mm)"
+     ]
+    },
+    "legacy-x10-17": {
+     "verdict": "blocked",
+     "printed_mm": 3.0,
+     "hard_mm": 2.5,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__1__1 (motor, 2.5 mm)",
+      "shoulder_roll_al_mot_MIR1__1__1 (aluminium, re-machine, 3.0 mm)",
+      "shoulder_roll_al_mot_MIR1__2__1 (aluminium, re-machine, 3.0 mm)",
+      "right_shoulder_motor_adapter_MIR_1 (printed, 1.0 mm)"
+     ]
+    },
+    "legacy-x10-s2": {
+     "verdict": "blocked",
+     "printed_mm": 22.5,
+     "hard_mm": 22.8,
+     "hits": [
+      "stepper_1 (motor, 22.8 mm)",
+      "u_joint_center__3__1 (steel, 4.2 mm)",
+      "head_5mm_ujoint_base__1__1 (steel, 4.1 mm)",
+      "RMD_X8_Pro_MIR8_MIR1__1__1 (motor, 2.5 mm)"
+     ]
+    },
+    "legacy-cem-60": {
+     "verdict": "blocked",
+     "printed_mm": 6.9,
+     "hard_mm": 7.2,
+     "hits": [
+      "stepper_1 (motor, 7.2 mm)",
+      "base_stepper_mount__2__1 (printed, 6.9 mm)",
+      "rear_right_shoulder_MIR_1 (printed, 6.7 mm)",
+      "right_shoulder_motor_adapter_MIR_1 (printed, 5.0 mm)"
+     ]
+    },
+    "legacy-eps-cem-60-v2": {
+     "verdict": "blocked",
+     "printed_mm": 6.9,
+     "hard_mm": 7.2,
+     "hits": [
+      "stepper_1 (motor, 7.2 mm)",
+      "base_stepper_mount__2__1 (printed, 6.9 mm)",
+      "rear_right_shoulder_MIR_1 (printed, 6.7 mm)",
+      "right_shoulder_motor_adapter_MIR_1 (printed, 5.0 mm)"
+     ]
+    }
+   }
+  },
+  "LH_pitch": {
+   "slot": "shoulder roll",
+   "face_mm": 2.44,
+   "motors": {
+    "myactuator-x2-7": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x6-7": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x6-8": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x4-10-l": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x4-10": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-ak80-9": {
+     "verdict": "brackets",
+     "printed_mm": 0.9,
+     "hard_mm": 0.0,
+     "hits": [
+      "shoulder_motor_bicep_rotor_bracket_1 (printed, 0.9 mm)"
+     ]
+    },
+    "cubemars-ak45-36": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x8-25": {
+     "verdict": "brackets",
+     "printed_mm": 5.8,
+     "hard_mm": 0.0,
+     "hits": [
+      "shoulder_motor_bicep_rotor_bracket_1 (printed, 5.8 mm)"
+     ]
+    },
+    "cubemars-ak70-9": {
+     "verdict": "brackets",
+     "printed_mm": 1.3,
+     "hard_mm": 0.0,
+     "hits": [
+      "shoulder_motor_bicep_rotor_bracket_1 (printed, 1.3 mm)"
+     ]
+    },
+    "myactuator-x4-36-l": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x8-32": {
+     "verdict": "brackets",
+     "printed_mm": 2.2,
+     "hard_mm": 0.0,
+     "hits": [
+      "shoulder_motor_bicep_rotor_bracket_1 (printed, 2.2 mm)"
+     ]
+    },
+    "myactuator-x4-36": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x10-40": {
+     "verdict": "blocked",
+     "printed_mm": 14.0,
+     "hard_mm": 9.4,
+     "hits": [
+      "RMD_X10__1_Stator_1 (motor, 9.4 mm)",
+      "shoulder_motor_bicep_rotor_bracket_1 (printed, 14.0 mm)",
+      "bicep_rear_motor_adapter_1 (printed, 11.0 mm)",
+      "bicep_shoulder_bracket_exal__2__1 (printed, 10.8 mm)"
+     ]
+    },
+    "myactuator-x6-40": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-ak10-9": {
+     "verdict": "brackets",
+     "printed_mm": 5.9,
+     "hard_mm": 0.0,
+     "hits": [
+      "shoulder_motor_bicep_rotor_bracket_1 (printed, 5.9 mm)"
+     ]
+    },
+    "myactuator-x6-60": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-ak60-39": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-akh70-16": {
+     "verdict": "brackets",
+     "printed_mm": 1.9,
+     "hard_mm": 0.0,
+     "hits": [
+      "shoulder_motor_bicep_rotor_bracket_1 (printed, 1.9 mm)"
+     ]
+    },
+    "myactuator-x10-100": {
+     "verdict": "blocked",
+     "printed_mm": 17.9,
+     "hard_mm": 9.4,
+     "hits": [
+      "RMD_X10__1_Stator_1 (motor, 9.4 mm)",
+      "shoulder_motor_bicep_rotor_bracket_1 (printed, 17.9 mm)",
+      "bicep_rear_motor_adapter_1 (printed, 11.0 mm)",
+      "bicep_shoulder_bracket_exal__2__1 (printed, 10.8 mm)"
+     ]
+    },
+    "myactuator-x8-120": {
+     "verdict": "designed",
+     "printed_mm": 4.9,
+     "hard_mm": 0.0,
+     "hits": [
+      "its brackets were re-made around it in the CAD"
+     ]
+    },
+    "myactuator-x8-150": {
+     "verdict": "brackets",
+     "printed_mm": 4.9,
+     "hard_mm": 0.0,
+     "hits": [
+      "shoulder_motor_bicep_rotor_bracket_1 (printed, 4.9 mm)"
+     ]
+    },
+    "cubemars-ak80-64": {
+     "verdict": "brackets",
+     "printed_mm": 5.9,
+     "hard_mm": 0.0,
+     "hits": [
+      "shoulder_motor_bicep_rotor_bracket_1 (printed, 5.9 mm)"
+     ]
+    },
+    "myactuator-x10-200": {
+     "verdict": "blocked",
+     "printed_mm": 18.8,
+     "hard_mm": 10.4,
+     "hits": [
+      "RMD_X10__1_Stator_1 (motor, 10.4 mm)",
+      "shoulder_motor_bicep_rotor_bracket_1 (printed, 18.8 mm)",
+      "bicep_rear_motor_adapter_1 (printed, 12.0 mm)",
+      "bicep_shoulder_bracket_exal__2__1 (printed, 9.5 mm)"
+     ]
+    },
+    "cubemars-akh70-48": {
+     "verdict": "brackets",
+     "printed_mm": 1.9,
+     "hard_mm": 0.0,
+     "hits": [
+      "shoulder_motor_bicep_rotor_bracket_1 (printed, 1.9 mm)"
+     ]
+    },
+    "myactuator-x12-320": {
+     "verdict": "blocked",
+     "printed_mm": 18.9,
+     "hard_mm": 10.4,
+     "hits": [
+      "RMD_X10__1_Stator_1 (motor, 10.4 mm)",
+      "shoulder_motor_bicep_rotor_bracket_1 (printed, 18.9 mm)",
+      "bicep_rear_motor_adapter_1 (printed, 12.0 mm)",
+      "bicep_shoulder_bracket_exal__2__1 (printed, 11.7 mm)"
+     ]
+    },
+    "myactuator-x15-450": {
+     "verdict": "blocked",
+     "printed_mm": 39.9,
+     "hard_mm": 30.1,
+     "hits": [
+      "RMD_X10__1_Stator_1 (motor, 30.1 mm)",
+      "leftarm_2020_100mm__8___1__1 (aluminium, 12.8 mm)",
+      "shoulder_motor_bicep_rotor_bracket_1 (printed, 39.9 mm)",
+      "bicep_rear_motor_adapter_1 (printed, 32.8 mm)"
+     ]
+    },
+    "legacy-x8-pro": {
+     "verdict": "brackets",
+     "printed_mm": 2.5,
+     "hard_mm": 0.0,
+     "hits": [
+      "shoulder_ex_al_interface__2__1 (aluminium, re-machine, 2.5 mm)"
+     ]
+    },
+    "legacy-x10-17": {
+     "verdict": "blocked",
+     "printed_mm": 11.0,
+     "hard_mm": 10.5,
+     "hits": [
+      "RMD_X10__1_Stator_1 (motor, 10.5 mm)",
+      "shoulder_roll_al_mot_MIR1__1__1 (aluminium, 1.1 mm)",
+      "bicep_rear_motor_adapter_1 (printed, 11.0 mm)",
+      "bicep_shoulder_bracket_exal__2__1 (printed, 11.0 mm)"
+     ]
+    },
+    "legacy-x10-s2": {
+     "verdict": "blocked",
+     "printed_mm": 17.9,
+     "hard_mm": 10.5,
+     "hits": [
+      "RMD_X10__1_Stator_1 (motor, 10.5 mm)",
+      "shoulder_roll_al_mot_MIR1__1__1 (aluminium, 1.1 mm)",
+      "shoulder_motor_bicep_rotor_bracket_1 (printed, 17.9 mm)",
+      "bicep_rear_motor_adapter_1 (printed, 11.0 mm)"
+     ]
+    },
+    "legacy-cem-60": {
+     "verdict": "brackets",
+     "printed_mm": 6.9,
+     "hard_mm": 0.0,
+     "hits": [
+      "shoulder_motor_bicep_rotor_bracket_1 (printed, 6.9 mm)"
+     ]
+    },
+    "legacy-eps-cem-60-v2": {
+     "verdict": "brackets",
+     "printed_mm": 6.9,
+     "hard_mm": 0.0,
+     "hits": [
+      "shoulder_motor_bicep_rotor_bracket_1 (printed, 6.9 mm)"
+     ]
+    }
+   }
+  },
+  "LH_roll": {
+   "slot": "upper-arm twist",
+   "face_mm": 2.6,
+   "motors": {
+    "myactuator-x2-7": {
+     "verdict": "blocked",
+     "printed_mm": 11.1,
+     "hard_mm": 11.1,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__2__1 (motor, 11.1 mm)",
+      "bicep_rotational_cuff_second_motor_bracket_1 (printed, 11.1 mm)"
+     ]
+    },
+    "myactuator-x6-7": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x6-8": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x4-10-l": {
+     "verdict": "blocked",
+     "printed_mm": 3.1,
+     "hard_mm": 3.1,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__2__1 (motor, 3.1 mm)",
+      "bicep_rotational_cuff_second_motor_bracket_1 (printed, 3.1 mm)"
+     ]
+    },
+    "myactuator-x4-10": {
+     "verdict": "blocked",
+     "printed_mm": 3.1,
+     "hard_mm": 3.1,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__2__1 (motor, 3.1 mm)",
+      "bicep_rotational_cuff_second_motor_bracket_1 (printed, 3.1 mm)"
+     ]
+    },
+    "cubemars-ak80-9": {
+     "verdict": "brackets",
+     "printed_mm": 1.1,
+     "hard_mm": 0.0,
+     "hits": [
+      "bicep_rotational_cuff_second_motor_bracket_1 (printed, 1.1 mm)"
+     ]
+    },
+    "cubemars-ak45-36": {
+     "verdict": "blocked",
+     "printed_mm": 4.1,
+     "hard_mm": 4.1,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__2__1 (motor, 4.1 mm)",
+      "bicep_rotational_cuff_second_motor_bracket_1 (printed, 4.1 mm)"
+     ]
+    },
+    "myactuator-x8-25": {
+     "verdict": "brackets",
+     "printed_mm": 6.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "arm_cuff_bicep_bracket_1 (printed, 6.0 mm)",
+      "bicep_rotational_cuff_second_motor_bracket_1 (printed, 5.9 mm)"
+     ]
+    },
+    "cubemars-ak70-9": {
+     "verdict": "brackets",
+     "printed_mm": 1.5,
+     "hard_mm": 0.0,
+     "hits": [
+      "bicep_rotational_cuff_second_motor_bracket_1 (printed, 1.5 mm)",
+      "arm_cuff_bicep_bracket_1 (printed, 1.5 mm)"
+     ]
+    },
+    "myactuator-x4-36-l": {
+     "verdict": "blocked",
+     "printed_mm": 8.6,
+     "hard_mm": 8.6,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__2__1 (motor, 8.6 mm)",
+      "bicep_rotational_cuff_second_motor_bracket_1 (printed, 8.6 mm)"
+     ]
+    },
+    "myactuator-x8-32": {
+     "verdict": "brackets",
+     "printed_mm": 2.8,
+     "hard_mm": 0.0,
+     "hits": [
+      "arm_cuff_bicep_bracket_1 (printed, 2.8 mm)",
+      "bicep_rotational_cuff_second_motor_bracket_1 (printed, 2.5 mm)"
+     ]
+    },
+    "myactuator-x4-36": {
+     "verdict": "blocked",
+     "printed_mm": 8.6,
+     "hard_mm": 8.6,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__2__1 (motor, 8.6 mm)",
+      "bicep_rotational_cuff_second_motor_bracket_1 (printed, 8.6 mm)"
+     ]
+    },
+    "myactuator-x10-40": {
+     "verdict": "brackets",
+     "printed_mm": 14.6,
+     "hard_mm": 0.0,
+     "hits": [
+      "arm_cuff_bicep_bracket_1 (printed, 14.6 mm)",
+      "bicep_rotational_cuff_second_motor_bracket_1 (printed, 14.3 mm)"
+     ]
+    },
+    "myactuator-x6-40": {
+     "verdict": "blocked",
+     "printed_mm": 8.1,
+     "hard_mm": 8.1,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__2__1 (motor, 8.1 mm)",
+      "bicep_rotational_cuff_second_motor_bracket_1 (printed, 8.1 mm)",
+      "arm_cuff_bicep_bracket_1 (printed, 8.0 mm)"
+     ]
+    },
+    "cubemars-ak10-9": {
+     "verdict": "blocked",
+     "printed_mm": 12.3,
+     "hard_mm": 9.3,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__2__1 (motor, 9.3 mm)",
+      "arm_cuff_bicep_bracket_1 (printed, 12.3 mm)",
+      "bicep_rotational_cuff_second_motor_bracket_1 (printed, 12.2 mm)"
+     ]
+    },
+    "myactuator-x6-60": {
+     "verdict": "blocked",
+     "printed_mm": 15.1,
+     "hard_mm": 15.1,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__2__1 (motor, 15.1 mm)",
+      "bicep_rotational_cuff_second_motor_bracket_1 (printed, 15.1 mm)",
+      "arm_cuff_bicep_bracket_1 (printed, 11.8 mm)",
+      "fan_mount_1 (printed, 2.0 mm)"
+     ]
+    },
+    "cubemars-ak60-39": {
+     "verdict": "blocked",
+     "printed_mm": 14.6,
+     "hard_mm": 14.6,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__2__1 (motor, 14.6 mm)",
+      "bicep_rotational_cuff_second_motor_bracket_1 (printed, 14.6 mm)",
+      "arm_cuff_bicep_bracket_1 (printed, 11.3 mm)",
+      "fan_mount_1 (printed, 1.5 mm)"
+     ]
+    },
+    "cubemars-akh70-16": {
+     "verdict": "blocked",
+     "printed_mm": 10.0,
+     "hard_mm": 8.1,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__2__1 (motor, 8.1 mm)",
+      "bicep_rotational_cuff_second_motor_bracket_1 (printed, 10.0 mm)",
+      "arm_cuff_bicep_bracket_1 (printed, 10.0 mm)"
+     ]
+    },
+    "myactuator-x10-100": {
+     "verdict": "blocked",
+     "printed_mm": 24.6,
+     "hard_mm": 21.6,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__2__1 (motor, 21.6 mm)",
+      "arm_cuff_bicep_bracket_1 (printed, 24.6 mm)",
+      "bicep_rotational_cuff_second_motor_bracket_1 (printed, 24.5 mm)",
+      "fan_mount_1 (printed, 8.5 mm)"
+     ]
+    },
+    "myactuator-x8-120": {
+     "verdict": "blocked",
+     "printed_mm": 23.6,
+     "hard_mm": 23.6,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__2__1 (motor, 23.6 mm)",
+      "bicep_rotational_cuff_second_motor_bracket_1 (printed, 23.6 mm)",
+      "arm_cuff_bicep_bracket_1 (printed, 19.8 mm)",
+      "fan_mount_1 (printed, 10.5 mm)"
+     ]
+    },
+    "myactuator-x8-150": {
+     "verdict": "blocked",
+     "printed_mm": 18.6,
+     "hard_mm": 18.6,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__2__1 (motor, 18.6 mm)",
+      "bicep_rotational_cuff_second_motor_bracket_1 (printed, 18.6 mm)",
+      "arm_cuff_bicep_bracket_1 (printed, 18.4 mm)",
+      "fan_mount_1 (printed, 5.5 mm)"
+     ]
+    },
+    "cubemars-ak80-64": {
+     "verdict": "blocked",
+     "printed_mm": 12.5,
+     "hard_mm": 9.5,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__2__1 (motor, 9.5 mm)",
+      "arm_cuff_bicep_bracket_1 (printed, 12.5 mm)",
+      "bicep_rotational_cuff_second_motor_bracket_1 (printed, 12.4 mm)"
+     ]
+    },
+    "myactuator-x10-200": {
+     "verdict": "blocked",
+     "printed_mm": 19.0,
+     "hard_mm": 11.1,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__2__1 (motor, 11.1 mm)",
+      "arm_cuff_bicep_bracket_1 (printed, 19.0 mm)",
+      "bicep_rotational_cuff_second_motor_bracket_1 (printed, 18.9 mm)"
+     ]
+    },
+    "cubemars-akh70-48": {
+     "verdict": "blocked",
+     "printed_mm": 29.1,
+     "hard_mm": 29.1,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__2__1 (motor, 29.1 mm)",
+      "bicep_rotational_cuff_second_motor_bracket_1 (printed, 29.1 mm)",
+      "arm_cuff_bicep_bracket_1 (printed, 17.0 mm)",
+      "fan_mount_1 (printed, 8.8 mm)"
+     ]
+    },
+    "myactuator-x12-320": {
+     "verdict": "blocked",
+     "printed_mm": 32.6,
+     "hard_mm": 32.6,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__2__1 (motor, 32.6 mm)",
+      "bicep_rotational_cuff_second_motor_bracket_1 (printed, 32.6 mm)",
+      "arm_cuff_bicep_bracket_1 (printed, 32.4 mm)",
+      "fan_mount_1 (printed, 19.5 mm)"
+     ]
+    },
+    "myactuator-x15-450": {
+     "verdict": "blocked",
+     "printed_mm": 40.6,
+     "hard_mm": 37.6,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__2__1 (motor, 37.6 mm)",
+      "arm_cuff_bicep_bracket_1 (printed, 40.6 mm)",
+      "bicep_rotational_cuff_second_motor_bracket_1 (printed, 40.5 mm)",
+      "fan_mount_1 (printed, 24.5 mm)"
+     ]
+    },
+    "legacy-x8-pro": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "legacy-x10-17": {
+     "verdict": "brackets",
+     "printed_mm": 1.9,
+     "hard_mm": 0.0,
+     "hits": [
+      "shoulder_ex_al_interface__1__1 (aluminium, re-machine, 1.9 mm)"
+     ]
+    },
+    "legacy-x10-s2": {
+     "verdict": "blocked",
+     "printed_mm": 23.0,
+     "hard_mm": 20.0,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__2__1 (motor, 20.0 mm)",
+      "arm_cuff_bicep_bracket_1 (printed, 23.0 mm)",
+      "bicep_rotational_cuff_second_motor_bracket_1 (printed, 22.9 mm)",
+      "shoulder_ex_al_interface__1__1 (aluminium, re-machine, 1.9 mm)"
+     ]
+    },
+    "legacy-cem-60": {
+     "verdict": "blocked",
+     "printed_mm": 7.0,
+     "hard_mm": 3.6,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__2__1 (motor, 3.6 mm)",
+      "bicep_rotational_cuff_second_motor_bracket_1 (printed, 7.0 mm)",
+      "arm_cuff_bicep_bracket_1 (printed, 7.0 mm)"
+     ]
+    },
+    "legacy-eps-cem-60-v2": {
+     "verdict": "blocked",
+     "printed_mm": 7.0,
+     "hard_mm": 3.6,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__2__1 (motor, 3.6 mm)",
+      "bicep_rotational_cuff_second_motor_bracket_1 (printed, 7.0 mm)",
+      "arm_cuff_bicep_bracket_1 (printed, 7.0 mm)"
+     ]
+    }
+   }
+  },
+  "LH_elbow_joint": {
+   "slot": "elbow",
+   "face_mm": 2.53,
+   "motors": {
+    "myactuator-x2-7": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x6-7": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x6-8": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x4-10-l": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x4-10": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-ak80-9": {
+     "verdict": "brackets",
+     "printed_mm": 1.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "arm_cuff_bicep_bracket_1 (printed, 1.0 mm)",
+      "elbow_hangar_1 (printed, 1.0 mm)"
+     ]
+    },
+    "cubemars-ak45-36": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x8-25": {
+     "verdict": "brackets",
+     "printed_mm": 6.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "arm_cuff_bicep_bracket_1 (printed, 6.0 mm)",
+      "elbow_hangar_1 (printed, 6.0 mm)"
+     ]
+    },
+    "cubemars-ak70-9": {
+     "verdict": "brackets",
+     "printed_mm": 1.5,
+     "hard_mm": 0.0,
+     "hits": [
+      "arm_cuff_bicep_bracket_1 (printed, 1.5 mm)",
+      "elbow_hangar_1 (printed, 1.5 mm)"
+     ]
+    },
+    "myactuator-x4-36-l": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x8-32": {
+     "verdict": "brackets",
+     "printed_mm": 2.7,
+     "hard_mm": 0.0,
+     "hits": [
+      "arm_cuff_bicep_bracket_1 (printed, 2.7 mm)",
+      "elbow_hangar_1 (printed, 2.7 mm)"
+     ]
+    },
+    "myactuator-x4-36": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x10-40": {
+     "verdict": "blocked",
+     "printed_mm": 14.5,
+     "hard_mm": 8.5,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__3__1 (motor, 8.5 mm)",
+      "leftarm_6mm_bearing_1 (steel, 5.0 mm)",
+      "arm_cuff_bicep_bracket_1 (printed, 14.5 mm)",
+      "elbow_hangar_1 (printed, 14.5 mm)"
+     ]
+    },
+    "myactuator-x6-40": {
+     "verdict": "brackets",
+     "printed_mm": 9.9,
+     "hard_mm": 0.0,
+     "hits": [
+      "arm_cuff_bicep_bracket_1 (printed, 9.9 mm)"
+     ]
+    },
+    "cubemars-ak10-9": {
+     "verdict": "brackets",
+     "printed_mm": 12.2,
+     "hard_mm": 0.0,
+     "hits": [
+      "arm_cuff_bicep_bracket_1 (printed, 12.2 mm)",
+      "elbow_hangar_1 (printed, 6.0 mm)"
+     ]
+    },
+    "myactuator-x6-60": {
+     "verdict": "brackets",
+     "printed_mm": 11.9,
+     "hard_mm": 0.0,
+     "hits": [
+      "arm_cuff_bicep_bracket_1 (printed, 11.9 mm)"
+     ]
+    },
+    "cubemars-ak60-39": {
+     "verdict": "brackets",
+     "printed_mm": 11.4,
+     "hard_mm": 0.0,
+     "hits": [
+      "arm_cuff_bicep_bracket_1 (printed, 11.4 mm)"
+     ]
+    },
+    "cubemars-akh70-16": {
+     "verdict": "brackets",
+     "printed_mm": 11.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "arm_cuff_bicep_bracket_1 (printed, 11.0 mm)",
+      "elbow_hangar_1 (printed, 2.0 mm)"
+     ]
+    },
+    "myactuator-x10-100": {
+     "verdict": "blocked",
+     "printed_mm": 24.5,
+     "hard_mm": 8.5,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__3__1 (motor, 8.5 mm)",
+      "leftarm_6mm_bearing_1 (steel, 5.0 mm)",
+      "arm_cuff_bicep_bracket_1 (printed, 24.5 mm)",
+      "elbow_hangar_1 (printed, 18.0 mm)"
+     ]
+    },
+    "myactuator-x8-120": {
+     "verdict": "designed",
+     "printed_mm": 19.9,
+     "hard_mm": 0.0,
+     "hits": [
+      "its brackets were re-made around it in the CAD"
+     ]
+    },
+    "myactuator-x8-150": {
+     "verdict": "brackets",
+     "printed_mm": 19.9,
+     "hard_mm": 0.0,
+     "hits": [
+      "arm_cuff_bicep_bracket_1 (printed, 19.9 mm)",
+      "elbow_hangar_1 (printed, 5.0 mm)"
+     ]
+    },
+    "cubemars-ak80-64": {
+     "verdict": "brackets",
+     "printed_mm": 12.4,
+     "hard_mm": 0.0,
+     "hits": [
+      "arm_cuff_bicep_bracket_1 (printed, 12.4 mm)",
+      "elbow_hangar_1 (printed, 6.0 mm)"
+     ]
+    },
+    "myactuator-x10-200": {
+     "verdict": "blocked",
+     "printed_mm": 19.0,
+     "hard_mm": 9.5,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__3__1 (motor, 9.5 mm)",
+      "leftarm_6mm_bearing__1__1 (steel, 1.9 mm)",
+      "arm_cuff_bicep_bracket_1 (printed, 19.0 mm)",
+      "elbow_hangar_1 (printed, 19.0 mm)"
+     ]
+    },
+    "cubemars-akh70-48": {
+     "verdict": "brackets",
+     "printed_mm": 16.9,
+     "hard_mm": 0.0,
+     "hits": [
+      "arm_cuff_bicep_bracket_1 (printed, 16.9 mm)",
+      "elbow_hangar_1 (printed, 2.0 mm)"
+     ]
+    },
+    "myactuator-x12-320": {
+     "verdict": "blocked",
+     "printed_mm": 33.9,
+     "hard_mm": 9.5,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__3__1 (motor, 9.5 mm)",
+      "leftarm_6mm_bearing_1 (steel, 5.0 mm)",
+      "leftarm_6mm_bearing__1__1 (steel, 1.9 mm)",
+      "leftarm_6mm_bearing__5__1 (steel, 1.8 mm)"
+     ]
+    },
+    "myactuator-x15-450": {
+     "verdict": "blocked",
+     "printed_mm": 40.5,
+     "hard_mm": 30.4,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__3__1 (motor, 30.4 mm)",
+      "leftarm_6mm_bearing__1__1 (steel, 22.9 mm)",
+      "leftarm_6mm_bearing__2__1 (steel, 15.1 mm)",
+      "leftarm_6mm_bearing__5__1 (steel, 5.0 mm)"
+     ]
+    },
+    "legacy-x8-pro": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "legacy-x10-17": {
+     "verdict": "blocked",
+     "printed_mm": 11.0,
+     "hard_mm": 8.5,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__3__1 (motor, 8.5 mm)",
+      "leftarm_6mm_bearing_1 (steel, 8.5 mm)",
+      "fan_mount_1 (printed, 11.0 mm)",
+      "bicep_1 (printed, 10.4 mm)"
+     ]
+    },
+    "legacy-x10-s2": {
+     "verdict": "blocked",
+     "printed_mm": 23.0,
+     "hard_mm": 8.5,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__3__1 (motor, 8.5 mm)",
+      "leftarm_6mm_bearing_1 (steel, 8.5 mm)",
+      "arm_cuff_bicep_bracket_1 (printed, 23.0 mm)",
+      "elbow_hangar_1 (printed, 18.0 mm)"
+     ]
+    },
+    "legacy-cem-60": {
+     "verdict": "brackets",
+     "printed_mm": 7.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "arm_cuff_bicep_bracket_1 (printed, 7.0 mm)",
+      "elbow_hangar_1 (printed, 7.0 mm)"
+     ]
+    },
+    "legacy-eps-cem-60-v2": {
+     "verdict": "brackets",
+     "printed_mm": 7.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "arm_cuff_bicep_bracket_1 (printed, 7.0 mm)",
+      "elbow_hangar_1 (printed, 7.0 mm)"
+     ]
+    }
+   }
+  },
+  "LH_wrist_roll": {
+   "slot": "wrist roll",
+   "face_mm": 7.47,
+   "motors": {
+    "myactuator-x2-7": {
+     "verdict": "blocked",
+     "printed_mm": 14.9,
+     "hard_mm": 12.5,
+     "hits": [
+      "leftarm_6mm_bearing__8__1 (steel, 12.5 mm)",
+      "forearm_elbow_motor_bracket_inner_1 (printed, 14.9 mm)",
+      "elbow_rear_hanger_1 (printed, 14.3 mm)",
+      "elbow_bridge_rear_1 (printed, 12.5 mm)"
+     ]
+    },
+    "myactuator-x6-7": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x6-8": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x4-10-l": {
+     "verdict": "blocked",
+     "printed_mm": 8.8,
+     "hard_mm": 5.7,
+     "hits": [
+      "leftarm_6mm_bearing__8__1 (steel, 5.7 mm)",
+      "leftarm_6mm_bearing__3__1 (steel, 3.6 mm)",
+      "fore_arm_bicep_motor_attatch_1 (printed, 8.8 mm)",
+      "elbow_rear_hanger_1 (printed, 8.2 mm)"
+     ]
+    },
+    "myactuator-x4-10": {
+     "verdict": "blocked",
+     "printed_mm": 8.8,
+     "hard_mm": 5.7,
+     "hits": [
+      "leftarm_6mm_bearing__8__1 (steel, 5.7 mm)",
+      "leftarm_6mm_bearing__3__1 (steel, 3.6 mm)",
+      "fore_arm_bicep_motor_attatch_1 (printed, 8.8 mm)",
+      "elbow_rear_hanger_1 (printed, 8.2 mm)"
+     ]
+    },
+    "cubemars-ak80-9": {
+     "verdict": "brackets",
+     "printed_mm": 4.9,
+     "hard_mm": 0.0,
+     "hits": [
+      "second_forearm_motor_strap_1 (printed, 4.9 mm)",
+      "fore_arm_bicep_motor_attatch_1 (printed, 4.7 mm)"
+     ]
+    },
+    "cubemars-ak45-36": {
+     "verdict": "blocked",
+     "printed_mm": 9.2,
+     "hard_mm": 6.7,
+     "hits": [
+      "leftarm_6mm_bearing__8__1 (steel, 6.7 mm)",
+      "leftarm_6mm_bearing__3__1 (steel, 3.8 mm)",
+      "elbow_rear_hanger_1 (printed, 9.2 mm)",
+      "fore_arm_bicep_motor_attatch_1 (printed, 9.2 mm)"
+     ]
+    },
+    "myactuator-x8-25": {
+     "verdict": "blocked",
+     "printed_mm": 7.3,
+     "hard_mm": 1.2,
+     "hits": [
+      "leftarm_6mm_bearing__3__1 (steel, 1.2 mm)",
+      "leftarm_6mm_bearing__8__1 (steel, 1.2 mm)",
+      "second_forearm_motor_strap_1 (printed, 7.3 mm)",
+      "fore_arm_bicep_motor_attatch_1 (printed, 6.4 mm)"
+     ]
+    },
+    "cubemars-ak70-9": {
+     "verdict": "brackets",
+     "printed_mm": 4.4,
+     "hard_mm": 0.0,
+     "hits": [
+      "fore_arm_bicep_motor_attatch_1 (printed, 4.4 mm)",
+      "second_forearm_motor_strap_1 (printed, 4.3 mm)",
+      "elbow_rear_hanger_1 (printed, 1.7 mm)",
+      "forearm_elbow_motor_bracket_inner2_1 (printed, 1.7 mm)"
+     ]
+    },
+    "myactuator-x4-36-l": {
+     "verdict": "blocked",
+     "printed_mm": 13.7,
+     "hard_mm": 11.2,
+     "hits": [
+      "leftarm_6mm_bearing__8__1 (steel, 11.2 mm)",
+      "leftarm_6mm_bearing__3__1 (steel, 4.3 mm)",
+      "elbow_rear_hanger_1 (printed, 13.7 mm)",
+      "forearm_elbow_motor_bracket_inner_1 (printed, 13.7 mm)"
+     ]
+    },
+    "myactuator-x8-32": {
+     "verdict": "brackets",
+     "printed_mm": 5.2,
+     "hard_mm": 0.0,
+     "hits": [
+      "second_forearm_motor_strap_1 (printed, 5.2 mm)",
+      "fore_arm_bicep_motor_attatch_1 (printed, 5.1 mm)"
+     ]
+    },
+    "myactuator-x4-36": {
+     "verdict": "blocked",
+     "printed_mm": 13.7,
+     "hard_mm": 11.2,
+     "hits": [
+      "leftarm_6mm_bearing__8__1 (steel, 11.2 mm)",
+      "leftarm_6mm_bearing__3__1 (steel, 4.3 mm)",
+      "elbow_rear_hanger_1 (printed, 13.7 mm)",
+      "forearm_elbow_motor_bracket_inner_1 (printed, 13.7 mm)"
+     ]
+    },
+    "myactuator-x10-40": {
+     "verdict": "blocked",
+     "printed_mm": 17.9,
+     "hard_mm": 3.2,
+     "hits": [
+      "leftarm_6mm_bearing__3__1 (steel, 3.2 mm)",
+      "leftarm_6mm_bearing__8__1 (steel, 3.2 mm)",
+      "second_forearm_motor_strap_1 (printed, 17.9 mm)",
+      "fore_arm_bicep_motor_attatch_1 (printed, 17.9 mm)"
+     ]
+    },
+    "myactuator-x6-40": {
+     "verdict": "blocked",
+     "printed_mm": 15.0,
+     "hard_mm": 10.7,
+     "hits": [
+      "leftarm_6mm_bearing__3__1 (steel, 10.7 mm)",
+      "leftarm_6mm_bearing__8__1 (steel, 10.7 mm)",
+      "fore_arm_bicep_motor_attatch_1 (printed, 15.0 mm)",
+      "elbow_rear_hanger_1 (printed, 13.2 mm)"
+     ]
+    },
+    "cubemars-ak10-9": {
+     "verdict": "blocked",
+     "printed_mm": 16.2,
+     "hard_mm": 11.9,
+     "hits": [
+      "leftarm_6mm_bearing__3__1 (steel, 11.9 mm)",
+      "leftarm_6mm_bearing__8__1 (steel, 11.9 mm)",
+      "fore_arm_bicep_motor_attatch_1 (printed, 16.2 mm)",
+      "second_forearm_motor_strap_1 (printed, 15.0 mm)"
+     ]
+    },
+    "myactuator-x6-60": {
+     "verdict": "blocked",
+     "printed_mm": 21.2,
+     "hard_mm": 17.7,
+     "hits": [
+      "leftarm_6mm_bearing__8__1 (steel, 17.7 mm)",
+      "leftarm_6mm_bearing__3__1 (steel, 15.9 mm)",
+      "fore_arm_bicep_motor_attatch_1 (printed, 21.2 mm)",
+      "elbow_rear_hanger_1 (printed, 20.2 mm)"
+     ]
+    },
+    "cubemars-ak60-39": {
+     "verdict": "blocked",
+     "printed_mm": 20.7,
+     "hard_mm": 17.2,
+     "hits": [
+      "leftarm_6mm_bearing__8__1 (steel, 17.2 mm)",
+      "leftarm_6mm_bearing__3__1 (steel, 15.4 mm)",
+      "fore_arm_bicep_motor_attatch_1 (printed, 20.7 mm)",
+      "elbow_rear_hanger_1 (printed, 19.7 mm)"
+     ]
+    },
+    "cubemars-akh70-16": {
+     "verdict": "blocked",
+     "printed_mm": 15.0,
+     "hard_mm": 10.7,
+     "hits": [
+      "leftarm_6mm_bearing__3__1 (steel, 10.7 mm)",
+      "leftarm_6mm_bearing__8__1 (steel, 10.7 mm)",
+      "fore_arm_bicep_motor_attatch_1 (printed, 15.0 mm)",
+      "elbow_rear_hanger_1 (printed, 13.2 mm)"
+     ]
+    },
+    "myactuator-x10-100": {
+     "verdict": "blocked",
+     "printed_mm": 28.5,
+     "hard_mm": 24.2,
+     "hits": [
+      "leftarm_6mm_bearing__3__1 (steel, 24.2 mm)",
+      "leftarm_6mm_bearing__8__1 (steel, 24.2 mm)",
+      "fore_arm_bicep_motor_attatch_1 (printed, 28.5 mm)",
+      "second_forearm_motor_strap_1 (printed, 27.0 mm)"
+     ]
+    },
+    "myactuator-x8-120": {
+     "verdict": "blocked",
+     "printed_mm": 29.3,
+     "hard_mm": 26.2,
+     "hits": [
+      "leftarm_6mm_bearing__8__1 (steel, 26.2 mm)",
+      "leftarm_6mm_bearing__3__1 (steel, 24.1 mm)",
+      "leftarm_6mm_bearing__4__1 (steel, 2.5 mm)",
+      "fore_arm_bicep_motor_attatch_1 (printed, 29.3 mm)"
+     ]
+    },
+    "myactuator-x8-150": {
+     "verdict": "blocked",
+     "printed_mm": 25.5,
+     "hard_mm": 21.2,
+     "hits": [
+      "leftarm_6mm_bearing__3__1 (steel, 21.2 mm)",
+      "leftarm_6mm_bearing__8__1 (steel, 21.2 mm)",
+      "fore_arm_bicep_motor_attatch_1 (printed, 25.5 mm)",
+      "elbow_rear_hanger_1 (printed, 23.7 mm)"
+     ]
+    },
+    "cubemars-ak80-64": {
+     "verdict": "blocked",
+     "printed_mm": 16.4,
+     "hard_mm": 12.1,
+     "hits": [
+      "leftarm_6mm_bearing__3__1 (steel, 12.1 mm)",
+      "leftarm_6mm_bearing__8__1 (steel, 12.1 mm)",
+      "fore_arm_bicep_motor_attatch_1 (printed, 16.4 mm)",
+      "second_forearm_motor_strap_1 (printed, 15.0 mm)"
+     ]
+    },
+    "myactuator-x10-200": {
+     "verdict": "blocked",
+     "printed_mm": 20.3,
+     "hard_mm": 13.7,
+     "hits": [
+      "leftarm_6mm_bearing__3__1 (steel, 13.7 mm)",
+      "leftarm_6mm_bearing__8__1 (steel, 13.7 mm)",
+      "second_forearm_motor_strap_1 (printed, 20.3 mm)",
+      "fore_arm_bicep_motor_attatch_1 (printed, 19.3 mm)"
+     ]
+    },
+    "cubemars-akh70-48": {
+     "verdict": "blocked",
+     "printed_mm": 34.2,
+     "hard_mm": 31.7,
+     "hits": [
+      "leftarm_6mm_bearing__8__1 (steel, 31.7 mm)",
+      "leftarm_6mm_bearing__3__1 (steel, 21.8 mm)",
+      "leftarm_6mm_bearing__4__1 (steel, 8.0 mm)",
+      "forearm_elbow_motor_bracket_inner_1 (printed, 34.2 mm)"
+     ]
+    },
+    "myactuator-x12-320": {
+     "verdict": "blocked",
+     "printed_mm": 39.5,
+     "hard_mm": 35.2,
+     "hits": [
+      "leftarm_6mm_bearing__3__1 (steel, 35.2 mm)",
+      "leftarm_6mm_bearing__8__1 (steel, 35.2 mm)",
+      "leftarm_6mm_bearing__4__1 (steel, 11.5 mm)",
+      "fore_arm_bicep_motor_attatch_1 (printed, 39.5 mm)"
+     ]
+    },
+    "myactuator-x15-450": {
+     "verdict": "blocked",
+     "printed_mm": 43.5,
+     "hard_mm": 40.2,
+     "hits": [
+      "leftarm_6mm_bearing__3__1 (steel, 40.2 mm)",
+      "leftarm_6mm_bearing__8__1 (steel, 40.2 mm)",
+      "leftarm_6mm_bearing__4__1 (steel, 16.5 mm)",
+      "fore_arm_bicep_motor_attatch_1 (printed, 43.5 mm)"
+     ]
+    },
+    "legacy-x8-pro": {
+     "verdict": "brackets",
+     "printed_mm": 0.8,
+     "hard_mm": 0.0,
+     "hits": [
+      "second_forearm_motor_strap_1 (printed, 0.8 mm)"
+     ]
+    },
+    "legacy-x10-17": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "legacy-x10-s2": {
+     "verdict": "blocked",
+     "printed_mm": 23.0,
+     "hard_mm": 17.7,
+     "hits": [
+      "leftarm_6mm_bearing__3__1 (steel, 17.7 mm)",
+      "leftarm_6mm_bearing__8__1 (steel, 17.7 mm)",
+      "fore_arm_bicep_motor_attatch_1 (printed, 23.0 mm)",
+      "second_forearm_motor_strap_1 (printed, 22.8 mm)"
+     ]
+    },
+    "legacy-cem-60": {
+     "verdict": "blocked",
+     "printed_mm": 11.4,
+     "hard_mm": 6.2,
+     "hits": [
+      "leftarm_6mm_bearing__3__1 (steel, 6.2 mm)",
+      "leftarm_6mm_bearing__8__1 (steel, 6.2 mm)",
+      "fore_arm_bicep_motor_attatch_1 (printed, 11.4 mm)",
+      "second_forearm_motor_strap_1 (printed, 11.3 mm)"
+     ]
+    },
+    "legacy-eps-cem-60-v2": {
+     "verdict": "blocked",
+     "printed_mm": 11.4,
+     "hard_mm": 6.2,
+     "hits": [
+      "leftarm_6mm_bearing__3__1 (steel, 6.2 mm)",
+      "leftarm_6mm_bearing__8__1 (steel, 6.2 mm)",
+      "fore_arm_bicep_motor_attatch_1 (printed, 11.4 mm)",
+      "second_forearm_motor_strap_1 (printed, 11.3 mm)"
+     ]
+    }
+   }
+  },
+  "RH_yaw": {
+   "slot": "shoulder pitch",
+   "face_mm": 3.4,
+   "motors": {
+    "myactuator-x2-7": {
+     "verdict": "blocked",
+     "printed_mm": 12.4,
+     "hard_mm": 11.2,
+     "hits": [
+      "stepper__5__1 (motor, 11.2 mm)",
+      "base_stepper_mount_1 (printed, 12.4 mm)",
+      "rear_right_shoulder_1 (printed, 1.9 mm)"
+     ]
+    },
+    "myactuator-x6-7": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x6-8": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x4-10-l": {
+     "verdict": "blocked",
+     "printed_mm": 6.5,
+     "hard_mm": 6.7,
+     "hits": [
+      "stepper__5__1 (motor, 6.7 mm)",
+      "base_stepper_mount_1 (printed, 6.5 mm)",
+      "rear_right_shoulder_1 (printed, 2.5 mm)",
+      "neck_chest_interface2_1 (printed, 1.0 mm)"
+     ]
+    },
+    "myactuator-x4-10": {
+     "verdict": "blocked",
+     "printed_mm": 6.5,
+     "hard_mm": 6.7,
+     "hits": [
+      "stepper__5__1 (motor, 6.7 mm)",
+      "base_stepper_mount_1 (printed, 6.5 mm)",
+      "rear_right_shoulder_1 (printed, 2.5 mm)",
+      "neck_chest_interface2_1 (printed, 1.0 mm)"
+     ]
+    },
+    "cubemars-ak80-9": {
+     "verdict": "brackets",
+     "printed_mm": 2.9,
+     "hard_mm": 0.0,
+     "hits": [
+      "right_shoulder_motor_adapter_1 (printed, 2.9 mm)",
+      "rear_right_shoulder_1 (printed, 2.8 mm)"
+     ]
+    },
+    "cubemars-ak45-36": {
+     "verdict": "blocked",
+     "printed_mm": 7.5,
+     "hard_mm": 7.7,
+     "hits": [
+      "stepper__5__1 (motor, 7.7 mm)",
+      "base_stepper_mount_1 (printed, 7.5 mm)",
+      "rear_right_shoulder_1 (printed, 3.1 mm)",
+      "neck_chest_interface2_1 (printed, 1.0 mm)"
+     ]
+    },
+    "myactuator-x8-25": {
+     "verdict": "blocked",
+     "printed_mm": 4.0,
+     "hard_mm": 2.2,
+     "hits": [
+      "stepper__5__1 (motor, 2.2 mm)",
+      "rear_right_shoulder_1 (printed, 4.0 mm)",
+      "right_shoulder_motor_adapter_1 (printed, 4.0 mm)",
+      "base_stepper_mount_1 (printed, 2.0 mm)"
+     ]
+    },
+    "cubemars-ak70-9": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x4-36-l": {
+     "verdict": "blocked",
+     "printed_mm": 12.0,
+     "hard_mm": 12.2,
+     "hits": [
+      "stepper__5__1 (motor, 12.2 mm)",
+      "base_stepper_mount_1 (printed, 12.0 mm)",
+      "rear_right_shoulder_1 (printed, 4.8 mm)",
+      "neck_chest_interface2_1 (printed, 2.8 mm)"
+     ]
+    },
+    "myactuator-x8-32": {
+     "verdict": "brackets",
+     "printed_mm": 3.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "rear_right_shoulder_1 (printed, 3.0 mm)",
+      "right_shoulder_motor_adapter_1 (printed, 3.0 mm)"
+     ]
+    },
+    "myactuator-x4-36": {
+     "verdict": "blocked",
+     "printed_mm": 12.0,
+     "hard_mm": 12.2,
+     "hits": [
+      "stepper__5__1 (motor, 12.2 mm)",
+      "base_stepper_mount_1 (printed, 12.0 mm)",
+      "rear_right_shoulder_1 (printed, 4.8 mm)",
+      "neck_chest_interface2_1 (printed, 2.8 mm)"
+     ]
+    },
+    "myactuator-x10-40": {
+     "verdict": "blocked",
+     "printed_mm": 16.0,
+     "hard_mm": 4.2,
+     "hits": [
+      "stepper__5__1 (motor, 4.2 mm)",
+      "rear_right_shoulder_1 (printed, 16.0 mm)",
+      "right_shoulder_motor_adapter_1 (printed, 16.0 mm)",
+      "base_stepper_mount_1 (printed, 4.0 mm)"
+     ]
+    },
+    "myactuator-x6-40": {
+     "verdict": "blocked",
+     "printed_mm": 11.5,
+     "hard_mm": 11.7,
+     "hits": [
+      "stepper__5__1 (motor, 11.7 mm)",
+      "base_stepper_mount_1 (printed, 11.5 mm)",
+      "rear_right_shoulder_1 (printed, 9.2 mm)",
+      "neck_chest_interface2_1 (printed, 8.6 mm)"
+     ]
+    },
+    "cubemars-ak10-9": {
+     "verdict": "blocked",
+     "printed_mm": 12.7,
+     "hard_mm": 12.9,
+     "hits": [
+      "stepper__5__1 (motor, 12.9 mm)",
+      "base_stepper_mount_1 (printed, 12.7 mm)",
+      "rear_right_shoulder_1 (printed, 10.7 mm)",
+      "neck_chest_interface2_1 (printed, 10.6 mm)"
+     ]
+    },
+    "myactuator-x6-60": {
+     "verdict": "blocked",
+     "printed_mm": 18.5,
+     "hard_mm": 18.7,
+     "hits": [
+      "stepper__5__1 (motor, 18.7 mm)",
+      "base_stepper_mount_1 (printed, 18.5 mm)",
+      "rear_right_shoulder_1 (printed, 14.8 mm)",
+      "neck_chest_interface2_1 (printed, 13.4 mm)"
+     ]
+    },
+    "cubemars-ak60-39": {
+     "verdict": "blocked",
+     "printed_mm": 18.0,
+     "hard_mm": 18.2,
+     "hits": [
+      "stepper__5__1 (motor, 18.2 mm)",
+      "base_stepper_mount_1 (printed, 18.0 mm)",
+      "rear_right_shoulder_1 (printed, 14.3 mm)",
+      "neck_chest_interface2_1 (printed, 12.9 mm)"
+     ]
+    },
+    "cubemars-akh70-16": {
+     "verdict": "blocked",
+     "printed_mm": 11.5,
+     "hard_mm": 11.7,
+     "hits": [
+      "stepper__5__1 (motor, 11.7 mm)",
+      "base_stepper_mount_1 (printed, 11.5 mm)",
+      "neck_chest_interface2_1 (printed, 9.4 mm)",
+      "rear_right_shoulder_1 (printed, 9.4 mm)"
+     ]
+    },
+    "myactuator-x10-100": {
+     "verdict": "blocked",
+     "printed_mm": 25.0,
+     "hard_mm": 25.2,
+     "hits": [
+      "stepper__5__1 (motor, 25.2 mm)",
+      "u_joint_center__5__1 (steel, 6.7 mm)",
+      "head_5mm_ujoint_base__4__1 (steel, 6.5 mm)",
+      "screw_reciever__5__1 (steel, 4.5 mm)"
+     ]
+    },
+    "myactuator-x8-120": {
+     "verdict": "blocked",
+     "printed_mm": 27.0,
+     "hard_mm": 27.2,
+     "hits": [
+      "stepper__5__1 (motor, 27.2 mm)",
+      "u_joint_center__5__1 (steel, 8.7 mm)",
+      "head_5mm_ujoint_base__4__1 (steel, 8.5 mm)",
+      "head_8mm_ujoint_base__2__1 (steel, 6.2 mm)"
+     ]
+    },
+    "myactuator-x8-150": {
+     "verdict": "blocked",
+     "printed_mm": 22.0,
+     "hard_mm": 22.2,
+     "hits": [
+      "stepper__5__1 (motor, 22.2 mm)",
+      "u_joint_center__5__1 (steel, 3.7 mm)",
+      "head_5mm_ujoint_base__4__1 (steel, 3.5 mm)",
+      "head_8mm_ujoint_base__2__1 (steel, 1.2 mm)"
+     ]
+    },
+    "cubemars-ak80-64": {
+     "verdict": "blocked",
+     "printed_mm": 12.9,
+     "hard_mm": 13.1,
+     "hits": [
+      "stepper__5__1 (motor, 13.1 mm)",
+      "base_stepper_mount_1 (printed, 12.9 mm)",
+      "neck_chest_interface2_1 (printed, 10.8 mm)",
+      "rear_right_shoulder_1 (printed, 10.8 mm)"
+     ]
+    },
+    "myactuator-x10-200": {
+     "verdict": "designed",
+     "printed_mm": 17.0,
+     "hard_mm": 14.7,
+     "hits": [
+      "its brackets were re-made around it in the CAD; the arm sits 15.7 mm further out to clear the neck motors"
+     ]
+    },
+    "cubemars-akh70-48": {
+     "verdict": "blocked",
+     "printed_mm": 32.5,
+     "hard_mm": 31.4,
+     "hits": [
+      "stepper__5__1 (motor, 31.4 mm)",
+      "u_joint_center__5__1 (steel, 14.2 mm)",
+      "head_5mm_ujoint_base__4__1 (steel, 14.0 mm)",
+      "head_8mm_ujoint_base__2__1 (steel, 10.5 mm)"
+     ]
+    },
+    "myactuator-x12-320": {
+     "verdict": "blocked",
+     "printed_mm": 36.0,
+     "hard_mm": 36.2,
+     "hits": [
+      "stepper__5__1 (motor, 36.2 mm)",
+      "u_joint_center__5__1 (steel, 17.7 mm)",
+      "head_5mm_ujoint_base__4__1 (steel, 17.5 mm)",
+      "head_8mm_ujoint_base__2__1 (steel, 15.2 mm)"
+     ]
+    },
+    "myactuator-x15-450": {
+     "verdict": "blocked",
+     "printed_mm": 41.0,
+     "hard_mm": 41.2,
+     "hits": [
+      "stepper__5__1 (motor, 41.2 mm)",
+      "torso_2020_100mm__5__1 (aluminium, 25.1 mm)",
+      "u_joint_center__5__1 (steel, 22.7 mm)",
+      "head_5mm_ujoint_base__4__1 (steel, 22.5 mm)"
+     ]
+    },
+    "legacy-x8-pro": {
+     "verdict": "brackets",
+     "printed_mm": 3.5,
+     "hard_mm": 0.0,
+     "hits": [
+      "rear_right_shoulder_1 (printed, 3.5 mm)",
+      "right_shoulder_motor_adapter_1 (printed, 3.5 mm)",
+      "shoulder_roll_al_mot_MIR1__1__1 (aluminium, re-machine, 2.9 mm)",
+      "shoulder_roll_al_mot_MIR1__2__1 (aluminium, re-machine, 2.9 mm)"
+     ]
+    },
+    "legacy-x10-17": {
+     "verdict": "blocked",
+     "printed_mm": 2.9,
+     "hard_mm": 2.5,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__1__1 (motor, 2.5 mm)",
+      "shoulder_roll_al_mot_MIR1__1__1 (aluminium, re-machine, 2.9 mm)",
+      "shoulder_roll_al_mot_MIR1__2__1 (aluminium, re-machine, 2.9 mm)",
+      "right_shoulder_motor_adapter_1 (printed, 1.0 mm)"
+     ]
+    },
+    "legacy-x10-s2": {
+     "verdict": "blocked",
+     "printed_mm": 22.6,
+     "hard_mm": 22.8,
+     "hits": [
+      "stepper__5__1 (motor, 22.8 mm)",
+      "u_joint_center__5__1 (steel, 4.3 mm)",
+      "head_5mm_ujoint_base__4__1 (steel, 4.1 mm)",
+      "RMD_X8_Pro_MIR8_MIR1__1__1 (motor, 2.5 mm)"
+     ]
+    },
+    "legacy-cem-60": {
+     "verdict": "blocked",
+     "printed_mm": 7.0,
+     "hard_mm": 7.2,
+     "hits": [
+      "stepper__5__1 (motor, 7.2 mm)",
+      "base_stepper_mount_1 (printed, 7.0 mm)",
+      "rear_right_shoulder_1 (printed, 6.7 mm)",
+      "right_shoulder_motor_adapter_1 (printed, 5.0 mm)"
+     ]
+    },
+    "legacy-eps-cem-60-v2": {
+     "verdict": "blocked",
+     "printed_mm": 7.0,
+     "hard_mm": 7.2,
+     "hits": [
+      "stepper__5__1 (motor, 7.2 mm)",
+      "base_stepper_mount_1 (printed, 7.0 mm)",
+      "rear_right_shoulder_1 (printed, 6.7 mm)",
+      "right_shoulder_motor_adapter_1 (printed, 5.0 mm)"
+     ]
+    }
+   }
+  },
+  "RH_pitch": {
+   "slot": "shoulder roll",
+   "face_mm": 2.51,
+   "motors": {
+    "myactuator-x2-7": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x6-7": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x6-8": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x4-10-l": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x4-10": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-ak80-9": {
+     "verdict": "brackets",
+     "printed_mm": 1.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "shoulder_motor_bicep_rotor_bracket_1 (printed, 1.0 mm)"
+     ]
+    },
+    "cubemars-ak45-36": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x8-25": {
+     "verdict": "brackets",
+     "printed_mm": 6.9,
+     "hard_mm": 0.0,
+     "hits": [
+      "shoulder_motor_bicep_rotor_bracket_1 (printed, 6.9 mm)"
+     ]
+    },
+    "cubemars-ak70-9": {
+     "verdict": "brackets",
+     "printed_mm": 2.5,
+     "hard_mm": 0.0,
+     "hits": [
+      "shoulder_motor_bicep_rotor_bracket_1 (printed, 2.5 mm)"
+     ]
+    },
+    "myactuator-x4-36-l": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x8-32": {
+     "verdict": "brackets",
+     "printed_mm": 1.9,
+     "hard_mm": 0.0,
+     "hits": [
+      "shoulder_motor_bicep_rotor_bracket_1 (printed, 1.9 mm)"
+     ]
+    },
+    "myactuator-x4-36": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x10-40": {
+     "verdict": "blocked",
+     "printed_mm": 14.2,
+     "hard_mm": 9.4,
+     "hits": [
+      "RMD_X10Stator_1 (motor, 9.4 mm)",
+      "shoulder_motor_bicep_rotor_bracket_1 (printed, 14.2 mm)",
+      "bicep_rear_motor_adapter_1 (printed, 11.0 mm)",
+      "bicep_shoulder_bracket_exal__2__1 (printed, 10.8 mm)"
+     ]
+    },
+    "myactuator-x6-40": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-ak10-9": {
+     "verdict": "brackets",
+     "printed_mm": 7.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "shoulder_motor_bicep_rotor_bracket_1 (printed, 7.0 mm)"
+     ]
+    },
+    "myactuator-x6-60": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-ak60-39": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-akh70-16": {
+     "verdict": "brackets",
+     "printed_mm": 3.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "shoulder_motor_bicep_rotor_bracket_1 (printed, 3.0 mm)"
+     ]
+    },
+    "myactuator-x10-100": {
+     "verdict": "blocked",
+     "printed_mm": 19.0,
+     "hard_mm": 9.4,
+     "hits": [
+      "RMD_X10Stator_1 (motor, 9.4 mm)",
+      "shoulder_motor_bicep_rotor_bracket_1 (printed, 19.0 mm)",
+      "bicep_rear_motor_adapter_1 (printed, 11.0 mm)",
+      "bicep_shoulder_bracket_exal__2__1 (printed, 10.8 mm)"
+     ]
+    },
+    "myactuator-x8-120": {
+     "verdict": "designed",
+     "printed_mm": 6.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "its brackets were re-made around it in the CAD"
+     ]
+    },
+    "myactuator-x8-150": {
+     "verdict": "brackets",
+     "printed_mm": 6.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "shoulder_motor_bicep_rotor_bracket_1 (printed, 6.0 mm)"
+     ]
+    },
+    "cubemars-ak80-64": {
+     "verdict": "brackets",
+     "printed_mm": 7.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "shoulder_motor_bicep_rotor_bracket_1 (printed, 7.0 mm)"
+     ]
+    },
+    "myactuator-x10-200": {
+     "verdict": "blocked",
+     "printed_mm": 19.4,
+     "hard_mm": 10.4,
+     "hits": [
+      "RMD_X10Stator_1 (motor, 10.4 mm)",
+      "shoulder_motor_bicep_rotor_bracket_1 (printed, 19.4 mm)",
+      "bicep_rear_motor_adapter_1 (printed, 12.0 mm)",
+      "bicep_shoulder_bracket_exal__2__1 (printed, 9.7 mm)"
+     ]
+    },
+    "cubemars-akh70-48": {
+     "verdict": "brackets",
+     "printed_mm": 3.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "shoulder_motor_bicep_rotor_bracket_1 (printed, 3.0 mm)"
+     ]
+    },
+    "myactuator-x12-320": {
+     "verdict": "blocked",
+     "printed_mm": 20.0,
+     "hard_mm": 10.4,
+     "hits": [
+      "RMD_X10Stator_1 (motor, 10.4 mm)",
+      "shoulder_motor_bicep_rotor_bracket_1 (printed, 20.0 mm)",
+      "bicep_rear_motor_adapter_1 (printed, 12.0 mm)",
+      "bicep_shoulder_bracket_exal__2__1 (printed, 11.6 mm)"
+     ]
+    },
+    "myactuator-x15-450": {
+     "verdict": "blocked",
+     "printed_mm": 41.0,
+     "hard_mm": 30.0,
+     "hits": [
+      "RMD_X10Stator_1 (motor, 30.0 mm)",
+      "rightarm_2020_100mm__8___1__1 (aluminium, 12.8 mm)",
+      "shoulder_motor_bicep_rotor_bracket_1 (printed, 41.0 mm)",
+      "bicep_rear_motor_adapter_1 (printed, 32.9 mm)"
+     ]
+    },
+    "legacy-x8-pro": {
+     "verdict": "brackets",
+     "printed_mm": 2.5,
+     "hard_mm": 0.0,
+     "hits": [
+      "shoulder_ex_al_interface__2__1 (aluminium, re-machine, 2.5 mm)"
+     ]
+    },
+    "legacy-x10-17": {
+     "verdict": "blocked",
+     "printed_mm": 11.0,
+     "hard_mm": 10.5,
+     "hits": [
+      "RMD_X10Stator_1 (motor, 10.5 mm)",
+      "shoulder_roll_al_mot_MIR1__1__1 (aluminium, 1.1 mm)",
+      "bicep_rear_motor_adapter_1 (printed, 11.0 mm)",
+      "bicep_shoulder_bracket_exal__2__1 (printed, 11.0 mm)"
+     ]
+    },
+    "legacy-x10-s2": {
+     "verdict": "blocked",
+     "printed_mm": 19.0,
+     "hard_mm": 10.5,
+     "hits": [
+      "RMD_X10Stator_1 (motor, 10.5 mm)",
+      "shoulder_roll_al_mot_MIR1__1__1 (aluminium, 1.1 mm)",
+      "shoulder_motor_bicep_rotor_bracket_1 (printed, 19.0 mm)",
+      "bicep_rear_motor_adapter_1 (printed, 11.0 mm)"
+     ]
+    },
+    "legacy-cem-60": {
+     "verdict": "brackets",
+     "printed_mm": 8.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "shoulder_motor_bicep_rotor_bracket_1 (printed, 8.0 mm)"
+     ]
+    },
+    "legacy-eps-cem-60-v2": {
+     "verdict": "brackets",
+     "printed_mm": 8.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "shoulder_motor_bicep_rotor_bracket_1 (printed, 8.0 mm)"
+     ]
+    }
+   }
+  },
+  "RH_roll": {
+   "slot": "upper-arm twist",
+   "face_mm": 2.55,
+   "motors": {
+    "myactuator-x2-7": {
+     "verdict": "blocked",
+     "printed_mm": 11.0,
+     "hard_mm": 11.0,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__2__1 (motor, 11.0 mm)",
+      "bicep_rotational_cuff_second_motor_bracket_1 (printed, 11.0 mm)"
+     ]
+    },
+    "myactuator-x6-7": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x6-8": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x4-10-l": {
+     "verdict": "blocked",
+     "printed_mm": 3.1,
+     "hard_mm": 3.0,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__2__1 (motor, 3.0 mm)",
+      "bicep_rotational_cuff_second_motor_bracket_1 (printed, 3.1 mm)"
+     ]
+    },
+    "myactuator-x4-10": {
+     "verdict": "blocked",
+     "printed_mm": 3.1,
+     "hard_mm": 3.0,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__2__1 (motor, 3.0 mm)",
+      "bicep_rotational_cuff_second_motor_bracket_1 (printed, 3.1 mm)"
+     ]
+    },
+    "cubemars-ak80-9": {
+     "verdict": "brackets",
+     "printed_mm": 1.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "bicep_rotational_cuff_second_motor_bracket_1 (printed, 1.0 mm)",
+      "arm_cuff_bicep_bracket_1 (printed, 1.0 mm)"
+     ]
+    },
+    "cubemars-ak45-36": {
+     "verdict": "blocked",
+     "printed_mm": 4.1,
+     "hard_mm": 4.0,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__2__1 (motor, 4.0 mm)",
+      "bicep_rotational_cuff_second_motor_bracket_1 (printed, 4.1 mm)"
+     ]
+    },
+    "myactuator-x8-25": {
+     "verdict": "brackets",
+     "printed_mm": 6.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "bicep_rotational_cuff_second_motor_bracket_1 (printed, 6.0 mm)",
+      "arm_cuff_bicep_bracket_1 (printed, 5.8 mm)"
+     ]
+    },
+    "cubemars-ak70-9": {
+     "verdict": "brackets",
+     "printed_mm": 1.5,
+     "hard_mm": 0.0,
+     "hits": [
+      "bicep_rotational_cuff_second_motor_bracket_1 (printed, 1.5 mm)",
+      "arm_cuff_bicep_bracket_1 (printed, 1.4 mm)"
+     ]
+    },
+    "myactuator-x4-36-l": {
+     "verdict": "blocked",
+     "printed_mm": 8.5,
+     "hard_mm": 8.5,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__2__1 (motor, 8.5 mm)",
+      "bicep_rotational_cuff_second_motor_bracket_1 (printed, 8.5 mm)"
+     ]
+    },
+    "myactuator-x8-32": {
+     "verdict": "brackets",
+     "printed_mm": 2.3,
+     "hard_mm": 0.0,
+     "hits": [
+      "arm_cuff_bicep_bracket_1 (printed, 2.3 mm)",
+      "bicep_rotational_cuff_second_motor_bracket_1 (printed, 2.0 mm)"
+     ]
+    },
+    "myactuator-x4-36": {
+     "verdict": "blocked",
+     "printed_mm": 8.5,
+     "hard_mm": 8.5,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__2__1 (motor, 8.5 mm)",
+      "bicep_rotational_cuff_second_motor_bracket_1 (printed, 8.5 mm)"
+     ]
+    },
+    "myactuator-x10-40": {
+     "verdict": "brackets",
+     "printed_mm": 14.1,
+     "hard_mm": 0.0,
+     "hits": [
+      "arm_cuff_bicep_bracket_1 (printed, 14.1 mm)",
+      "bicep_rotational_cuff_second_motor_bracket_1 (printed, 13.9 mm)"
+     ]
+    },
+    "myactuator-x6-40": {
+     "verdict": "blocked",
+     "printed_mm": 8.1,
+     "hard_mm": 8.0,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__2__1 (motor, 8.0 mm)",
+      "bicep_rotational_cuff_second_motor_bracket_1 (printed, 8.1 mm)",
+      "arm_cuff_bicep_bracket_1 (printed, 8.0 mm)"
+     ]
+    },
+    "cubemars-ak10-9": {
+     "verdict": "blocked",
+     "printed_mm": 12.2,
+     "hard_mm": 9.2,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__2__1 (motor, 9.2 mm)",
+      "bicep_rotational_cuff_second_motor_bracket_1 (printed, 12.2 mm)",
+      "arm_cuff_bicep_bracket_1 (printed, 12.1 mm)"
+     ]
+    },
+    "myactuator-x6-60": {
+     "verdict": "blocked",
+     "printed_mm": 15.1,
+     "hard_mm": 15.0,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__2__1 (motor, 15.0 mm)",
+      "bicep_rotational_cuff_second_motor_bracket_1 (printed, 15.1 mm)",
+      "arm_cuff_bicep_bracket_1 (printed, 12.0 mm)",
+      "fan_mount_1 (printed, 2.0 mm)"
+     ]
+    },
+    "cubemars-ak60-39": {
+     "verdict": "blocked",
+     "printed_mm": 14.6,
+     "hard_mm": 14.5,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__2__1 (motor, 14.5 mm)",
+      "bicep_rotational_cuff_second_motor_bracket_1 (printed, 14.6 mm)",
+      "arm_cuff_bicep_bracket_1 (printed, 11.5 mm)",
+      "fan_mount_1 (printed, 1.5 mm)"
+     ]
+    },
+    "cubemars-akh70-16": {
+     "verdict": "blocked",
+     "printed_mm": 10.0,
+     "hard_mm": 8.0,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__2__1 (motor, 8.0 mm)",
+      "bicep_rotational_cuff_second_motor_bracket_1 (printed, 10.0 mm)",
+      "arm_cuff_bicep_bracket_1 (printed, 10.0 mm)"
+     ]
+    },
+    "myactuator-x10-100": {
+     "verdict": "blocked",
+     "printed_mm": 24.5,
+     "hard_mm": 21.5,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__2__1 (motor, 21.5 mm)",
+      "bicep_rotational_cuff_second_motor_bracket_1 (printed, 24.5 mm)",
+      "arm_cuff_bicep_bracket_1 (printed, 24.4 mm)",
+      "fan_mount_1 (printed, 8.5 mm)"
+     ]
+    },
+    "myactuator-x8-120": {
+     "verdict": "blocked",
+     "printed_mm": 23.6,
+     "hard_mm": 23.5,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__2__1 (motor, 23.5 mm)",
+      "bicep_rotational_cuff_second_motor_bracket_1 (printed, 23.6 mm)",
+      "arm_cuff_bicep_bracket_1 (printed, 20.0 mm)",
+      "fan_mount_1 (printed, 10.5 mm)"
+     ]
+    },
+    "myactuator-x8-150": {
+     "verdict": "blocked",
+     "printed_mm": 18.6,
+     "hard_mm": 18.5,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__2__1 (motor, 18.5 mm)",
+      "bicep_rotational_cuff_second_motor_bracket_1 (printed, 18.6 mm)",
+      "arm_cuff_bicep_bracket_1 (printed, 18.4 mm)",
+      "fan_mount_1 (printed, 5.5 mm)"
+     ]
+    },
+    "cubemars-ak80-64": {
+     "verdict": "blocked",
+     "printed_mm": 12.4,
+     "hard_mm": 9.4,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__2__1 (motor, 9.4 mm)",
+      "bicep_rotational_cuff_second_motor_bracket_1 (printed, 12.4 mm)",
+      "arm_cuff_bicep_bracket_1 (printed, 12.3 mm)"
+     ]
+    },
+    "myactuator-x10-200": {
+     "verdict": "blocked",
+     "printed_mm": 19.0,
+     "hard_mm": 11.0,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__2__1 (motor, 11.0 mm)",
+      "bicep_rotational_cuff_second_motor_bracket_1 (printed, 19.0 mm)",
+      "arm_cuff_bicep_bracket_1 (printed, 18.8 mm)"
+     ]
+    },
+    "cubemars-akh70-48": {
+     "verdict": "blocked",
+     "printed_mm": 29.0,
+     "hard_mm": 29.0,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__2__1 (motor, 29.0 mm)",
+      "bicep_rotational_cuff_second_motor_bracket_1 (printed, 29.0 mm)",
+      "arm_cuff_bicep_bracket_1 (printed, 17.0 mm)",
+      "fan_mount_1 (printed, 8.8 mm)"
+     ]
+    },
+    "myactuator-x12-320": {
+     "verdict": "blocked",
+     "printed_mm": 32.6,
+     "hard_mm": 32.5,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__2__1 (motor, 32.5 mm)",
+      "bicep_rotational_cuff_second_motor_bracket_1 (printed, 32.6 mm)",
+      "arm_cuff_bicep_bracket_1 (printed, 32.4 mm)",
+      "fan_mount_1 (printed, 19.5 mm)"
+     ]
+    },
+    "myactuator-x15-450": {
+     "verdict": "blocked",
+     "printed_mm": 40.5,
+     "hard_mm": 37.5,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__2__1 (motor, 37.5 mm)",
+      "bicep_rotational_cuff_second_motor_bracket_1 (printed, 40.5 mm)",
+      "arm_cuff_bicep_bracket_1 (printed, 40.5 mm)",
+      "fan_mount_1 (printed, 24.5 mm)"
+     ]
+    },
+    "legacy-x8-pro": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "legacy-x10-17": {
+     "verdict": "brackets",
+     "printed_mm": 2.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "shoulder_ex_al_interface__1__1 (aluminium, re-machine, 2.0 mm)"
+     ]
+    },
+    "legacy-x10-s2": {
+     "verdict": "blocked",
+     "printed_mm": 22.9,
+     "hard_mm": 20.0,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__2__1 (motor, 20.0 mm)",
+      "bicep_rotational_cuff_second_motor_bracket_1 (printed, 22.9 mm)",
+      "arm_cuff_bicep_bracket_1 (printed, 22.9 mm)",
+      "shoulder_ex_al_interface__1__1 (aluminium, re-machine, 2.0 mm)"
+     ]
+    },
+    "legacy-cem-60": {
+     "verdict": "blocked",
+     "printed_mm": 7.0,
+     "hard_mm": 3.5,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__2__1 (motor, 3.5 mm)",
+      "bicep_rotational_cuff_second_motor_bracket_1 (printed, 7.0 mm)",
+      "arm_cuff_bicep_bracket_1 (printed, 7.0 mm)"
+     ]
+    },
+    "legacy-eps-cem-60-v2": {
+     "verdict": "blocked",
+     "printed_mm": 7.0,
+     "hard_mm": 3.5,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__2__1 (motor, 3.5 mm)",
+      "bicep_rotational_cuff_second_motor_bracket_1 (printed, 7.0 mm)",
+      "arm_cuff_bicep_bracket_1 (printed, 7.0 mm)"
+     ]
+    }
+   }
+  },
+  "RH_elbow_joint": {
+   "slot": "elbow",
+   "face_mm": 2.55,
+   "motors": {
+    "myactuator-x2-7": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x6-7": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x6-8": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x4-10-l": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x4-10": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "cubemars-ak80-9": {
+     "verdict": "brackets",
+     "printed_mm": 1.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "arm_cuff_bicep_bracket_1 (printed, 1.0 mm)",
+      "elbow_hangar_1 (printed, 1.0 mm)"
+     ]
+    },
+    "cubemars-ak45-36": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x8-25": {
+     "verdict": "brackets",
+     "printed_mm": 6.5,
+     "hard_mm": 0.0,
+     "hits": [
+      "elbow_hangar_1 (printed, 6.5 mm)",
+      "arm_cuff_bicep_bracket_1 (printed, 6.4 mm)"
+     ]
+    },
+    "cubemars-ak70-9": {
+     "verdict": "brackets",
+     "printed_mm": 2.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "elbow_hangar_1 (printed, 2.0 mm)",
+      "arm_cuff_bicep_bracket_1 (printed, 1.9 mm)"
+     ]
+    },
+    "myactuator-x4-36-l": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x8-32": {
+     "verdict": "brackets",
+     "printed_mm": 2.7,
+     "hard_mm": 0.0,
+     "hits": [
+      "arm_cuff_bicep_bracket_1 (printed, 2.7 mm)",
+      "elbow_hangar_1 (printed, 2.4 mm)"
+     ]
+    },
+    "myactuator-x4-36": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x10-40": {
+     "verdict": "blocked",
+     "printed_mm": 14.5,
+     "hard_mm": 8.5,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__3__1 (motor, 8.5 mm)",
+      "rightarm_6mm_bearing_1 (steel, 5.0 mm)",
+      "arm_cuff_bicep_bracket_1 (printed, 14.5 mm)",
+      "elbow_hangar_1 (printed, 14.2 mm)"
+     ]
+    },
+    "myactuator-x6-40": {
+     "verdict": "brackets",
+     "printed_mm": 9.9,
+     "hard_mm": 0.0,
+     "hits": [
+      "arm_cuff_bicep_bracket_1 (printed, 9.9 mm)"
+     ]
+    },
+    "cubemars-ak10-9": {
+     "verdict": "brackets",
+     "printed_mm": 12.2,
+     "hard_mm": 0.0,
+     "hits": [
+      "arm_cuff_bicep_bracket_1 (printed, 12.2 mm)",
+      "elbow_hangar_1 (printed, 6.5 mm)"
+     ]
+    },
+    "myactuator-x6-60": {
+     "verdict": "brackets",
+     "printed_mm": 11.9,
+     "hard_mm": 0.0,
+     "hits": [
+      "arm_cuff_bicep_bracket_1 (printed, 11.9 mm)"
+     ]
+    },
+    "cubemars-ak60-39": {
+     "verdict": "brackets",
+     "printed_mm": 11.4,
+     "hard_mm": 0.0,
+     "hits": [
+      "arm_cuff_bicep_bracket_1 (printed, 11.4 mm)"
+     ]
+    },
+    "cubemars-akh70-16": {
+     "verdict": "brackets",
+     "printed_mm": 11.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "arm_cuff_bicep_bracket_1 (printed, 11.0 mm)",
+      "elbow_hangar_1 (printed, 2.5 mm)"
+     ]
+    },
+    "myactuator-x10-100": {
+     "verdict": "blocked",
+     "printed_mm": 24.5,
+     "hard_mm": 8.5,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__3__1 (motor, 8.5 mm)",
+      "rightarm_6mm_bearing_1 (steel, 5.0 mm)",
+      "arm_cuff_bicep_bracket_1 (printed, 24.5 mm)",
+      "elbow_hangar_1 (printed, 18.5 mm)"
+     ]
+    },
+    "myactuator-x8-120": {
+     "verdict": "designed",
+     "printed_mm": 19.9,
+     "hard_mm": 0.0,
+     "hits": [
+      "its brackets were re-made around it in the CAD"
+     ]
+    },
+    "myactuator-x8-150": {
+     "verdict": "brackets",
+     "printed_mm": 19.9,
+     "hard_mm": 0.0,
+     "hits": [
+      "arm_cuff_bicep_bracket_1 (printed, 19.9 mm)",
+      "elbow_hangar_1 (printed, 5.5 mm)"
+     ]
+    },
+    "cubemars-ak80-64": {
+     "verdict": "brackets",
+     "printed_mm": 12.4,
+     "hard_mm": 0.0,
+     "hits": [
+      "arm_cuff_bicep_bracket_1 (printed, 12.4 mm)",
+      "elbow_hangar_1 (printed, 6.5 mm)"
+     ]
+    },
+    "myactuator-x10-200": {
+     "verdict": "blocked",
+     "printed_mm": 19.5,
+     "hard_mm": 9.5,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__3__1 (motor, 9.5 mm)",
+      "rightarm_6mm_bearing__1__1 (steel, 1.9 mm)",
+      "elbow_hangar_1 (printed, 19.5 mm)",
+      "arm_cuff_bicep_bracket_1 (printed, 19.4 mm)"
+     ]
+    },
+    "cubemars-akh70-48": {
+     "verdict": "brackets",
+     "printed_mm": 16.9,
+     "hard_mm": 0.0,
+     "hits": [
+      "arm_cuff_bicep_bracket_1 (printed, 16.9 mm)",
+      "elbow_hangar_1 (printed, 2.5 mm)"
+     ]
+    },
+    "myactuator-x12-320": {
+     "verdict": "blocked",
+     "printed_mm": 33.9,
+     "hard_mm": 9.5,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__3__1 (motor, 9.5 mm)",
+      "rightarm_6mm_bearing_1 (steel, 5.0 mm)",
+      "rightarm_6mm_bearing__1__1 (steel, 1.9 mm)",
+      "rightarm_6mm_bearing__5__1 (steel, 1.8 mm)"
+     ]
+    },
+    "myactuator-x15-450": {
+     "verdict": "blocked",
+     "printed_mm": 40.5,
+     "hard_mm": 30.4,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__3__1 (motor, 30.4 mm)",
+      "rightarm_6mm_bearing__1__1 (steel, 22.9 mm)",
+      "rightarm_6mm_bearing__2__1 (steel, 15.1 mm)",
+      "rightarm_6mm_bearing_1 (steel, 5.0 mm)"
+     ]
+    },
+    "legacy-x8-pro": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "legacy-x10-17": {
+     "verdict": "blocked",
+     "printed_mm": 11.0,
+     "hard_mm": 8.5,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__3__1 (motor, 8.5 mm)",
+      "rightarm_6mm_bearing_1 (steel, 8.5 mm)",
+      "fan_mount_1 (printed, 11.0 mm)",
+      "bicep_1 (printed, 10.4 mm)"
+     ]
+    },
+    "legacy-x10-s2": {
+     "verdict": "blocked",
+     "printed_mm": 23.0,
+     "hard_mm": 8.5,
+     "hits": [
+      "RMD_X8_Pro_MIR8_MIR1__3__1 (motor, 8.5 mm)",
+      "rightarm_6mm_bearing_1 (steel, 8.5 mm)",
+      "arm_cuff_bicep_bracket_1 (printed, 23.0 mm)",
+      "elbow_hangar_1 (printed, 18.5 mm)"
+     ]
+    },
+    "legacy-cem-60": {
+     "verdict": "brackets",
+     "printed_mm": 7.5,
+     "hard_mm": 0.0,
+     "hits": [
+      "elbow_hangar_1 (printed, 7.5 mm)",
+      "arm_cuff_bicep_bracket_1 (printed, 7.4 mm)"
+     ]
+    },
+    "legacy-eps-cem-60-v2": {
+     "verdict": "brackets",
+     "printed_mm": 7.5,
+     "hard_mm": 0.0,
+     "hits": [
+      "elbow_hangar_1 (printed, 7.5 mm)",
+      "arm_cuff_bicep_bracket_1 (printed, 7.4 mm)"
+     ]
+    }
+   }
+  },
+  "RH_wrist_roll": {
+   "slot": "wrist roll",
+   "face_mm": 2.79,
+   "motors": {
+    "myactuator-x2-7": {
+     "verdict": "blocked",
+     "printed_mm": 11.5,
+     "hard_mm": 9.0,
+     "hits": [
+      "rightarm_6mm_bearing__8__1 (steel, 9.0 mm)",
+      "forearm_elbow_motor_bracket_inner_1 (printed, 11.5 mm)",
+      "elbow_rear_hanger_1 (printed, 11.2 mm)",
+      "elbow_bridge_rear_1 (printed, 9.0 mm)"
+     ]
+    },
+    "myactuator-x6-7": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x6-8": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "myactuator-x4-10-l": {
+     "verdict": "brackets",
+     "printed_mm": 5.3,
+     "hard_mm": 0.0,
+     "hits": [
+      "fore_arm_bicep_motor_attatch_1 (printed, 5.3 mm)",
+      "elbow_rear_hanger__1__1 (printed, 3.5 mm)",
+      "elbow_rear_hanger_1 (printed, 3.5 mm)",
+      "forearm_elbow_motor_bracket_inner_1 (printed, 3.5 mm)"
+     ]
+    },
+    "myactuator-x4-10": {
+     "verdict": "brackets",
+     "printed_mm": 5.3,
+     "hard_mm": 0.0,
+     "hits": [
+      "fore_arm_bicep_motor_attatch_1 (printed, 5.3 mm)",
+      "elbow_rear_hanger__1__1 (printed, 3.5 mm)",
+      "elbow_rear_hanger_1 (printed, 3.5 mm)",
+      "forearm_elbow_motor_bracket_inner_1 (printed, 3.5 mm)"
+     ]
+    },
+    "cubemars-ak80-9": {
+     "verdict": "brackets",
+     "printed_mm": 1.3,
+     "hard_mm": 0.0,
+     "hits": [
+      "second_forearm_motor_strap_1 (printed, 1.3 mm)",
+      "fore_arm_bicep_motor_attatch_1 (printed, 1.2 mm)"
+     ]
+    },
+    "cubemars-ak45-36": {
+     "verdict": "blocked",
+     "printed_mm": 6.3,
+     "hard_mm": 2.0,
+     "hits": [
+      "rightarm_6mm_bearing__8__1 (steel, 2.0 mm)",
+      "rightarm_6mm_bearing__3__1 (steel, 1.9 mm)",
+      "fore_arm_bicep_motor_attatch_1 (printed, 6.3 mm)",
+      "elbow_rear_hanger_1 (printed, 4.5 mm)"
+     ]
+    },
+    "myactuator-x8-25": {
+     "verdict": "brackets",
+     "printed_mm": 6.1,
+     "hard_mm": 0.0,
+     "hits": [
+      "second_forearm_motor_strap_1 (printed, 6.1 mm)",
+      "fore_arm_bicep_motor_attatch_1 (printed, 6.0 mm)"
+     ]
+    },
+    "cubemars-ak70-9": {
+     "verdict": "brackets",
+     "printed_mm": 1.6,
+     "hard_mm": 0.0,
+     "hits": [
+      "second_forearm_motor_strap_1 (printed, 1.6 mm)",
+      "fore_arm_bicep_motor_attatch_1 (printed, 1.5 mm)"
+     ]
+    },
+    "myactuator-x4-36-l": {
+     "verdict": "blocked",
+     "printed_mm": 9.0,
+     "hard_mm": 6.5,
+     "hits": [
+      "rightarm_6mm_bearing__8__1 (steel, 6.5 mm)",
+      "rightarm_6mm_bearing__3__1 (steel, 3.8 mm)",
+      "elbow_rear_hanger_1 (printed, 9.0 mm)",
+      "fore_arm_bicep_motor_attatch_1 (printed, 9.0 mm)"
+     ]
+    },
+    "myactuator-x8-32": {
+     "verdict": "brackets",
+     "printed_mm": 3.0,
+     "hard_mm": 0.0,
+     "hits": [
+      "second_forearm_motor_strap_1 (printed, 3.0 mm)",
+      "fore_arm_bicep_motor_attatch_1 (printed, 2.7 mm)"
+     ]
+    },
+    "myactuator-x4-36": {
+     "verdict": "blocked",
+     "printed_mm": 9.0,
+     "hard_mm": 6.5,
+     "hits": [
+      "rightarm_6mm_bearing__8__1 (steel, 6.5 mm)",
+      "rightarm_6mm_bearing__3__1 (steel, 3.8 mm)",
+      "elbow_rear_hanger_1 (printed, 9.0 mm)",
+      "fore_arm_bicep_motor_attatch_1 (printed, 9.0 mm)"
+     ]
+    },
+    "myactuator-x10-40": {
+     "verdict": "brackets",
+     "printed_mm": 14.8,
+     "hard_mm": 0.0,
+     "hits": [
+      "second_forearm_motor_strap_1 (printed, 14.8 mm)",
+      "fore_arm_bicep_motor_attatch_1 (printed, 14.6 mm)",
+      "elbow_rear_hanger__1__1 (printed, 1.0 mm)",
+      "elbow_rear_hanger_1 (printed, 1.0 mm)"
+     ]
+    },
+    "myactuator-x6-40": {
+     "verdict": "blocked",
+     "printed_mm": 10.3,
+     "hard_mm": 6.0,
+     "hits": [
+      "rightarm_6mm_bearing__3__1 (steel, 6.0 mm)",
+      "rightarm_6mm_bearing__8__1 (steel, 6.0 mm)",
+      "fore_arm_bicep_motor_attatch_1 (printed, 10.3 mm)",
+      "elbow_rear_hanger__1__1 (printed, 8.5 mm)"
+     ]
+    },
+    "cubemars-ak10-9": {
+     "verdict": "blocked",
+     "printed_mm": 12.5,
+     "hard_mm": 7.2,
+     "hits": [
+      "rightarm_6mm_bearing__3__1 (steel, 7.2 mm)",
+      "rightarm_6mm_bearing__8__1 (steel, 7.2 mm)",
+      "fore_arm_bicep_motor_attatch_1 (printed, 12.5 mm)",
+      "second_forearm_motor_strap_1 (printed, 12.4 mm)"
+     ]
+    },
+    "myactuator-x6-60": {
+     "verdict": "blocked",
+     "printed_mm": 17.3,
+     "hard_mm": 13.0,
+     "hits": [
+      "rightarm_6mm_bearing__3__1 (steel, 13.0 mm)",
+      "rightarm_6mm_bearing__8__1 (steel, 13.0 mm)",
+      "fore_arm_bicep_motor_attatch_1 (printed, 17.3 mm)",
+      "elbow_rear_hanger__1__1 (printed, 15.5 mm)"
+     ]
+    },
+    "cubemars-ak60-39": {
+     "verdict": "blocked",
+     "printed_mm": 16.8,
+     "hard_mm": 12.5,
+     "hits": [
+      "rightarm_6mm_bearing__3__1 (steel, 12.5 mm)",
+      "rightarm_6mm_bearing__8__1 (steel, 12.5 mm)",
+      "fore_arm_bicep_motor_attatch_1 (printed, 16.8 mm)",
+      "elbow_rear_hanger__1__1 (printed, 15.0 mm)"
+     ]
+    },
+    "cubemars-akh70-16": {
+     "verdict": "blocked",
+     "printed_mm": 11.0,
+     "hard_mm": 6.0,
+     "hits": [
+      "rightarm_6mm_bearing__3__1 (steel, 6.0 mm)",
+      "rightarm_6mm_bearing__8__1 (steel, 6.0 mm)",
+      "second_forearm_motor_strap_1 (printed, 11.0 mm)",
+      "fore_arm_bicep_motor_attatch_1 (printed, 10.7 mm)"
+     ]
+    },
+    "myactuator-x10-100": {
+     "verdict": "blocked",
+     "printed_mm": 24.8,
+     "hard_mm": 19.5,
+     "hits": [
+      "rightarm_6mm_bearing__3__1 (steel, 19.5 mm)",
+      "rightarm_6mm_bearing__8__1 (steel, 19.5 mm)",
+      "fore_arm_bicep_motor_attatch_1 (printed, 24.8 mm)",
+      "second_forearm_motor_strap_1 (printed, 24.7 mm)"
+     ]
+    },
+    "myactuator-x8-120": {
+     "verdict": "blocked",
+     "printed_mm": 25.8,
+     "hard_mm": 21.5,
+     "hits": [
+      "rightarm_6mm_bearing__3__1 (steel, 21.5 mm)",
+      "rightarm_6mm_bearing__8__1 (steel, 21.5 mm)",
+      "fore_arm_bicep_motor_attatch_1 (printed, 25.8 mm)",
+      "elbow_rear_hanger__1__1 (printed, 24.0 mm)"
+     ]
+    },
+    "myactuator-x8-150": {
+     "verdict": "blocked",
+     "printed_mm": 20.8,
+     "hard_mm": 16.5,
+     "hits": [
+      "rightarm_6mm_bearing__3__1 (steel, 16.5 mm)",
+      "rightarm_6mm_bearing__8__1 (steel, 16.5 mm)",
+      "fore_arm_bicep_motor_attatch_1 (printed, 20.8 mm)",
+      "elbow_rear_hanger__1__1 (printed, 19.0 mm)"
+     ]
+    },
+    "cubemars-ak80-64": {
+     "verdict": "blocked",
+     "printed_mm": 12.7,
+     "hard_mm": 7.4,
+     "hits": [
+      "rightarm_6mm_bearing__3__1 (steel, 7.4 mm)",
+      "rightarm_6mm_bearing__8__1 (steel, 7.4 mm)",
+      "fore_arm_bicep_motor_attatch_1 (printed, 12.7 mm)",
+      "second_forearm_motor_strap_1 (printed, 12.6 mm)"
+     ]
+    },
+    "myactuator-x10-200": {
+     "verdict": "blocked",
+     "printed_mm": 19.0,
+     "hard_mm": 9.0,
+     "hits": [
+      "rightarm_6mm_bearing__3__1 (steel, 9.0 mm)",
+      "rightarm_6mm_bearing__8__1 (steel, 9.0 mm)",
+      "second_forearm_motor_strap_1 (printed, 19.0 mm)",
+      "fore_arm_bicep_motor_attatch_1 (printed, 19.0 mm)"
+     ]
+    },
+    "cubemars-akh70-48": {
+     "verdict": "blocked",
+     "printed_mm": 29.5,
+     "hard_mm": 27.0,
+     "hits": [
+      "rightarm_6mm_bearing__8__1 (steel, 27.0 mm)",
+      "rightarm_6mm_bearing__3__1 (steel, 21.7 mm)",
+      "rightarm_6mm_bearing__4__1 (steel, 3.3 mm)",
+      "elbow_rear_hanger_1 (printed, 29.5 mm)"
+     ]
+    },
+    "myactuator-x12-320": {
+     "verdict": "blocked",
+     "printed_mm": 34.8,
+     "hard_mm": 30.5,
+     "hits": [
+      "rightarm_6mm_bearing__3__1 (steel, 30.5 mm)",
+      "rightarm_6mm_bearing__8__1 (steel, 30.5 mm)",
+      "rightarm_6mm_bearing__4__1 (steel, 6.8 mm)",
+      "fore_arm_bicep_motor_attatch_1 (printed, 34.8 mm)"
+     ]
+    },
+    "myactuator-x15-450": {
+     "verdict": "blocked",
+     "printed_mm": 40.8,
+     "hard_mm": 35.5,
+     "hits": [
+      "rightarm_6mm_bearing__3__1 (steel, 35.5 mm)",
+      "rightarm_6mm_bearing__8__1 (steel, 35.5 mm)",
+      "rightarm_6mm_bearing__4__1 (steel, 11.8 mm)",
+      "fore_arm_bicep_motor_attatch_1 (printed, 40.8 mm)"
+     ]
+    },
+    "legacy-x8-pro": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "legacy-x10-17": {
+     "verdict": "fits",
+     "printed_mm": 0.0,
+     "hard_mm": 0.0,
+     "hits": []
+    },
+    "legacy-x10-s2": {
+     "verdict": "blocked",
+     "printed_mm": 23.0,
+     "hard_mm": 17.7,
+     "hits": [
+      "rightarm_6mm_bearing__3__1 (steel, 17.7 mm)",
+      "rightarm_6mm_bearing__8__1 (steel, 17.7 mm)",
+      "fore_arm_bicep_motor_attatch_1 (printed, 23.0 mm)",
+      "second_forearm_motor_strap_1 (printed, 22.9 mm)"
+     ]
+    },
+    "legacy-cem-60": {
+     "verdict": "blocked",
+     "printed_mm": 7.1,
+     "hard_mm": 1.5,
+     "hits": [
+      "rightarm_6mm_bearing__3__1 (steel, 1.5 mm)",
+      "rightarm_6mm_bearing__8__1 (steel, 1.5 mm)",
+      "second_forearm_motor_strap_1 (printed, 7.1 mm)",
+      "fore_arm_bicep_motor_attatch_1 (printed, 7.0 mm)"
+     ]
+    },
+    "legacy-eps-cem-60-v2": {
+     "verdict": "blocked",
+     "printed_mm": 7.1,
+     "hard_mm": 1.5,
+     "hits": [
+      "rightarm_6mm_bearing__3__1 (steel, 1.5 mm)",
+      "rightarm_6mm_bearing__8__1 (steel, 1.5 mm)",
+      "second_forearm_motor_strap_1 (printed, 7.1 mm)",
+      "fore_arm_bicep_motor_attatch_1 (printed, 7.0 mm)"
+     ]
+    }
+   }
+  }
+ }
+}

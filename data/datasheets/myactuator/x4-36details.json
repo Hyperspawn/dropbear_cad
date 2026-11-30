@@ -1,0 +1,311 @@
+{
+ "slug": "x4-36details",
+ "pageTitle": "V4-X4-36 Details",
+ "fullName": "RMD-X4-P36-36-C / RMD-X4-P36-36-E",
+ "variants": [
+  {
+   "fullName": "RMD-X4-P36-36-C",
+   "brake": "N (without brake)",
+   "comms": "CAN BUS"
+  },
+  {
+   "fullName": "RMD-X4-P36-36-E",
+   "brake": "N (without brake)",
+   "comms": "EtherCAT"
+  }
+ ],
+ "shortName": "X4-36",
+ "version": "V4",
+ "brake": "N (without brake)",
+ "comms": "CAN BUS (-C) / EtherCAT (-E)",
+ "encoderTag": "Dual encoder",
+ "params": [
+  {
+   "label": "Reduction Ratio",
+   "unit": "—",
+   "value": "36"
+  },
+  {
+   "label": "Input Voltage",
+   "unit": "V",
+   "value": "24"
+  },
+  {
+   "label": "Voltage Range",
+   "unit": "V",
+   "value": "20-55"
+  },
+  {
+   "label": "No-Load Speed",
+   "unit": "RPM",
+   "value": "111"
+  },
+  {
+   "label": "No-Load Input Current",
+   "unit": "A",
+   "value": "0.9"
+  },
+  {
+   "label": "Rated Speed",
+   "unit": "RPM",
+   "value": "83"
+  },
+  {
+   "label": "Rated Torque",
+   "unit": "N.m",
+   "value": "10.5"
+  },
+  {
+   "label": "Rated Output Power",
+   "unit": "W",
+   "value": "100"
+  },
+  {
+   "label": "Rated Phase Current",
+   "unit": "A(rms)",
+   "value": "6.1"
+  },
+  {
+   "label": "Peak Torque",
+   "unit": "N.m",
+   "value": "34"
+  },
+  {
+   "label": "Peak Phase Current",
+   "unit": "A(rms)",
+   "value": "21.5"
+  },
+  {
+   "label": "Efficiency",
+   "unit": "%",
+   "value": "63.1"
+  },
+  {
+   "label": "Motor Back EMF Constant",
+   "unit": "Vdc/Krpm",
+   "value": "6"
+  },
+  {
+   "label": "Module Torque Constant",
+   "unit": "N.m/A",
+   "value": "1.9"
+  },
+  {
+   "label": "Line Resistance",
+   "unit": "Ω",
+   "value": "0.39"
+  },
+  {
+   "label": "Line Inductance",
+   "unit": "mH",
+   "value": "0.07"
+  },
+  {
+   "label": "Pole Pairs",
+   "unit": "—",
+   "value": "11"
+  },
+  {
+   "label": "Wiring Mode",
+   "unit": "—",
+   "value": "Y"
+  },
+  {
+   "label": "Backdrive Torque",
+   "unit": "N.m",
+   "value": "1.14"
+  },
+  {
+   "label": "Backlash",
+   "unit": "Arcmin",
+   "value": "≤15"
+  },
+  {
+   "label": "Output Bearing Type",
+   "unit": "—",
+   "value": "Crossed Roller Bearings"
+  },
+  {
+   "label": "Axial Load / Tensile load",
+   "unit": "KN",
+   "value": "1.3"
+  },
+  {
+   "label": "Axial Load / Compressive load",
+   "unit": "KN",
+   "value": "1.3"
+  },
+  {
+   "label": "Radial Load",
+   "unit": "KN",
+   "value": "1.5"
+  },
+  {
+   "label": "Moment of Inertia",
+   "unit": "Kg.cm²",
+   "value": "0.3"
+  },
+  {
+   "label": "Encoder Type",
+   "unit": "—",
+   "value": "Dual Encoder ABS-17BIT (Input) / 18BIT (Output)"
+  },
+  {
+   "label": "Control Accuracy",
+   "unit": "Degree",
+   "value": "<0.01"
+  },
+  {
+   "label": "Communication Interface",
+   "unit": "—",
+   "value": "EtherCAT & CAN BUS"
+  },
+  {
+   "label": "Weight",
+   "unit": "Kg",
+   "value": "0.36"
+  },
+  {
+   "label": "Insulation Class",
+   "unit": "—",
+   "value": "F"
+  }
+ ],
+ "notes": [
+  "1.The maximum operating voltage of the motor is 55V. It is recommended that customers add an external capacitor to regulate voltage, so as to ensure stable battery power supply and protect the PCB from damage caused by voltage fluctuations.",
+  "2. If voltage exceeds the rated value, the operating speed must not exceed the motor's rated speed."
+ ],
+ "stall": [
+  {
+   "torqueNm": "17.25",
+   "tempRiseC": "30",
+   "timeS": "15",
+   "phaseCurrentArms": "9.2"
+  },
+  {
+   "torqueNm": "23",
+   "tempRiseC": "58",
+   "timeS": "10",
+   "phaseCurrentArms": "12.7"
+  },
+  {
+   "torqueNm": "28.75",
+   "tempRiseC": "41",
+   "timeS": "5",
+   "phaseCurrentArms": "16.3"
+  },
+  {
+   "torqueNm": "34.5",
+   "tempRiseC": "50",
+   "timeS": "3",
+   "phaseCurrentArms": "21.2"
+  }
+ ],
+ "otherTables": [],
+ "drawing": {
+  "views": "Two views: a face view (left) of the end carrying the Ø35 spigot, and a side elevation (right) with the spigot on the right. No view of the opposite end face is drawn.",
+  "annotations": [
+   {
+    "text": "P.C.D. Ø48",
+    "view": "face",
+    "meaning": "outer bolt circle on the housing annulus"
+   },
+   {
+    "text": "P.C.D. Ø26",
+    "view": "face",
+    "meaning": "inner bolt circle on the Ø35 spigot (9 holes: 6 M3 + 3 Ø3 pin)"
+   },
+   {
+    "text": "3 x Ø3 +0.03/0 ↓3",
+    "view": "face",
+    "meaning": "3 dowel-pin holes Ø3 (+0.03/0), 3 deep, on P.C.D. Ø26 (middle hole of each group; ~20°/140°/260°)"
+   },
+   {
+    "text": "20°",
+    "view": "face",
+    "meaning": "angle from the horizontal centreline up to the line through an inner Ø3 pin hole (and an outer assembly-screw head)"
+   },
+   {
+    "text": "15°",
+    "view": "face",
+    "meaning": "angle between an outer-ring M3 hole (~350°) and the adjacent outer Ø3 dowel hole (~335°) on P.C.D. Ø48"
+   },
+   {
+    "text": "6 x M3 ↓ 6",
+    "view": "face",
+    "meaning": "upper-left callout: 6 threaded M3 holes, 6 deep, on the inner P.C.D. Ø26 (leader to the hole at ~170°)"
+   },
+   {
+    "text": "6 x M3↓ 6",
+    "view": "face",
+    "meaning": "lower-left callout: 6 threaded M3 holes, 6 deep, on the outer P.C.D. Ø48 at 60° spacing (~50/110/170/230/290/350°)"
+   },
+   {
+    "text": "2 x Ø3 +0.03/0 ↓4",
+    "view": "face",
+    "meaning": "2 dowel-pin holes Ø3 (+0.03/0), 4 deep, on P.C.D. Ø48, diametrically opposite (~155° and ~335°)"
+   },
+   {
+    "text": "Ø55 ±0.1",
+    "view": "side",
+    "meaning": "housing outer diameter (max diameter)"
+   },
+   {
+    "text": "Ø35 0/-0.03",
+    "view": "side",
+    "meaning": "diameter of the spigot protruding from the right (output) end"
+   },
+   {
+    "text": "3",
+    "view": "side",
+    "meaning": "axial protrusion of the Ø35 spigot beyond the housing end face"
+   },
+   {
+    "text": "61 ±0.5",
+    "view": "side",
+    "meaning": "overall axial length from the left (rear) end face to the tip of the Ø35 spigot, including the 3 mm spigot"
+   }
+  ],
+  "derived": {
+   "maxDiameterMm": 55,
+   "axialLengthMm": 61,
+   "axialLengthNote": "61 ±0.5 spans from the left end face to the right extension line of the '3' dimension (spigot tip). Housing body = 58 (derived, not printed) + 3 spigot = 61. No connector boss or other axial protrusion is drawn.",
+   "outputFlange": {
+    "pcdMm": 26,
+    "holes": "6 x M3 ↓6 + 3 x Ø3 +0.03/0 ↓3 (9 holes on P.C.D. Ø26: three groups of three at 30° pitch, groups at 60° gaps)",
+    "pilotDiameterMm": 35,
+    "pilotNote": "Ø35 0/-0.03 spigot protrudes 3 mm; P.C.D. Ø26 holes lie on it. Interpreted as the rotating output (crossed-roller-bearing output; not labeled as such)."
+   },
+   "rearMount": {
+    "pcdMm": 48,
+    "holes": "6 x M3 ↓6 + 2 x Ø3 +0.03/0 ↓4",
+    "note": "These housing (stator) mounting holes are on the SAME end face as the output spigot (annulus between Ø35 and Ø55), not on the far end. Six hex socket screw heads in U-pockets on P.C.D. Ø48 (~20/80/140/200/260/320°) are housing assembly screws (undimensioned). No holes dimensioned on the opposite end."
+   },
+   "throughHoleMm": null,
+   "throughHoleNote": "No through-hole dimensioned. Face view shows an undimensioned ~Ø18 central hub with two screw-head features."
+  }
+ },
+ "uncertain": [
+  {
+   "field": "drawing.derived.outputFlange / rearMount",
+   "reading": "inner P.C.D. Ø26 on Ø35 spigot = output; outer P.C.D. Ø48 = housing mount",
+   "why": "Not labeled on the sheet; inferred from geometry."
+  },
+  {
+   "field": "drawing: which '6 x M3 ↓6' belongs to which circle",
+   "reading": "upper-left callout -> P.C.D. Ø26; lower-left callout -> P.C.D. Ø48",
+   "why": "Both callouts read identically (6 x M3 ↓6); assignment from leader arrow endpoints on zoom. Depth is 6 for both either way."
+  },
+  {
+   "field": "drawing hole angular layout",
+   "reading": "see annotations",
+   "why": "Only 20° and 15° are printed; other angles estimated from pixel positions."
+  },
+  {
+   "field": "stall[1].tempRiseC",
+   "reading": "58",
+   "why": "Confirmed on zoom, but non-monotonic versus the next row (28.75 Nm -> 41 °C); possible datasheet error."
+  }
+ ],
+ "specImage": "https://static.wixstatic.com/media/cab28a_87f995ec4597465793b24e7423fe124a~mv2.jpg"
+}

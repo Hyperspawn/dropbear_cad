@@ -1,0 +1,284 @@
+{
+ "slug": "x2-7details",
+ "pageTitle": "V4-X2-7 Details",
+ "fullName": "RMD-X2-P28-7-E",
+ "shortName": "X2-7",
+ "version": "V4",
+ "brake": "N (without brake)",
+ "comms": "EtherCAT & CAN BUS",
+ "encoderTag": "Dual encoder",
+ "params": [
+  {
+   "label": "Reduction Ratio",
+   "unit": "—",
+   "value": "28.17"
+  },
+  {
+   "label": "Rated Voltage",
+   "unit": "V",
+   "value": "24"
+  },
+  {
+   "label": "Voltage Range",
+   "unit": "V",
+   "value": "20-55"
+  },
+  {
+   "label": "No-Load Speed",
+   "unit": "RPM",
+   "value": "178"
+  },
+  {
+   "label": "No-Load Current",
+   "unit": "A",
+   "value": "1"
+  },
+  {
+   "label": "Rated Speed",
+   "unit": "RPM",
+   "value": "142"
+  },
+  {
+   "label": "Rated Torque",
+   "unit": "N.m",
+   "value": "2.5"
+  },
+  {
+   "label": "Rated Power",
+   "unit": "W",
+   "value": "37"
+  },
+  {
+   "label": "Rated Current",
+   "unit": "A",
+   "value": "3"
+  },
+  {
+   "label": "Peak Torque",
+   "unit": "N.m",
+   "value": "7"
+  },
+  {
+   "label": "Peak Current",
+   "unit": "A",
+   "value": "8.1"
+  },
+  {
+   "label": "Efficiency",
+   "unit": "%",
+   "value": "63"
+  },
+  {
+   "label": "Back EMF Constant",
+   "unit": "Vdc/Krpm",
+   "value": "4.3"
+  },
+  {
+   "label": "Torque Constant",
+   "unit": "N.m/A",
+   "value": "0.8"
+  },
+  {
+   "label": "Line Resistance",
+   "unit": "Ω",
+   "value": "0.61"
+  },
+  {
+   "label": "Line Inductance",
+   "unit": "mH",
+   "value": "0.13"
+  },
+  {
+   "label": "Pole Pairs",
+   "unit": "—",
+   "value": "13"
+  },
+  {
+   "label": "Wiring Mode",
+   "unit": "—",
+   "value": "Y"
+  },
+  {
+   "label": "Backdrive Torque",
+   "unit": "N.m",
+   "value": "0.4"
+  },
+  {
+   "label": "Backlash",
+   "unit": "Arcmin",
+   "value": "≤15"
+  },
+  {
+   "label": "Output Bearing Type",
+   "unit": "—",
+   "value": "Deep Groove Ball Bearings"
+  },
+  {
+   "label": "Axial Load / Tensile load",
+   "unit": "KN",
+   "value": "0.25"
+  },
+  {
+   "label": "Axial Load / Compressive load",
+   "unit": "KN",
+   "value": "0.25"
+  },
+  {
+   "label": "Radial Load",
+   "unit": "KN",
+   "value": "1"
+  },
+  {
+   "label": "Moment of Inertia",
+   "unit": "Kg.cm²",
+   "value": "0.17"
+  },
+  {
+   "label": "Encoder Type",
+   "unit": "—",
+   "value": "Dual Encoder ABS-17BIT(Input) / 18BIT(Output)"
+  },
+  {
+   "label": "Repeatability Accuracy",
+   "unit": "Degree",
+   "value": "<0.01"
+  },
+  {
+   "label": "Communication Interface",
+   "unit": "—",
+   "value": "EtherCAT & CAN BUS"
+  },
+  {
+   "label": "Weight",
+   "unit": "Kg",
+   "value": "0.26"
+  },
+  {
+   "label": "Insulation Class",
+   "unit": "—",
+   "value": "F"
+  }
+ ],
+ "notes": [
+  "1.The maximum operating voltage of the motor is 55V. It is recommended that customers add an external capacitor to regulate voltage, so as to ensure stable battery power supply and protect the PCB from damage caused by voltage fluctuations.",
+  "2. If voltage exceeds the rated value, the operating speed must not exceed the motor's rated speed."
+ ],
+ "stall": [
+  {
+   "torqueNm": "3.75",
+   "tempRiseC": "20",
+   "timeS": "15",
+   "phaseCurrentArms": "4.3"
+  },
+  {
+   "torqueNm": "5",
+   "tempRiseC": "48",
+   "timeS": "10",
+   "phaseCurrentArms": "5.7"
+  },
+  {
+   "torqueNm": "6.25",
+   "tempRiseC": "31",
+   "timeS": "8",
+   "phaseCurrentArms": "7.4"
+  },
+  {
+   "torqueNm": "7.5",
+   "tempRiseC": "59",
+   "timeS": "5",
+   "phaseCurrentArms": "8.6"
+  }
+ ],
+ "otherTables": [],
+ "drawing": {
+  "views": "Two views only: a face view (left) of the end carrying the Ø31 boss, and a side elevation (right). No rear-face view is drawn.",
+  "annotations": [
+   {
+    "text": "4 x M3 ↓5",
+    "view": "face",
+    "meaning": "4 threaded M3 holes, 5 mm deep, on the inner bolt circle (P.C.D. Ø25), i.e. on the Ø31 boss face"
+   },
+   {
+    "text": "2 - Ø3 +0.02/0 ↓4",
+    "view": "face",
+    "meaning": "2 dowel-pin holes Ø3 (+0.02/0), 4 mm deep, on the inner bolt circle (P.C.D. Ø25); leader points at the upper-left inner hole"
+   },
+   {
+    "text": "2- Ø3 +0.02/0 ↓4",
+    "view": "face",
+    "meaning": "2 dowel-pin holes Ø3 (+0.02/0), 4 mm deep, on the outer bolt circle (P.C.D. Ø38); leader points at the upper-right outer hole"
+   },
+   {
+    "text": "4 x M3 ↓4",
+    "view": "face",
+    "meaning": "4 threaded M3 holes, 4 mm deep, on the outer bolt circle (P.C.D. Ø38), i.e. on the housing annulus outside the Ø31 boss"
+   },
+   {
+    "text": "P.C.D. Ø25",
+    "view": "face",
+    "meaning": "inner bolt circle (6 holes at 60° spacing: 4 x M3 + 2 x Ø3 pin) on the Ø31 boss"
+   },
+   {
+    "text": "P.C.D. Ø38",
+    "view": "face",
+    "meaning": "outer bolt circle (6 holes: 4 x M3 at 0/90/180/270° + 2 x Ø3 pin at ~45/225°) on the housing face"
+   },
+   {
+    "text": "Ø44 0/-0.1",
+    "view": "side",
+    "meaning": "housing outer diameter (max diameter)"
+   },
+   {
+    "text": "Ø31 0/-0.03",
+    "view": "side",
+    "meaning": "diameter of the boss/spigot protruding from the right end face"
+   },
+   {
+    "text": "2",
+    "view": "side",
+    "meaning": "axial protrusion of the Ø31 boss beyond the housing end face"
+   },
+   {
+    "text": "63.5 ±0.5",
+    "view": "side",
+    "meaning": "overall axial length from the left (plain) end face to the tip of the Ø31 boss, including the 2 mm boss"
+   }
+  ],
+  "derived": {
+   "maxDiameterMm": 44,
+   "axialLengthMm": 63.5,
+   "axialLengthNote": "63.5 ±0.5 is the overall dimension: it spans from the left end face to the right extension line of the '2' dimension (tip of the Ø31 boss). So housing body = 61.5 (derived, not printed) + 2 boss = 63.5. Nothing else protrudes axially in the drawing; no connector boss is shown.",
+   "outputFlange": {
+    "pcdMm": 25,
+    "holes": "4 x M3 ↓5 + 2 - Ø3 +0.02/0 ↓4 (6 holes total on P.C.D. Ø25 at 60° spacing: ~30/90/150/210/270/330°; pins appear at ~150° and ~330°)",
+    "pilotDiameterMm": 31,
+    "pilotNote": "Ø31 0/-0.03 boss protrudes 2 mm; PCD Ø25 holes lie on it. Interpreted as the rotating output flange (not labeled as such on the sheet)."
+   },
+   "rearMount": {
+    "pcdMm": 38,
+    "holes": "4 x M3 ↓4 + 2- Ø3 +0.02/0 ↓4 (6 holes on P.C.D. Ø38: M3 at 0/90/180/270°, pins at ~45° and ~225°)",
+    "note": "These housing (stator) mounting holes are on the SAME end face as the output boss (annulus between Ø31 and Ø44), not on the opposite end. No holes are dimensioned on the far (left) end."
+   },
+   "throughHoleMm": null,
+   "throughHoleNote": "No through-hole is dimensioned. The face view shows an undimensioned inner circle (~Ø18-19 mm by scale) containing two screw-head-like features; not a through bore as far as the drawing shows."
+  }
+ },
+ "uncertain": [
+  {
+   "field": "drawing.derived.outputFlange / rearMount",
+   "reading": "inner PCD Ø25 on Ø31 boss = output; outer PCD Ø38 = housing mount",
+   "why": "The sheet does not label which ring rotates; assignment inferred from geometry (Ø31 tight-tolerance boss with inner hole circle, housing annulus outside it)."
+  },
+  {
+   "field": "drawing hole angular layout",
+   "reading": "P.C.D. Ø25: 6 holes at 60° spacing (12 and 6 o'clock plus ±30° from horizontal); leader of '4 x M3 ↓5' hits the 12 o'clock hole, leader of '2 - Ø3' hits the ~150° hole. P.C.D. Ø38: M3 at 0/90/180/270°, Ø3 pins at ~45°/~225° (leader hits the ~45° hole).",
+   "why": "Angles are not printed on this sheet; estimated from pixel positions. Only one hole per callout is identified by a leader; the second pin position is inferred as diametrically opposite."
+  },
+  {
+   "field": "stall[1].tempRiseC",
+   "reading": "48",
+   "why": "Transcribed verbatim and confirmed on zoom, but non-monotonic versus the next row (6.25 Nm -> 31 °C); possible datasheet error."
+  }
+ ],
+ "specImage": "https://static.wixstatic.com/media/cab28a_69718eb4718e4228bfe7b55d904b6b27~mv2.jpg"
+}

@@ -1,0 +1,29 @@
+# fetched by tools/fetch_data.py (data_manifest.json)
+data/robot/
+data/robot_final/
+data/robot_final2/
+data/robot_final2_pre_*/
+data/hand/
+data/vendor/
+data/wbc/
+out/cad/fea/*.npz
+out/cad/parts/
+out/cad/boost/*/*/data/
+out/cad/boost/*/*/*.npz
+out/cad/boost/*/*/*.stl
+out/actuators/*.npz
+out/actuators/*.glb
+out/scene/
+out/review/
+out/renders/
+out/lab_glb/
+*.part
+# local
+.tmp/
+.venv/
+__pycache__/
+*.pyc
+*.blend1
+CLAUDE.local.md
+.bridge/
+.env

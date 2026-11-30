@@ -1,0 +1,366 @@
+{
+ "slug": "x8-120details",
+ "pageTitle": "V4-X8-120 Details",
+ "fullName": "RMD-X8-P20-120-C / RMD-X8-P20-120-E",
+ "shortName": "X8-120",
+ "version": "V4",
+ "brake": "N (without brake)",
+ "comms": "CAN BUS / EtherCAT",
+ "params": [
+  {
+   "label": "Reduction Ratio",
+   "unit": "—",
+   "value": "19.61"
+  },
+  {
+   "label": "Input Voltage",
+   "unit": "V",
+   "value": "48"
+  },
+  {
+   "label": "Voltage Range",
+   "unit": "V",
+   "value": "20-55"
+  },
+  {
+   "label": "No-Load Speed",
+   "unit": "RPM",
+   "value": "158"
+  },
+  {
+   "label": "No-Load Input Current",
+   "unit": "A",
+   "value": "1.6"
+  },
+  {
+   "label": "Rated Speed",
+   "unit": "RPM",
+   "value": "127"
+  },
+  {
+   "label": "Rated Torque",
+   "unit": "N.m",
+   "value": "43"
+  },
+  {
+   "label": "Rated Output Power",
+   "unit": "W",
+   "value": "574"
+  },
+  {
+   "label": "Rated Phase Current",
+   "unit": "A(rms)",
+   "value": "17.6"
+  },
+  {
+   "label": "Peak Torque",
+   "unit": "N.m",
+   "value": "120"
+  },
+  {
+   "label": "Peak Phase Current",
+   "unit": "A(rms)",
+   "value": "43.8"
+  },
+  {
+   "label": "Efficiency",
+   "unit": "%",
+   "value": "79"
+  },
+  {
+   "label": "Motor Back EMF Constant",
+   "unit": "Vdc/Krpm",
+   "value": "19.2"
+  },
+  {
+   "label": "Module Torque Constant",
+   "unit": "N.m/A",
+   "value": "2.4"
+  },
+  {
+   "label": "Line Resistance",
+   "unit": "Ω",
+   "value": "0.18"
+  },
+  {
+   "label": "Line Inductance",
+   "unit": "mH",
+   "value": "0.31"
+  },
+  {
+   "label": "Pole Pairs",
+   "unit": "—",
+   "value": "10"
+  },
+  {
+   "label": "Wiring Mode",
+   "unit": "—",
+   "value": "Y"
+  },
+  {
+   "label": "Backdrive Torque",
+   "unit": "N.m",
+   "value": "1.5"
+  },
+  {
+   "label": "Backlash",
+   "unit": "Arcmin",
+   "value": "≤15"
+  },
+  {
+   "label": "Output Bearing Type",
+   "unit": "—",
+   "value": "Crossed Roller Bearings"
+  },
+  {
+   "label": "Axial Load / Tensile load",
+   "unit": "KN",
+   "value": "4"
+  },
+  {
+   "label": "Axial Load / Compressive load",
+   "unit": "KN",
+   "value": "1"
+  },
+  {
+   "label": "Radial Load",
+   "unit": "KN",
+   "value": "4.5"
+  },
+  {
+   "label": "Moment of Inertia",
+   "unit": "Kg.cm²",
+   "value": "1.5"
+  },
+  {
+   "label": "Encoder Type",
+   "unit": "—",
+   "value": "Dual Encoder ABS-17BIT (Input) / 17BIT (Output)"
+  },
+  {
+   "label": "Control Accuracy",
+   "unit": "Degree",
+   "value": "<0.01"
+  },
+  {
+   "label": "Communication Interface",
+   "unit": "—",
+   "value": "CAN BUS / EtherCAT"
+  },
+  {
+   "label": "Weight",
+   "unit": "Kg",
+   "value": "1.40"
+  },
+  {
+   "label": "Insulation Class",
+   "unit": "—",
+   "value": "F"
+  }
+ ],
+ "notes": [
+  "1.The maximum operating voltage of the motor is 55V. It is recommended that customers add an external capacitor to regulate voltage, so as to ensure stable battery power supply and protect the PCB from damage caused by voltage fluctuations.",
+  "2. If voltage exceeds the rated value, the operating speed must not exceed the motor's rated speed."
+ ],
+ "stall": [
+  {
+   "torqueNm": "64.5",
+   "tempRiseC": "7",
+   "timeS": "15",
+   "phaseCurrentArms": "23.3"
+  },
+  {
+   "torqueNm": "86",
+   "tempRiseC": "10",
+   "timeS": "10",
+   "phaseCurrentArms": "31.1"
+  },
+  {
+   "torqueNm": "107.5",
+   "tempRiseC": "26",
+   "timeS": "8",
+   "phaseCurrentArms": "38.9"
+  },
+  {
+   "torqueNm": "129",
+   "tempRiseC": "30",
+   "timeS": "5",
+   "phaseCurrentArms": "43.8"
+  }
+ ],
+ "otherTables": [
+  {
+   "title": "Product Information (Dual encoder)",
+   "rows": [
+    [
+     "Actuator Full Name",
+     "With Brake/Without Brake",
+     "Communication"
+    ],
+    [
+     "RMD-X8-P20-120-C",
+     "N (without brake)",
+     "CAN BUS"
+    ],
+    [
+     "RMD-X8-P20-120-E",
+     "N (without brake)",
+     "EtherCAT"
+    ]
+   ]
+  }
+ ],
+ "drawing": {
+  "annotations": [
+   {
+    "text": "Through Hole Ø12.60",
+    "view": "rear end (left)",
+    "meaning": "central through-hole diameter"
+   },
+   {
+    "text": "Ø96 0/-0.1",
+    "view": "rear end (left)",
+    "meaning": "housing outer diameter (max), tolerance 0/-0.1"
+   },
+   {
+    "text": "Ø64 0/-0.03",
+    "view": "side",
+    "meaning": "output flange / spigot diameter, tolerance 0/-0.03"
+   },
+   {
+    "text": "2 - Ø5 0/-0.02",
+    "view": "side",
+    "meaning": "2 locating pins Ø5, tolerance 0/-0.02, protruding from the output-side housing face"
+   },
+   {
+    "text": "2.5",
+    "view": "side",
+    "meaning": "locating pin protrusion beyond the output-side housing face"
+   },
+   {
+    "text": "3",
+    "view": "side",
+    "meaning": "Ø64 output flange face protrusion beyond the output-side housing face"
+   },
+   {
+    "text": "76 ±0.5",
+    "view": "side",
+    "meaning": "overall axial length, Ø64 output flange face to rear face"
+   },
+   {
+    "text": "45°",
+    "view": "output end (right)",
+    "meaning": "angle between radial lines through an outer M3 hole (22.5° left of vertical) and a pin position (22.5° right of vertical) on PCD Ø88"
+   },
+   {
+    "text": "22.50°",
+    "view": "output end (right)",
+    "meaning": "angular pitch of the outer M3 hole pattern on PCD Ø88"
+   },
+   {
+    "text": "2 x Ø4 +0.02/0 ↓4",
+    "view": "output end (right)",
+    "meaning": "2 dowel holes Ø4, tolerance +0.02/0, 4 mm deep, on PCD Ø55 at top and bottom (vertical centreline)"
+   },
+   {
+    "text": "10 x ⌴ Ø3.4↓5 / M3 ↓5",
+    "view": "output end (right)",
+    "meaning": "10 mounting holes on PCD Ø88: Ø3.4 counterbore/relief 5 deep, then M3 thread 5 deep, on output-side housing face"
+   },
+   {
+    "text": "P.C.D. Ø88",
+    "view": "output end (right)",
+    "meaning": "pitch circle of the outer housing-face holes"
+   },
+   {
+    "text": "Ø48",
+    "view": "output end (right)",
+    "meaning": "inner circle diameter inside the output flange (inside the PCD Ø55 ring)"
+   },
+   {
+    "text": "Deep 4mm",
+    "view": "output end (right)",
+    "meaning": "recess depth of the central area between the Ø25 hub and the Ø48 circle (leader lands in that annulus)"
+   },
+   {
+    "text": "12 x M4 ↓8",
+    "view": "output end (right)",
+    "meaning": "12 tapped M4 holes, 8 mm deep, in the output flange"
+   },
+   {
+    "text": "Ø25",
+    "view": "output end (right)",
+    "meaning": "central hub circle diameter"
+   },
+   {
+    "text": "P.C.D. Ø55",
+    "view": "output end (right)",
+    "meaning": "pitch circle of the 12 x M4 ↓8 and 2 x Ø4 output flange holes"
+   },
+   {
+    "text": "2 x ⌴ Ø3↓7.5 / M3 ↓5",
+    "view": "output end (right)",
+    "meaning": "2 features on PCD Ø88, 180° apart, at the locating-pin positions (22.5° off vertical): counterbore-symbol Ø3 depth 7.5 with M3 thread depth 5 (exact meaning unclear)"
+   },
+   {
+    "text": "15°",
+    "view": "output end (right)",
+    "meaning": "angle from the vertical centreline (dowel hole) to the adjacent M4 hole on PCD Ø55"
+   },
+   {
+    "text": "30°",
+    "view": "output end (right)",
+    "meaning": "angular pitch of the 12 x M4 holes on PCD Ø55 (between the two M4 holes flanking a dowel hole)"
+   }
+  ],
+  "derived": {
+   "maxDiameterMm": 96,
+   "axialLengthMm": 76,
+   "axialLengthNote": "76 ±0.5 printed overall, from the Ø64 output flange face (3 proud of the housing face) to the rear face. The 2-Ø5 pins protrude 2.5 from the housing face, i.e. 0.5 short of the flange face, so they do not extend the length. Housing body without flange protrusion = 73 (derived).",
+   "outputFlange": {
+    "pcdMm": 55,
+    "holes": "12 x M4 ↓8",
+    "pilotDiameterMm": 64,
+    "pilotTolerance": "0/-0.03",
+    "locating": "2 x Ø4 +0.02/0 ↓4 dowel holes on PCD Ø55 at 90°/270°; M4 holes at 30° pitch offset 15° from the dowels",
+    "note": "Inner Ø48 circle and Ø25 hub; area between marked 'Deep 4mm'. Flange protrudes 3 from housing face."
+   },
+   "outputSideHousingMount": {
+    "pcdMm": 88,
+    "holes": "10 x ⌴ Ø3.4↓5 / M3 ↓5",
+    "locating": "2 - Ø5 0/-0.02 pins protruding 2.5, on PCD Ø88, 180° apart at 22.5° off vertical (callout 2 x ⌴ Ø3↓7.5 / M3 ↓5)"
+   },
+   "rearMount": null,
+   "rearMountNote": "Rear view shows 4 holes in lobes at 90° but they carry no dimension callout; no rear mounting spec on this sheet.",
+   "throughHoleMm": 12.6
+  }
+ },
+ "uncertain": [
+  {
+   "field": "2 x ⌴ Ø3↓7.5 / M3 ↓5",
+   "reading": "2 x ⌴ Ø3↓7.5, M3 ↓5",
+   "why": "Text legible; leader points to double-circle features that coincide with the 2-Ø5 pin positions (projected pin height in side view matches PCD 88 at 22.5°). A Ø3 counterbore combined with M3 is unusual; may describe tapped locating pins. Verify against CAD before using for pin-hole sizing."
+  },
+  {
+   "field": "Deep 4mm",
+   "reading": "Deep 4mm",
+   "why": "Leader terminates in the annulus between the Ø25 hub and the Ø48 circle; whether the recess is that annulus or the whole area inside Ø48 is not explicit."
+  },
+  {
+   "field": "stall row 129 N.m",
+   "reading": "129 N.m / 30 °C / 5 s / 43.8 Arms",
+   "why": "Transcribed as printed; 129 N.m exceeds the 120 N.m peak torque in the parameter table (datasheet inconsistency, not a misread)."
+  },
+  {
+   "field": "4 large double-circle holes on PCD Ø88",
+   "reading": "unannotated",
+   "why": "Four larger double-circle holes at ~90° spacing on the outer ring carry no callout; not included in the 10 x M3 count."
+  },
+  {
+   "field": "fullName",
+   "reading": "RMD-X8-P20-120-C / RMD-X8-P20-120-E",
+   "why": "Two full names listed (CAN BUS vs EtherCAT variants)."
+  }
+ ],
+ "specImage": "https://static.wixstatic.com/media/cab28a_381ded42ea7d4e328e473c8cb73b2e06~mv2.jpg"
+}

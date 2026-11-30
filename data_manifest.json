@@ -1,0 +1,2827 @@
+{
+ "schema": "dropbear-data-v1",
+ "hf_repo": "Hyperspawn/dropbear-cad-data",
+ "hf_repo_type": "dataset",
+ "default_groups": [
+  "robot",
+  "motions",
+  "vendor"
+ ],
+ "groups": {
+  "robot": "the CAD robot as extracted meshes: original (data/robot), final motors swapped in (data/robot_final), final brackets (data/robot_final2), the real hand (data/hand)",
+  "motions": "17 recorded simulator rollouts and their torque telemetry (data/wbc/logs/web_motions) + the plant's joint frames (data/wbc/logs/calibrate_settle)",
+  "vendor": "the motors' official 3D models: STEP archives from MyActuator + the meshed copies tools/vendor_motors.py makes",
+  "fea": "finite-element stress fields of every changed printed part (out/cad/fea/*.npz)",
+  "web": "the web model of the robot with the final motors (out/actuators)",
+  "scene": "the Blender review scene of the final hardware (out/scene/robot_final2_review.blend, Blender 5.1)"
+ },
+ "files": [
+  {
+   "group": "robot",
+   "hf": "data/robot/bodies.json",
+   "dst": "data/robot/bodies.json",
+   "bytes": 98922,
+   "sha256": "537ab3fa464550c6ec5c466d849050efe5db6b1315cef33cef50b729a6ab99ba"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/bodies_servo.json",
+   "dst": "data/robot/bodies_servo.json",
+   "bytes": 99077,
+   "sha256": "c65eead6ba59e536b25f8bdf895e3e15e1e9b08a39bfbbe35dfa0c7daaa1518c"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/joints.json",
+   "dst": "data/robot/joints.json",
+   "bytes": 60970,
+   "sha256": "8829ad2ceb45745269667fdf86ff42a7331b5528c385fd45ff351da68fdd2c9b"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/head_10mm_ujoint_base_1.npz",
+   "dst": "data/robot/mesh/head_10mm_ujoint_base_1.npz",
+   "bytes": 110711,
+   "sha256": "101c935759ed012e8ba2cfdad3a9085b51f9c46ab216a6756cdf16a23724d10f"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/head_10mm_ujoint_base__1__1.npz",
+   "dst": "data/robot/mesh/head_10mm_ujoint_base__1__1.npz",
+   "bytes": 111984,
+   "sha256": "b729a0f9d7377fa146e38dfe6da66cf224f71b231cc90068a915d3ca801c0595"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/head_10mm_ujoint_base__2__1.npz",
+   "dst": "data/robot/mesh/head_10mm_ujoint_base__2__1.npz",
+   "bytes": 111846,
+   "sha256": "1eeb179e8cdc9958fd475230f9334e020282737fd9a2bbde780c8d8a669f5f2b"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/head_10mm_ujoint_base__4__1.npz",
+   "dst": "data/robot/mesh/head_10mm_ujoint_base__4__1.npz",
+   "bytes": 111148,
+   "sha256": "c76b1ba7cb50787350feed14a9e0f903b9a3b0047442863fce68955bdb009b73"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/head_10mm_ujoint_base__5__1.npz",
+   "dst": "data/robot/mesh/head_10mm_ujoint_base__5__1.npz",
+   "bytes": 111120,
+   "sha256": "a13c44b039ab6e734b45acd8ab748acc3e3aecab68675f865d2993ed52312369"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/head_5mm_ujoint_base_1.npz",
+   "dst": "data/robot/mesh/head_5mm_ujoint_base_1.npz",
+   "bytes": 70691,
+   "sha256": "9e3abf6b7e5400dc413c6c49adbfc0e455ec78c837a5a18c15eb42cb62bb41c1"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/head_5mm_ujoint_base__1__1.npz",
+   "dst": "data/robot/mesh/head_5mm_ujoint_base__1__1.npz",
+   "bytes": 70513,
+   "sha256": "5245ec655862a295e6e637199289250ec3daeea2c8811c161514ef30bd047810"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/head_5mm_ujoint_base__2__1.npz",
+   "dst": "data/robot/mesh/head_5mm_ujoint_base__2__1.npz",
+   "bytes": 70608,
+   "sha256": "cc874cd147f3c05d8706e1cf652deec515a8bda926e2a789a5f6c88d53240171"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/head_5mm_ujoint_base__3__1.npz",
+   "dst": "data/robot/mesh/head_5mm_ujoint_base__3__1.npz",
+   "bytes": 70641,
+   "sha256": "cbaf8c66ecf0059956edad58207e2359a38e7b4d96ce5e0b5603316b2d673d52"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/head_5mm_ujoint_base__4__1.npz",
+   "dst": "data/robot/mesh/head_5mm_ujoint_base__4__1.npz",
+   "bytes": 70475,
+   "sha256": "57e25a9c37f26f16cf0d09cfdbbedd21038f50b3e0dbd8cc46703070e8bbfa00"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/head_5mm_ujoint_base__5__1.npz",
+   "dst": "data/robot/mesh/head_5mm_ujoint_base__5__1.npz",
+   "bytes": 70815,
+   "sha256": "86760fe66f19ec0db44c4f1d55a157ec04915f13dc5a6fe6d32a2009d5443c09"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/head_8mm_ujoint_base__1__1.npz",
+   "dst": "data/robot/mesh/head_8mm_ujoint_base__1__1.npz",
+   "bytes": 66434,
+   "sha256": "0dae684cbcf891268b7daf6dd94252ea8d66948627f0503e8637e26ee188ead0"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/head_8mm_ujoint_base__2__1.npz",
+   "dst": "data/robot/mesh/head_8mm_ujoint_base__2__1.npz",
+   "bytes": 67002,
+   "sha256": "5e981c8ba0b26d2f64812f63a768740950cd8b73760d66abdd0589b4b9f57fb7"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/head_8mm_ujoint_base__3__1.npz",
+   "dst": "data/robot/mesh/head_8mm_ujoint_base__3__1.npz",
+   "bytes": 68125,
+   "sha256": "e455ef1992ea94dd7534343ace2dba2e6873b1d30bb8fd10b6ae0c8a94284616"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/head_8mm_ujoint_base__4__1.npz",
+   "dst": "data/robot/mesh/head_8mm_ujoint_base__4__1.npz",
+   "bytes": 66985,
+   "sha256": "5a11d4d0a12252bcaa8ba468431aa49d08a1ea6a8c5405aeab3c3ef4100aa184"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/head_8mm_ujoint_base__5__1.npz",
+   "dst": "data/robot/mesh/head_8mm_ujoint_base__5__1.npz",
+   "bytes": 66999,
+   "sha256": "160cfd348145870c0eca70bb9eaed57a2f68d9c60cab43468aee025971b7381c"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/head_8mm_ujoint_base__6__1.npz",
+   "dst": "data/robot/mesh/head_8mm_ujoint_base__6__1.npz",
+   "bytes": 67126,
+   "sha256": "02193702969f9ebb21ceecf56968d74b08bd095e6dc8264f10ed84ff0bcb7467"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/head_screw_reciever_1.npz",
+   "dst": "data/robot/mesh/head_screw_reciever_1.npz",
+   "bytes": 193984,
+   "sha256": "d9f211d01e01e2054be8286508d4ecd145817f810030246e3ea05404913b922e"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/head_screw_reciever__1__1.npz",
+   "dst": "data/robot/mesh/head_screw_reciever__1__1.npz",
+   "bytes": 192625,
+   "sha256": "58589d5ff139024e5740aa1d59a181be73e328dbd28a17652a52bae9d7e37fad"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/head_screw_reciever__2__1.npz",
+   "dst": "data/robot/mesh/head_screw_reciever__2__1.npz",
+   "bytes": 196658,
+   "sha256": "b8c29760841f5cef73b70efe3746266f545ee328d7d614b5aeb5b8c69675fcd2"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/head_screw_reciever__3__1.npz",
+   "dst": "data/robot/mesh/head_screw_reciever__3__1.npz",
+   "bytes": 195535,
+   "sha256": "384edec4b91de46fcfa224613283c36bfff268ecc26ee3568d3f6604d379bc67"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/head_screw_reciever__4__1.npz",
+   "dst": "data/robot/mesh/head_screw_reciever__4__1.npz",
+   "bytes": 192325,
+   "sha256": "bf0e21e66abb77762ebd7026667f75a24e78f4d78fde2ce065a13993653d9ce5"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/head_screw_reciever__5__1.npz",
+   "dst": "data/robot/mesh/head_screw_reciever__5__1.npz",
+   "bytes": 191861,
+   "sha256": "65a763abcfc3ff21a1f7f0f68c123ff04999eb67b9498ed794551c5c5a5c8c13"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/head_u_joint_center_1.npz",
+   "dst": "data/robot/mesh/head_u_joint_center_1.npz",
+   "bytes": 21222,
+   "sha256": "6aa20e9ad69b355c4d765550dfefc5bb502bb5a524c85b473b9ccfa114f86b79"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/head_u_joint_center__10__1.npz",
+   "dst": "data/robot/mesh/head_u_joint_center__10__1.npz",
+   "bytes": 20844,
+   "sha256": "9c5fb6563e2297803df6e9c52a246870a1369410d526d64884af61ca3af842b3"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/head_u_joint_center__11__1.npz",
+   "dst": "data/robot/mesh/head_u_joint_center__11__1.npz",
+   "bytes": 20577,
+   "sha256": "d2202e3190a07dd97333000ed3b5ac745d32b2b5d210061c23e7b145f3d859f7"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/head_u_joint_center__1__1.npz",
+   "dst": "data/robot/mesh/head_u_joint_center__1__1.npz",
+   "bytes": 20225,
+   "sha256": "105923baeba39ee25568dad2efb07d5a99126464b91338360c63cea119a13b2e"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/head_u_joint_center__2__1.npz",
+   "dst": "data/robot/mesh/head_u_joint_center__2__1.npz",
+   "bytes": 20210,
+   "sha256": "a5902eff76549eb094fd02c56ab351ca1ba18653f4ae894fc1015b2d074b45c6"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/head_u_joint_center__3__1.npz",
+   "dst": "data/robot/mesh/head_u_joint_center__3__1.npz",
+   "bytes": 20234,
+   "sha256": "fd86e0f1268ea1980a87978dee0ee9e2515e1be3dcc0c75aa38f765f7383f57b"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/head_u_joint_center__4__1.npz",
+   "dst": "data/robot/mesh/head_u_joint_center__4__1.npz",
+   "bytes": 20638,
+   "sha256": "ac6a202a6e8893daba9a930dde998ea954f751d30667e3643f35f985552fc61a"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/head_u_joint_center__5__1.npz",
+   "dst": "data/robot/mesh/head_u_joint_center__5__1.npz",
+   "bytes": 20107,
+   "sha256": "6ae0bf5c1cbe52a3876a89365e034fb9b6786d8caaa47e069f49e85964379155"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/head_u_joint_center__6__1.npz",
+   "dst": "data/robot/mesh/head_u_joint_center__6__1.npz",
+   "bytes": 20625,
+   "sha256": "e27513076826e0ddb4edcf730b204eaa84164f8b3a8679e32ee5c8048636c38c"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/head_u_joint_center__7__1.npz",
+   "dst": "data/robot/mesh/head_u_joint_center__7__1.npz",
+   "bytes": 20791,
+   "sha256": "53d6e305b70e36c535cbe595e2f1cb068d775aa36623d3c5c04a29bf69fc09be"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/head_u_joint_center__8__1.npz",
+   "dst": "data/robot/mesh/head_u_joint_center__8__1.npz",
+   "bytes": 18872928,
+   "sha256": "aff799dea088d15112b18e2a6eec10f6f6ece6ac6c48cb9ddd15a644c444e351"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/head_u_joint_center__9__1.npz",
+   "dst": "data/robot/mesh/head_u_joint_center__9__1.npz",
+   "bytes": 21220,
+   "sha256": "b35f8bf468dc58d700515ae8888522aa48052858cc78b1a833d74e46cbcc8a06"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/LH_6mm_bearing__4__1.npz",
+   "dst": "data/robot/mesh/LH_6mm_bearing__4__1.npz",
+   "bytes": 786394,
+   "sha256": "063fabab740c61ac917fbed8fbb5cbf07896dc2cd15305b0edd207c5436eb481"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/LH_6mm_bearing__9__1.npz",
+   "dst": "data/robot/mesh/LH_6mm_bearing__9__1.npz",
+   "bytes": 227614,
+   "sha256": "d0a14b7a1cca92300969b52f953ed955e47b6de044317341148e8bc5ff4d3984"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/LH_bicep_1.npz",
+   "dst": "data/robot/mesh/LH_bicep_1.npz",
+   "bytes": 87238,
+   "sha256": "ee27002b304bb47c261d896471f9d61794aa05ece351666045b82b57b332b399"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/LH_bicep_motor_mate_1.npz",
+   "dst": "data/robot/mesh/LH_bicep_motor_mate_1.npz",
+   "bytes": 53943,
+   "sha256": "b03eee6e1d1bc50ee197bb769ca8472ce9edeb58a9126df6a3644915281e0582"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/LH_elbow_rear_hanger_1.npz",
+   "dst": "data/robot/mesh/LH_elbow_rear_hanger_1.npz",
+   "bytes": 98477,
+   "sha256": "990d5a242b8bea3e734ef58c79fde45d41b03d98507e85494a6c8136c0f7523d"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/LH_elbow_rear_hanger__1__1.npz",
+   "dst": "data/robot/mesh/LH_elbow_rear_hanger__1__1.npz",
+   "bytes": 98887,
+   "sha256": "5c1983cb16b5f2a69884723affafeaaf38ab214f2b0c7230e24d62cbb0a32225"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/LH_RMD_X8_Pro_MIR8_MIR1__1__1.npz",
+   "dst": "data/robot/mesh/LH_RMD_X8_Pro_MIR8_MIR1__1__1.npz",
+   "bytes": 959041,
+   "sha256": "e055469506936dd774df99d2b10db6b86da23828d8ff0c9fb93a923d6d03ce0c"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/LH_RMD_X8_Pro_MIR8_MIR1__3__1.npz",
+   "dst": "data/robot/mesh/LH_RMD_X8_Pro_MIR8_MIR1__3__1.npz",
+   "bytes": 1496101,
+   "sha256": "165c0a4fc647796269c02225c0e8dea897dc43ec81b2f2482f579a3537fbbe24"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/LH_shoulder_ex_al_interface_1.npz",
+   "dst": "data/robot/mesh/LH_shoulder_ex_al_interface_1.npz",
+   "bytes": 2341052,
+   "sha256": "7f55d7a0c63c7657683d14c445110f9460b704f30e9017bda8f4917ef6300f71"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/LL_210mm_tie_rod_v1_1.npz",
+   "dst": "data/robot/mesh/LL_210mm_tie_rod_v1_1.npz",
+   "bytes": 14171,
+   "sha256": "a3ffb377a5393488d969bafaa4cef6ece6507d73e17cda9f10b7475942a627a0"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/LL_290mm_tie_rod_v1_1.npz",
+   "dst": "data/robot/mesh/LL_290mm_tie_rod_v1_1.npz",
+   "bytes": 13952,
+   "sha256": "4a4befb93ae6e14678007e255c9e58fb0efe13f16e99d1c14753ea38d1d430a0"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/LL_basis_left_1.npz",
+   "dst": "data/robot/mesh/LL_basis_left_1.npz",
+   "bytes": 132835,
+   "sha256": "6a091bc742ff46c4908412fefb4cd40fb053ce146e1da9945743c487ec0d4c7e"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/LL_bearingstrap_1.npz",
+   "dst": "data/robot/mesh/LL_bearingstrap_1.npz",
+   "bytes": 711802,
+   "sha256": "b0f9d41dce88491e7226210a4a9196a96bbfb3324d04045d19f87b667a981473"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/LL_bearingstrap_inner_thigh_1.npz",
+   "dst": "data/robot/mesh/LL_bearingstrap_inner_thigh_1.npz",
+   "bytes": 919587,
+   "sha256": "e2595494f9a0ef7e5be849271ee7e628b2149a2bee3485d306aae711c6329727"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/LL_calf_motor_driver_ext_1.npz",
+   "dst": "data/robot/mesh/LL_calf_motor_driver_ext_1.npz",
+   "bytes": 125726,
+   "sha256": "15eb1def12f60f8f0cf2e353ca0f7123cfd831dbca55938b8335e0719e82db66"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/LL_calf_motor_driver_ext_2.npz",
+   "dst": "data/robot/mesh/LL_calf_motor_driver_ext_2.npz",
+   "bytes": 126903,
+   "sha256": "feaf8778854e03209685ffbdeeb87ab731493b8ddfe158ebf235374d40d42e81"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/LL_double_bracket_10deg_MIR_MIR_MIR_1.npz",
+   "dst": "data/robot/mesh/LL_double_bracket_10deg_MIR_MIR_MIR_1.npz",
+   "bytes": 2900838,
+   "sha256": "8221034f495d51f1698357046ba1459b93b6d0894a7898d09bcbea87d6811e89"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/LL_RMD_X10_S2_MIR4__3_Stator_1.npz",
+   "dst": "data/robot/mesh/LL_RMD_X10_S2_MIR4__3_Stator_1.npz",
+   "bytes": 1512724,
+   "sha256": "b7fe96c8370ddb11632ed4b7c15781c0a1432aaa24badbfc2c8baaec722fb451"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/LL_RMD_X10_S2_MIR4Rotor_1.npz",
+   "dst": "data/robot/mesh/LL_RMD_X10_S2_MIR4Rotor_1.npz",
+   "bytes": 1385788,
+   "sha256": "e5a4b144fcbc2d92691d8edea275de30fe6a677c3084577fb18628acea3ad739"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/LL_skateboard_bearing__13__1.npz",
+   "dst": "data/robot/mesh/LL_skateboard_bearing__13__1.npz",
+   "bytes": 254894,
+   "sha256": "6f4175f90b1162c7f9eebac3b3d90cdb299f553f78dac1a3e8f76004fd227fe4"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/LL_skateboard_bearing__14__1.npz",
+   "dst": "data/robot/mesh/LL_skateboard_bearing__14__1.npz",
+   "bytes": 258039,
+   "sha256": "88f96b2bff9603639a18dd2e4975c9385025376cfca3f1ca022dcc84ed720ac8"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/LL_skateboard_bearing__16__1.npz",
+   "dst": "data/robot/mesh/LL_skateboard_bearing__16__1.npz",
+   "bytes": 103066,
+   "sha256": "275d8e5959135a67da66bcbf058efdb41f24fd41ce63ffe2a4478a6bd818147a"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/LL_skateboard_bearing__20__1.npz",
+   "dst": "data/robot/mesh/LL_skateboard_bearing__20__1.npz",
+   "bytes": 103033,
+   "sha256": "2e35a74a299998e94c0f97d7a4bd1e7e5969f736567572c6173ccd73d065b054"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/LL_skateboard_bearing_left_2.npz",
+   "dst": "data/robot/mesh/LL_skateboard_bearing_left_2.npz",
+   "bytes": 1670171,
+   "sha256": "ba4d6532c7f3d54d2e24193aa887ddc5156d857f5a9e462f04c813a84ca8bff6"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/PG_RMD_X10_S2_MIR4__1_Rotor_1.npz",
+   "dst": "data/robot/mesh/PG_RMD_X10_S2_MIR4__1_Rotor_1.npz",
+   "bytes": 1535896,
+   "sha256": "c75ea4c73e39b9dc0deda6d93776ac50becd8e22dfcfb935631fc58972035d8f"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/PG_RMD_X10_S2_MIR4__2_Rotor_1.npz",
+   "dst": "data/robot/mesh/PG_RMD_X10_S2_MIR4__2_Rotor_1.npz",
+   "bytes": 1551222,
+   "sha256": "52c20d03e19d129f3f62e4bd28bb93ed27270cfae1b1cbb13e31c943ca0090f2"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/PG_RMD_X10_V3__1_Rotor_1.npz",
+   "dst": "data/robot/mesh/PG_RMD_X10_V3__1_Rotor_1.npz",
+   "bytes": 648437,
+   "sha256": "f1d8fce7965850665b30ff222eb44e38b94671f144447aab64ca6d88878b0aca"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/PG_RMD_X10_V3Rotor_1.npz",
+   "dst": "data/robot/mesh/PG_RMD_X10_V3Rotor_1.npz",
+   "bytes": 606938,
+   "sha256": "a1eaf92afab0bef653eb557a44760776b87c1fdb7b569bb103a2b638f731f301"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/RH_6mm_bearing__4__1.npz",
+   "dst": "data/robot/mesh/RH_6mm_bearing__4__1.npz",
+   "bytes": 785911,
+   "sha256": "61d7ab5a70aa9d8b8ac22d59b43db8f5a94c9f4f001e7216d36d6406ac0a033a"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/RH_6mm_bearing__9__1.npz",
+   "dst": "data/robot/mesh/RH_6mm_bearing__9__1.npz",
+   "bytes": 268089,
+   "sha256": "1e21b7df977ca999d60ffd84c21d7b856f6f1f29aab5608c5671b136dbd3f5d5"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/RH_bicep_1.npz",
+   "dst": "data/robot/mesh/RH_bicep_1.npz",
+   "bytes": 86970,
+   "sha256": "ad82a47c70a85d68ee29cb20c30ffeed2e9f55307cb3b95c961c15a840c1336c"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/RH_bicep_motor_mate_1.npz",
+   "dst": "data/robot/mesh/RH_bicep_motor_mate_1.npz",
+   "bytes": 54006,
+   "sha256": "f9c7e8265ab36b1442fd0c0d48b9fd4725d2e08f4f7fa703ddcbee0173c43bae"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/RH_elbow_rear_hanger_1.npz",
+   "dst": "data/robot/mesh/RH_elbow_rear_hanger_1.npz",
+   "bytes": 112644,
+   "sha256": "876c892934d7f02896355a31893e143dc1bc8ef9afd1f5877b401d78b5320eac"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/RH_elbow_rear_hanger__1__1.npz",
+   "dst": "data/robot/mesh/RH_elbow_rear_hanger__1__1.npz",
+   "bytes": 113049,
+   "sha256": "0cb804a5fed243597d16a7aa9983ccb70c7d632dcf5e4e0e1ce81127c9022d7e"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/RH_RMD_X8_Pro_MIR8_MIR1__1__1.npz",
+   "dst": "data/robot/mesh/RH_RMD_X8_Pro_MIR8_MIR1__1__1.npz",
+   "bytes": 959148,
+   "sha256": "6bd1336d54d8eb8492ce75c6f94e7273fb835b17fd223ba880efaf17a3175729"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/RH_RMD_X8_Pro_MIR8_MIR1__3__1.npz",
+   "dst": "data/robot/mesh/RH_RMD_X8_Pro_MIR8_MIR1__3__1.npz",
+   "bytes": 1508189,
+   "sha256": "4570a5db277939737eff4b34ef56336a5e6c60063ebe0489125b0a6bda257501"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/RH_shoulder_ex_al_interface_1.npz",
+   "dst": "data/robot/mesh/RH_shoulder_ex_al_interface_1.npz",
+   "bytes": 2345932,
+   "sha256": "d044051b65953dcdce72840ad8378a7b7018ff74b5089994674617f98ca036ef"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/RL_210mm_tie_rod_v1_1.npz",
+   "dst": "data/robot/mesh/RL_210mm_tie_rod_v1_1.npz",
+   "bytes": 14182,
+   "sha256": "1e1add611e0fc93be87229b88c0898cfe25ba19f9fe5ec631be9b58fbc8cccef"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/RL_290mm_tie_rod_v1_1.npz",
+   "dst": "data/robot/mesh/RL_290mm_tie_rod_v1_1.npz",
+   "bytes": 13935,
+   "sha256": "dbc6c05ba462b70b97af58ddaea039158598c512c994df47c33c5425af532ceb"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/RL_basis_left_1.npz",
+   "dst": "data/robot/mesh/RL_basis_left_1.npz",
+   "bytes": 133024,
+   "sha256": "451f90e8b211c82e05f85ce63da70c269bf652dfcc0ec3a2c32952866f1d7aa0"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/RL_bearingstrap_1.npz",
+   "dst": "data/robot/mesh/RL_bearingstrap_1.npz",
+   "bytes": 711479,
+   "sha256": "c45afa9c4775f420f25e747ea3490f3abc4b0476140dc9b93513989c5c613c8f"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/RL_bearingstrap_inner_thigh_1.npz",
+   "dst": "data/robot/mesh/RL_bearingstrap_inner_thigh_1.npz",
+   "bytes": 919515,
+   "sha256": "a6b3ae8030e6cd55a223c4f16e62633953f2d6899979811f71a081afc28050c7"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/RL_calf_motor_driver_ext_1.npz",
+   "dst": "data/robot/mesh/RL_calf_motor_driver_ext_1.npz",
+   "bytes": 125451,
+   "sha256": "ab13457705b9166f8e319bbd746a63f7a66350ad0c7b5ce4891ec84f02320cd4"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/RL_calf_motor_driver_ext_2.npz",
+   "dst": "data/robot/mesh/RL_calf_motor_driver_ext_2.npz",
+   "bytes": 126706,
+   "sha256": "735b613ff423b1991ea7ecd241194ec56895bb0b144b97dcde9430c447d24535"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/RL_double_bracket_10deg_MIR_MIR_MIR_1.npz",
+   "dst": "data/robot/mesh/RL_double_bracket_10deg_MIR_MIR_MIR_1.npz",
+   "bytes": 2902978,
+   "sha256": "596c52f3472e63b837e856d7eb9b7f9eae4c0d95623e7561e6cd78e3dcebd81e"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/RL_RMD_X10_S2_MIR4__3_Stator_1.npz",
+   "dst": "data/robot/mesh/RL_RMD_X10_S2_MIR4__3_Stator_1.npz",
+   "bytes": 1514528,
+   "sha256": "d6d7b848bd6b3598b1822d12ee7064908844ac70e9a34e30ece3f894ba3362f4"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/RL_RMD_X10_S2_MIR4Rotor_1.npz",
+   "dst": "data/robot/mesh/RL_RMD_X10_S2_MIR4Rotor_1.npz",
+   "bytes": 1387296,
+   "sha256": "55229951f262ce0286143ffcda9348553465fbab8a78e91ba05cd20c19721e36"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/RL_skateboard_bearing__13__1.npz",
+   "dst": "data/robot/mesh/RL_skateboard_bearing__13__1.npz",
+   "bytes": 253481,
+   "sha256": "b5fc6700986132c1e380907e5fdacdf58aa380a8716b2ec6b2c610143dcb852a"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/RL_skateboard_bearing__14__1.npz",
+   "dst": "data/robot/mesh/RL_skateboard_bearing__14__1.npz",
+   "bytes": 259398,
+   "sha256": "9db2dbf897d59c27f561bc0b06340fe20d0d16b323cf4df917d32f8e881d6cde"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/RL_skateboard_bearing__16__1.npz",
+   "dst": "data/robot/mesh/RL_skateboard_bearing__16__1.npz",
+   "bytes": 102984,
+   "sha256": "64dab7c811ae8a2d5fa4b22d56524adb955d617d148128c9d06baf442cfebaf2"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/RL_skateboard_bearing__20__1.npz",
+   "dst": "data/robot/mesh/RL_skateboard_bearing__20__1.npz",
+   "bytes": 102684,
+   "sha256": "b7f20dfa55646005074a33549999fec7b799684e8bba923ad851488e4f60fa74"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/RL_skateboard_bearing_left_2.npz",
+   "dst": "data/robot/mesh/RL_skateboard_bearing_left_2.npz",
+   "bytes": 1669310,
+   "sha256": "ea6f65197d02c87f8507ef2f020aad901382170f82e844051a2ac2e7b0c7d9c9"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/torso_RMD_X10__1_Rotor_1.npz",
+   "dst": "data/robot/mesh/torso_RMD_X10__1_Rotor_1.npz",
+   "bytes": 536891,
+   "sha256": "f410923c88e7f0a6b3b4dac8fbbc968a2ce935f0955fb8f4df998d146a32ffec"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/torso_RMD_X10Rotot_1.npz",
+   "dst": "data/robot/mesh/torso_RMD_X10Rotot_1.npz",
+   "bytes": 537268,
+   "sha256": "d8ca4c5564b035d7234681dcc13b11e84fa997983fc65ccc46296b66516cb124"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh/world.npz",
+   "dst": "data/robot/mesh/world.npz",
+   "bytes": 16212262,
+   "sha256": "95f5dcdbbc75747ac5568af01df24893af0d13ac2ad17c0319dce8e8c10cdfd2"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh_hi/LH_shoulder_ex_al_interface_1.npz",
+   "dst": "data/robot/mesh_hi/LH_shoulder_ex_al_interface_1.npz",
+   "bytes": 16313929,
+   "sha256": "e3b7c2070b1dba97b9c1d408b72a9f1f14851e28edacd7106575ba51115b1f88"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh_hi/RH_shoulder_ex_al_interface_1.npz",
+   "dst": "data/robot/mesh_hi/RH_shoulder_ex_al_interface_1.npz",
+   "bytes": 15987123,
+   "sha256": "a3718b482802fddd04c5c4ca189a1a0f7508ae9aa026fffeadbb8235bc3b51e0"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh_servo/LH_shoulder_ex_al_interface_1.npz",
+   "dst": "data/robot/mesh_servo/LH_shoulder_ex_al_interface_1.npz",
+   "bytes": 1794917,
+   "sha256": "8c5d0e88202e259e9eaf3f29e6d5e57cd5c86f02c239644c8d8455edb714be82"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/mesh_servo/RH_shoulder_ex_al_interface_1.npz",
+   "dst": "data/robot/mesh_servo/RH_shoulder_ex_al_interface_1.npz",
+   "bytes": 1802464,
+   "sha256": "34ec28a1d24d1e361d9d184b2cc716df96067846ed3f36fd2de90e6108c02ded"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/poses_ankleL.npz",
+   "dst": "data/robot/poses_ankleL.npz",
+   "bytes": 66624,
+   "sha256": "1b8cc32ba90187769bea79667b9da97dba9a865cce2699c5952aea8dd929df5f"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/poses_ankleR.npz",
+   "dst": "data/robot/poses_ankleR.npz",
+   "bytes": 67076,
+   "sha256": "ba91c50e6364e90ef7bbc5d5d716665044e0739631cd5d88807c6d6f90630417"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/poses_elbowL.npz",
+   "dst": "data/robot/poses_elbowL.npz",
+   "bytes": 11154,
+   "sha256": "d32f031b581e6b87b327be331439711ddacedbdfdfb7a821ae1a628113c17c4b"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/poses_elbowR.npz",
+   "dst": "data/robot/poses_elbowR.npz",
+   "bytes": 10664,
+   "sha256": "9a02459d73dff3eab6c2aab682c429aea105309a9c9430d6cfba1dd01f35f7fe"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/poses_hipL.npz",
+   "dst": "data/robot/poses_hipL.npz",
+   "bytes": 183517,
+   "sha256": "a4eadb5c196a60ddbcaa952225658dfe1cec38adb98c4901befa951cb75371b2"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/poses_hipR.npz",
+   "dst": "data/robot/poses_hipR.npz",
+   "bytes": 183660,
+   "sha256": "7b9c6c2dff072941db7770e54e1aaaaf58fcb9c4844d573965a0526825edaf23"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/poses_kneeL.npz",
+   "dst": "data/robot/poses_kneeL.npz",
+   "bytes": 17588,
+   "sha256": "3406e76d8a3457e3e8c8ca4b447f1630298d6f2066bf87c689b924f1bcd73683"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/poses_kneeR.npz",
+   "dst": "data/robot/poses_kneeR.npz",
+   "bytes": 17517,
+   "sha256": "bde05348abf34415b677b003b48d6b81679a53fc2405de59985a9b9773cd4ae9"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/poses_shoulderL.npz",
+   "dst": "data/robot/poses_shoulderL.npz",
+   "bytes": 172670,
+   "sha256": "26437836141b657b3707da9b0efa067c6a79ca79d42d771e1c210682ae1dd830"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/poses_shoulderR.npz",
+   "dst": "data/robot/poses_shoulderR.npz",
+   "bytes": 172462,
+   "sha256": "01871158f84def282b7b908f4999a75902faa04014657aecd97c95a21fd9e495"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/poses_wristL.npz",
+   "dst": "data/robot/poses_wristL.npz",
+   "bytes": 8105,
+   "sha256": "b11bb8854ec884de1bd62b533cb2c2329fb9b9b057d057120c6343b09d003aef"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot/poses_wristR.npz",
+   "dst": "data/robot/poses_wristR.npz",
+   "bytes": 8036,
+   "sha256": "c9d31f8db6ba6645c7c5e294368c8db532e343e821d6efff64841c003a353b9c"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/bodies.json",
+   "dst": "data/robot_final/bodies.json",
+   "bytes": 98642,
+   "sha256": "2904f5f68b5775f3629d70147373b9cd0c9356efd7a961e048ca05988555be2b"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/joints.json",
+   "dst": "data/robot_final/joints.json",
+   "bytes": 60970,
+   "sha256": "8829ad2ceb45745269667fdf86ff42a7331b5528c385fd45ff351da68fdd2c9b"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/head_10mm_ujoint_base_1.npz",
+   "dst": "data/robot_final/mesh/head_10mm_ujoint_base_1.npz",
+   "bytes": 110711,
+   "sha256": "101c935759ed012e8ba2cfdad3a9085b51f9c46ab216a6756cdf16a23724d10f"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/head_10mm_ujoint_base__1__1.npz",
+   "dst": "data/robot_final/mesh/head_10mm_ujoint_base__1__1.npz",
+   "bytes": 111984,
+   "sha256": "b729a0f9d7377fa146e38dfe6da66cf224f71b231cc90068a915d3ca801c0595"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/head_10mm_ujoint_base__2__1.npz",
+   "dst": "data/robot_final/mesh/head_10mm_ujoint_base__2__1.npz",
+   "bytes": 111846,
+   "sha256": "1eeb179e8cdc9958fd475230f9334e020282737fd9a2bbde780c8d8a669f5f2b"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/head_10mm_ujoint_base__4__1.npz",
+   "dst": "data/robot_final/mesh/head_10mm_ujoint_base__4__1.npz",
+   "bytes": 111148,
+   "sha256": "c76b1ba7cb50787350feed14a9e0f903b9a3b0047442863fce68955bdb009b73"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/head_10mm_ujoint_base__5__1.npz",
+   "dst": "data/robot_final/mesh/head_10mm_ujoint_base__5__1.npz",
+   "bytes": 111120,
+   "sha256": "a13c44b039ab6e734b45acd8ab748acc3e3aecab68675f865d2993ed52312369"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/head_5mm_ujoint_base_1.npz",
+   "dst": "data/robot_final/mesh/head_5mm_ujoint_base_1.npz",
+   "bytes": 70691,
+   "sha256": "9e3abf6b7e5400dc413c6c49adbfc0e455ec78c837a5a18c15eb42cb62bb41c1"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/head_5mm_ujoint_base__1__1.npz",
+   "dst": "data/robot_final/mesh/head_5mm_ujoint_base__1__1.npz",
+   "bytes": 70513,
+   "sha256": "5245ec655862a295e6e637199289250ec3daeea2c8811c161514ef30bd047810"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/head_5mm_ujoint_base__2__1.npz",
+   "dst": "data/robot_final/mesh/head_5mm_ujoint_base__2__1.npz",
+   "bytes": 70608,
+   "sha256": "cc874cd147f3c05d8706e1cf652deec515a8bda926e2a789a5f6c88d53240171"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/head_5mm_ujoint_base__3__1.npz",
+   "dst": "data/robot_final/mesh/head_5mm_ujoint_base__3__1.npz",
+   "bytes": 70641,
+   "sha256": "cbaf8c66ecf0059956edad58207e2359a38e7b4d96ce5e0b5603316b2d673d52"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/head_5mm_ujoint_base__4__1.npz",
+   "dst": "data/robot_final/mesh/head_5mm_ujoint_base__4__1.npz",
+   "bytes": 70475,
+   "sha256": "57e25a9c37f26f16cf0d09cfdbbedd21038f50b3e0dbd8cc46703070e8bbfa00"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/head_5mm_ujoint_base__5__1.npz",
+   "dst": "data/robot_final/mesh/head_5mm_ujoint_base__5__1.npz",
+   "bytes": 70815,
+   "sha256": "86760fe66f19ec0db44c4f1d55a157ec04915f13dc5a6fe6d32a2009d5443c09"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/head_8mm_ujoint_base__1__1.npz",
+   "dst": "data/robot_final/mesh/head_8mm_ujoint_base__1__1.npz",
+   "bytes": 66434,
+   "sha256": "0dae684cbcf891268b7daf6dd94252ea8d66948627f0503e8637e26ee188ead0"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/head_8mm_ujoint_base__2__1.npz",
+   "dst": "data/robot_final/mesh/head_8mm_ujoint_base__2__1.npz",
+   "bytes": 67002,
+   "sha256": "5e981c8ba0b26d2f64812f63a768740950cd8b73760d66abdd0589b4b9f57fb7"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/head_8mm_ujoint_base__3__1.npz",
+   "dst": "data/robot_final/mesh/head_8mm_ujoint_base__3__1.npz",
+   "bytes": 68125,
+   "sha256": "e455ef1992ea94dd7534343ace2dba2e6873b1d30bb8fd10b6ae0c8a94284616"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/head_8mm_ujoint_base__4__1.npz",
+   "dst": "data/robot_final/mesh/head_8mm_ujoint_base__4__1.npz",
+   "bytes": 66985,
+   "sha256": "5a11d4d0a12252bcaa8ba468431aa49d08a1ea6a8c5405aeab3c3ef4100aa184"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/head_8mm_ujoint_base__5__1.npz",
+   "dst": "data/robot_final/mesh/head_8mm_ujoint_base__5__1.npz",
+   "bytes": 66999,
+   "sha256": "160cfd348145870c0eca70bb9eaed57a2f68d9c60cab43468aee025971b7381c"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/head_8mm_ujoint_base__6__1.npz",
+   "dst": "data/robot_final/mesh/head_8mm_ujoint_base__6__1.npz",
+   "bytes": 67126,
+   "sha256": "02193702969f9ebb21ceecf56968d74b08bd095e6dc8264f10ed84ff0bcb7467"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/head_screw_reciever_1.npz",
+   "dst": "data/robot_final/mesh/head_screw_reciever_1.npz",
+   "bytes": 193984,
+   "sha256": "d9f211d01e01e2054be8286508d4ecd145817f810030246e3ea05404913b922e"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/head_screw_reciever__1__1.npz",
+   "dst": "data/robot_final/mesh/head_screw_reciever__1__1.npz",
+   "bytes": 192625,
+   "sha256": "58589d5ff139024e5740aa1d59a181be73e328dbd28a17652a52bae9d7e37fad"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/head_screw_reciever__2__1.npz",
+   "dst": "data/robot_final/mesh/head_screw_reciever__2__1.npz",
+   "bytes": 196658,
+   "sha256": "b8c29760841f5cef73b70efe3746266f545ee328d7d614b5aeb5b8c69675fcd2"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/head_screw_reciever__3__1.npz",
+   "dst": "data/robot_final/mesh/head_screw_reciever__3__1.npz",
+   "bytes": 195535,
+   "sha256": "384edec4b91de46fcfa224613283c36bfff268ecc26ee3568d3f6604d379bc67"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/head_screw_reciever__4__1.npz",
+   "dst": "data/robot_final/mesh/head_screw_reciever__4__1.npz",
+   "bytes": 192325,
+   "sha256": "bf0e21e66abb77762ebd7026667f75a24e78f4d78fde2ce065a13993653d9ce5"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/head_screw_reciever__5__1.npz",
+   "dst": "data/robot_final/mesh/head_screw_reciever__5__1.npz",
+   "bytes": 191861,
+   "sha256": "65a763abcfc3ff21a1f7f0f68c123ff04999eb67b9498ed794551c5c5a5c8c13"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/head_u_joint_center_1.npz",
+   "dst": "data/robot_final/mesh/head_u_joint_center_1.npz",
+   "bytes": 21222,
+   "sha256": "6aa20e9ad69b355c4d765550dfefc5bb502bb5a524c85b473b9ccfa114f86b79"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/head_u_joint_center__10__1.npz",
+   "dst": "data/robot_final/mesh/head_u_joint_center__10__1.npz",
+   "bytes": 20844,
+   "sha256": "9c5fb6563e2297803df6e9c52a246870a1369410d526d64884af61ca3af842b3"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/head_u_joint_center__11__1.npz",
+   "dst": "data/robot_final/mesh/head_u_joint_center__11__1.npz",
+   "bytes": 20577,
+   "sha256": "d2202e3190a07dd97333000ed3b5ac745d32b2b5d210061c23e7b145f3d859f7"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/head_u_joint_center__1__1.npz",
+   "dst": "data/robot_final/mesh/head_u_joint_center__1__1.npz",
+   "bytes": 20225,
+   "sha256": "105923baeba39ee25568dad2efb07d5a99126464b91338360c63cea119a13b2e"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/head_u_joint_center__2__1.npz",
+   "dst": "data/robot_final/mesh/head_u_joint_center__2__1.npz",
+   "bytes": 20210,
+   "sha256": "a5902eff76549eb094fd02c56ab351ca1ba18653f4ae894fc1015b2d074b45c6"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/head_u_joint_center__3__1.npz",
+   "dst": "data/robot_final/mesh/head_u_joint_center__3__1.npz",
+   "bytes": 20234,
+   "sha256": "fd86e0f1268ea1980a87978dee0ee9e2515e1be3dcc0c75aa38f765f7383f57b"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/head_u_joint_center__4__1.npz",
+   "dst": "data/robot_final/mesh/head_u_joint_center__4__1.npz",
+   "bytes": 20638,
+   "sha256": "ac6a202a6e8893daba9a930dde998ea954f751d30667e3643f35f985552fc61a"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/head_u_joint_center__5__1.npz",
+   "dst": "data/robot_final/mesh/head_u_joint_center__5__1.npz",
+   "bytes": 20107,
+   "sha256": "6ae0bf5c1cbe52a3876a89365e034fb9b6786d8caaa47e069f49e85964379155"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/head_u_joint_center__6__1.npz",
+   "dst": "data/robot_final/mesh/head_u_joint_center__6__1.npz",
+   "bytes": 20625,
+   "sha256": "e27513076826e0ddb4edcf730b204eaa84164f8b3a8679e32ee5c8048636c38c"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/head_u_joint_center__7__1.npz",
+   "dst": "data/robot_final/mesh/head_u_joint_center__7__1.npz",
+   "bytes": 20791,
+   "sha256": "53d6e305b70e36c535cbe595e2f1cb068d775aa36623d3c5c04a29bf69fc09be"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/head_u_joint_center__8__1.npz",
+   "dst": "data/robot_final/mesh/head_u_joint_center__8__1.npz",
+   "bytes": 18872928,
+   "sha256": "aff799dea088d15112b18e2a6eec10f6f6ece6ac6c48cb9ddd15a644c444e351"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/head_u_joint_center__9__1.npz",
+   "dst": "data/robot_final/mesh/head_u_joint_center__9__1.npz",
+   "bytes": 21220,
+   "sha256": "b35f8bf468dc58d700515ae8888522aa48052858cc78b1a833d74e46cbcc8a06"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/LH_6mm_bearing__4__1.npz",
+   "dst": "data/robot_final/mesh/LH_6mm_bearing__4__1.npz",
+   "bytes": 786394,
+   "sha256": "063fabab740c61ac917fbed8fbb5cbf07896dc2cd15305b0edd207c5436eb481"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/LH_6mm_bearing__9__1.npz",
+   "dst": "data/robot_final/mesh/LH_6mm_bearing__9__1.npz",
+   "bytes": 227614,
+   "sha256": "d0a14b7a1cca92300969b52f953ed955e47b6de044317341148e8bc5ff4d3984"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/LH_bicep_1.npz",
+   "dst": "data/robot_final/mesh/LH_bicep_1.npz",
+   "bytes": 87238,
+   "sha256": "ee27002b304bb47c261d896471f9d61794aa05ece351666045b82b57b332b399"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/LH_bicep_motor_mate_1.npz",
+   "dst": "data/robot_final/mesh/LH_bicep_motor_mate_1.npz",
+   "bytes": 53943,
+   "sha256": "b03eee6e1d1bc50ee197bb769ca8472ce9edeb58a9126df6a3644915281e0582"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/LH_elbow_rear_hanger_1.npz",
+   "dst": "data/robot_final/mesh/LH_elbow_rear_hanger_1.npz",
+   "bytes": 98477,
+   "sha256": "990d5a242b8bea3e734ef58c79fde45d41b03d98507e85494a6c8136c0f7523d"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/LH_elbow_rear_hanger__1__1.npz",
+   "dst": "data/robot_final/mesh/LH_elbow_rear_hanger__1__1.npz",
+   "bytes": 98887,
+   "sha256": "5c1983cb16b5f2a69884723affafeaaf38ab214f2b0c7230e24d62cbb0a32225"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/LH_RMD_X8_Pro_MIR8_MIR1__1__1.npz",
+   "dst": "data/robot_final/mesh/LH_RMD_X8_Pro_MIR8_MIR1__1__1.npz",
+   "bytes": 650150,
+   "sha256": "9e472a3435b8291f7dd695a5c1b98e9bc0a85d864792377282fd890c3cf25f4b"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/LH_RMD_X8_Pro_MIR8_MIR1__3__1.npz",
+   "dst": "data/robot_final/mesh/LH_RMD_X8_Pro_MIR8_MIR1__3__1.npz",
+   "bytes": 1206279,
+   "sha256": "deaf3b434fb7a99813c2d13429d5867a7867a31189ff1692856dd0b50842ccbd"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/LH_shoulder_ex_al_interface_1.npz",
+   "dst": "data/robot_final/mesh/LH_shoulder_ex_al_interface_1.npz",
+   "bytes": 2341052,
+   "sha256": "7f55d7a0c63c7657683d14c445110f9460b704f30e9017bda8f4917ef6300f71"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/LL_210mm_tie_rod_v1_1.npz",
+   "dst": "data/robot_final/mesh/LL_210mm_tie_rod_v1_1.npz",
+   "bytes": 14171,
+   "sha256": "a3ffb377a5393488d969bafaa4cef6ece6507d73e17cda9f10b7475942a627a0"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/LL_290mm_tie_rod_v1_1.npz",
+   "dst": "data/robot_final/mesh/LL_290mm_tie_rod_v1_1.npz",
+   "bytes": 13952,
+   "sha256": "4a4befb93ae6e14678007e255c9e58fb0efe13f16e99d1c14753ea38d1d430a0"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/LL_basis_left_1.npz",
+   "dst": "data/robot_final/mesh/LL_basis_left_1.npz",
+   "bytes": 132835,
+   "sha256": "6a091bc742ff46c4908412fefb4cd40fb053ce146e1da9945743c487ec0d4c7e"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/LL_bearingstrap_1.npz",
+   "dst": "data/robot_final/mesh/LL_bearingstrap_1.npz",
+   "bytes": 711802,
+   "sha256": "b0f9d41dce88491e7226210a4a9196a96bbfb3324d04045d19f87b667a981473"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/LL_bearingstrap_inner_thigh_1.npz",
+   "dst": "data/robot_final/mesh/LL_bearingstrap_inner_thigh_1.npz",
+   "bytes": 919587,
+   "sha256": "e2595494f9a0ef7e5be849271ee7e628b2149a2bee3485d306aae711c6329727"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/LL_calf_motor_driver_ext_1.npz",
+   "dst": "data/robot_final/mesh/LL_calf_motor_driver_ext_1.npz",
+   "bytes": 125726,
+   "sha256": "15eb1def12f60f8f0cf2e353ca0f7123cfd831dbca55938b8335e0719e82db66"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/LL_calf_motor_driver_ext_2.npz",
+   "dst": "data/robot_final/mesh/LL_calf_motor_driver_ext_2.npz",
+   "bytes": 126903,
+   "sha256": "feaf8778854e03209685ffbdeeb87ab731493b8ddfe158ebf235374d40d42e81"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/LL_double_bracket_10deg_MIR_MIR_MIR_1.npz",
+   "dst": "data/robot_final/mesh/LL_double_bracket_10deg_MIR_MIR_MIR_1.npz",
+   "bytes": 2125774,
+   "sha256": "eae0789a4057d43129a081b783e8ec74351114b4e9aaaf80a6019999eee4d211"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/LL_RMD_X10_S2_MIR4__3_Stator_1.npz",
+   "dst": "data/robot_final/mesh/LL_RMD_X10_S2_MIR4__3_Stator_1.npz",
+   "bytes": 1110493,
+   "sha256": "3a159540f716d9c432fd018431ae81466b82242c1cc975ba1b8d92c2d24e125c"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/LL_RMD_X10_S2_MIR4Rotor_1.npz",
+   "dst": "data/robot_final/mesh/LL_RMD_X10_S2_MIR4Rotor_1.npz",
+   "bytes": 1362859,
+   "sha256": "53770ac1dd0e2078a2ffae87ede7b9a48d781bffc15bfc58531b0fbcfe5defed"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/LL_skateboard_bearing__13__1.npz",
+   "dst": "data/robot_final/mesh/LL_skateboard_bearing__13__1.npz",
+   "bytes": 254894,
+   "sha256": "6f4175f90b1162c7f9eebac3b3d90cdb299f553f78dac1a3e8f76004fd227fe4"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/LL_skateboard_bearing__14__1.npz",
+   "dst": "data/robot_final/mesh/LL_skateboard_bearing__14__1.npz",
+   "bytes": 258039,
+   "sha256": "88f96b2bff9603639a18dd2e4975c9385025376cfca3f1ca022dcc84ed720ac8"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/LL_skateboard_bearing__16__1.npz",
+   "dst": "data/robot_final/mesh/LL_skateboard_bearing__16__1.npz",
+   "bytes": 103066,
+   "sha256": "275d8e5959135a67da66bcbf058efdb41f24fd41ce63ffe2a4478a6bd818147a"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/LL_skateboard_bearing__20__1.npz",
+   "dst": "data/robot_final/mesh/LL_skateboard_bearing__20__1.npz",
+   "bytes": 103033,
+   "sha256": "2e35a74a299998e94c0f97d7a4bd1e7e5969f736567572c6173ccd73d065b054"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/LL_skateboard_bearing_left_2.npz",
+   "dst": "data/robot_final/mesh/LL_skateboard_bearing_left_2.npz",
+   "bytes": 1670171,
+   "sha256": "ba4d6532c7f3d54d2e24193aa887ddc5156d857f5a9e462f04c813a84ca8bff6"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/PG_RMD_X10_S2_MIR4__1_Rotor_1.npz",
+   "dst": "data/robot_final/mesh/PG_RMD_X10_S2_MIR4__1_Rotor_1.npz",
+   "bytes": 1234252,
+   "sha256": "afec5a47a05cabbc7c31f085c0b1cd16b92237af11f77102703eee5986e6e246"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/PG_RMD_X10_S2_MIR4__2_Rotor_1.npz",
+   "dst": "data/robot_final/mesh/PG_RMD_X10_S2_MIR4__2_Rotor_1.npz",
+   "bytes": 1250593,
+   "sha256": "a34c55e05f5cc87aba292268ed2e71cf09c6f9d8ed00625e66e3e9fada106684"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/PG_RMD_X10_V3__1_Rotor_1.npz",
+   "dst": "data/robot_final/mesh/PG_RMD_X10_V3__1_Rotor_1.npz",
+   "bytes": 515762,
+   "sha256": "c69a475da6304c79c7b7656c6612fa6aef9a578e6ecec0a01ee245173dd81207"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/PG_RMD_X10_V3Rotor_1.npz",
+   "dst": "data/robot_final/mesh/PG_RMD_X10_V3Rotor_1.npz",
+   "bytes": 473366,
+   "sha256": "9648a0a6437099a7a57acfdb30c3867fa4d0991a19e2858402101aa0283e3319"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/RH_6mm_bearing__4__1.npz",
+   "dst": "data/robot_final/mesh/RH_6mm_bearing__4__1.npz",
+   "bytes": 785911,
+   "sha256": "61d7ab5a70aa9d8b8ac22d59b43db8f5a94c9f4f001e7216d36d6406ac0a033a"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/RH_6mm_bearing__9__1.npz",
+   "dst": "data/robot_final/mesh/RH_6mm_bearing__9__1.npz",
+   "bytes": 268089,
+   "sha256": "1e21b7df977ca999d60ffd84c21d7b856f6f1f29aab5608c5671b136dbd3f5d5"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/RH_bicep_1.npz",
+   "dst": "data/robot_final/mesh/RH_bicep_1.npz",
+   "bytes": 86970,
+   "sha256": "ad82a47c70a85d68ee29cb20c30ffeed2e9f55307cb3b95c961c15a840c1336c"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/RH_bicep_motor_mate_1.npz",
+   "dst": "data/robot_final/mesh/RH_bicep_motor_mate_1.npz",
+   "bytes": 54006,
+   "sha256": "f9c7e8265ab36b1442fd0c0d48b9fd4725d2e08f4f7fa703ddcbee0173c43bae"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/RH_elbow_rear_hanger_1.npz",
+   "dst": "data/robot_final/mesh/RH_elbow_rear_hanger_1.npz",
+   "bytes": 112644,
+   "sha256": "876c892934d7f02896355a31893e143dc1bc8ef9afd1f5877b401d78b5320eac"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/RH_elbow_rear_hanger__1__1.npz",
+   "dst": "data/robot_final/mesh/RH_elbow_rear_hanger__1__1.npz",
+   "bytes": 113049,
+   "sha256": "0cb804a5fed243597d16a7aa9983ccb70c7d632dcf5e4e0e1ce81127c9022d7e"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/RH_RMD_X8_Pro_MIR8_MIR1__1__1.npz",
+   "dst": "data/robot_final/mesh/RH_RMD_X8_Pro_MIR8_MIR1__1__1.npz",
+   "bytes": 649855,
+   "sha256": "3ab4548eec5f022935ecda52e81fc67e3e4520e7ea4d85d6e1a91fc191d95397"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/RH_RMD_X8_Pro_MIR8_MIR1__3__1.npz",
+   "dst": "data/robot_final/mesh/RH_RMD_X8_Pro_MIR8_MIR1__3__1.npz",
+   "bytes": 1218310,
+   "sha256": "42ee37f4d7f20240c5b85ff95c90322edeedce9fdaaa032b9cdb478b275bb31a"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/RH_shoulder_ex_al_interface_1.npz",
+   "dst": "data/robot_final/mesh/RH_shoulder_ex_al_interface_1.npz",
+   "bytes": 2345932,
+   "sha256": "d044051b65953dcdce72840ad8378a7b7018ff74b5089994674617f98ca036ef"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/RL_210mm_tie_rod_v1_1.npz",
+   "dst": "data/robot_final/mesh/RL_210mm_tie_rod_v1_1.npz",
+   "bytes": 14182,
+   "sha256": "1e1add611e0fc93be87229b88c0898cfe25ba19f9fe5ec631be9b58fbc8cccef"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/RL_290mm_tie_rod_v1_1.npz",
+   "dst": "data/robot_final/mesh/RL_290mm_tie_rod_v1_1.npz",
+   "bytes": 13935,
+   "sha256": "dbc6c05ba462b70b97af58ddaea039158598c512c994df47c33c5425af532ceb"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/RL_basis_left_1.npz",
+   "dst": "data/robot_final/mesh/RL_basis_left_1.npz",
+   "bytes": 133024,
+   "sha256": "451f90e8b211c82e05f85ce63da70c269bf652dfcc0ec3a2c32952866f1d7aa0"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/RL_bearingstrap_1.npz",
+   "dst": "data/robot_final/mesh/RL_bearingstrap_1.npz",
+   "bytes": 711479,
+   "sha256": "c45afa9c4775f420f25e747ea3490f3abc4b0476140dc9b93513989c5c613c8f"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/RL_bearingstrap_inner_thigh_1.npz",
+   "dst": "data/robot_final/mesh/RL_bearingstrap_inner_thigh_1.npz",
+   "bytes": 919515,
+   "sha256": "a6b3ae8030e6cd55a223c4f16e62633953f2d6899979811f71a081afc28050c7"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/RL_calf_motor_driver_ext_1.npz",
+   "dst": "data/robot_final/mesh/RL_calf_motor_driver_ext_1.npz",
+   "bytes": 125451,
+   "sha256": "ab13457705b9166f8e319bbd746a63f7a66350ad0c7b5ce4891ec84f02320cd4"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/RL_calf_motor_driver_ext_2.npz",
+   "dst": "data/robot_final/mesh/RL_calf_motor_driver_ext_2.npz",
+   "bytes": 126706,
+   "sha256": "735b613ff423b1991ea7ecd241194ec56895bb0b144b97dcde9430c447d24535"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/RL_double_bracket_10deg_MIR_MIR_MIR_1.npz",
+   "dst": "data/robot_final/mesh/RL_double_bracket_10deg_MIR_MIR_MIR_1.npz",
+   "bytes": 2126539,
+   "sha256": "7e1ae65665ba2217d4c3fd457021f13f7616c98b0e6d56a593c5734874ceeef7"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/RL_RMD_X10_S2_MIR4__3_Stator_1.npz",
+   "dst": "data/robot_final/mesh/RL_RMD_X10_S2_MIR4__3_Stator_1.npz",
+   "bytes": 1112985,
+   "sha256": "8e0d5cea7024b9e83c578bcef229627b0f32f20db413978fb76c4a8a3f83cb0d"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/RL_RMD_X10_S2_MIR4Rotor_1.npz",
+   "dst": "data/robot_final/mesh/RL_RMD_X10_S2_MIR4Rotor_1.npz",
+   "bytes": 1364252,
+   "sha256": "a090119938d9a1505609f813000ae1d4beba62b06c281769e4887653e7c0b4db"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/RL_skateboard_bearing__13__1.npz",
+   "dst": "data/robot_final/mesh/RL_skateboard_bearing__13__1.npz",
+   "bytes": 253481,
+   "sha256": "b5fc6700986132c1e380907e5fdacdf58aa380a8716b2ec6b2c610143dcb852a"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/RL_skateboard_bearing__14__1.npz",
+   "dst": "data/robot_final/mesh/RL_skateboard_bearing__14__1.npz",
+   "bytes": 259398,
+   "sha256": "9db2dbf897d59c27f561bc0b06340fe20d0d16b323cf4df917d32f8e881d6cde"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/RL_skateboard_bearing__16__1.npz",
+   "dst": "data/robot_final/mesh/RL_skateboard_bearing__16__1.npz",
+   "bytes": 102984,
+   "sha256": "64dab7c811ae8a2d5fa4b22d56524adb955d617d148128c9d06baf442cfebaf2"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/RL_skateboard_bearing__20__1.npz",
+   "dst": "data/robot_final/mesh/RL_skateboard_bearing__20__1.npz",
+   "bytes": 102684,
+   "sha256": "b7f20dfa55646005074a33549999fec7b799684e8bba923ad851488e4f60fa74"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/RL_skateboard_bearing_left_2.npz",
+   "dst": "data/robot_final/mesh/RL_skateboard_bearing_left_2.npz",
+   "bytes": 1669310,
+   "sha256": "ea6f65197d02c87f8507ef2f020aad901382170f82e844051a2ac2e7b0c7d9c9"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/torso_RMD_X10__1_Rotor_1.npz",
+   "dst": "data/robot_final/mesh/torso_RMD_X10__1_Rotor_1.npz",
+   "bytes": 452949,
+   "sha256": "0bf397abaa9930a7a0c9b94b27a10ed46cbd1d1c4125ae37c9177044f58a6a47"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/torso_RMD_X10Rotot_1.npz",
+   "dst": "data/robot_final/mesh/torso_RMD_X10Rotot_1.npz",
+   "bytes": 453246,
+   "sha256": "c4b36989ae99b9347bd47cd3f96bd05924c4ebf5fbfe517139158a3cc1be812a"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh/world.npz",
+   "dst": "data/robot_final/mesh/world.npz",
+   "bytes": 15568170,
+   "sha256": "e18a07804ae294b742a11d85633c80d45f196f7ddfa813b7204a3da4e1f9d2fe"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh_hi/LH_shoulder_ex_al_interface_1.npz",
+   "dst": "data/robot_final/mesh_hi/LH_shoulder_ex_al_interface_1.npz",
+   "bytes": 16313929,
+   "sha256": "e3b7c2070b1dba97b9c1d408b72a9f1f14851e28edacd7106575ba51115b1f88"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/mesh_hi/RH_shoulder_ex_al_interface_1.npz",
+   "dst": "data/robot_final/mesh_hi/RH_shoulder_ex_al_interface_1.npz",
+   "bytes": 15987123,
+   "sha256": "a3718b482802fddd04c5c4ca189a1a0f7508ae9aa026fffeadbb8235bc3b51e0"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final/SWAP.txt",
+   "dst": "data/robot_final/SWAP.txt",
+   "bytes": 1916,
+   "sha256": "6a7d165511c5f08ebcc743b87b99328675f13f63fe93ff5eb6a709b3a0f48113"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/bodies.json",
+   "dst": "data/robot_final2/bodies.json",
+   "bytes": 99371,
+   "sha256": "80d4b5925d7189c40fb0444a9913079aef8f91d2e74b3b788b169d217b20d5c6"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/joints.json",
+   "dst": "data/robot_final2/joints.json",
+   "bytes": 60970,
+   "sha256": "8829ad2ceb45745269667fdf86ff42a7331b5528c385fd45ff351da68fdd2c9b"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/head_10mm_ujoint_base_1.npz",
+   "dst": "data/robot_final2/mesh/head_10mm_ujoint_base_1.npz",
+   "bytes": 110711,
+   "sha256": "101c935759ed012e8ba2cfdad3a9085b51f9c46ab216a6756cdf16a23724d10f"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/head_10mm_ujoint_base__1__1.npz",
+   "dst": "data/robot_final2/mesh/head_10mm_ujoint_base__1__1.npz",
+   "bytes": 111984,
+   "sha256": "b729a0f9d7377fa146e38dfe6da66cf224f71b231cc90068a915d3ca801c0595"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/head_10mm_ujoint_base__2__1.npz",
+   "dst": "data/robot_final2/mesh/head_10mm_ujoint_base__2__1.npz",
+   "bytes": 111846,
+   "sha256": "1eeb179e8cdc9958fd475230f9334e020282737fd9a2bbde780c8d8a669f5f2b"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/head_10mm_ujoint_base__4__1.npz",
+   "dst": "data/robot_final2/mesh/head_10mm_ujoint_base__4__1.npz",
+   "bytes": 111148,
+   "sha256": "c76b1ba7cb50787350feed14a9e0f903b9a3b0047442863fce68955bdb009b73"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/head_10mm_ujoint_base__5__1.npz",
+   "dst": "data/robot_final2/mesh/head_10mm_ujoint_base__5__1.npz",
+   "bytes": 111120,
+   "sha256": "a13c44b039ab6e734b45acd8ab748acc3e3aecab68675f865d2993ed52312369"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/head_5mm_ujoint_base_1.npz",
+   "dst": "data/robot_final2/mesh/head_5mm_ujoint_base_1.npz",
+   "bytes": 70691,
+   "sha256": "9e3abf6b7e5400dc413c6c49adbfc0e455ec78c837a5a18c15eb42cb62bb41c1"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/head_5mm_ujoint_base__1__1.npz",
+   "dst": "data/robot_final2/mesh/head_5mm_ujoint_base__1__1.npz",
+   "bytes": 70513,
+   "sha256": "5245ec655862a295e6e637199289250ec3daeea2c8811c161514ef30bd047810"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/head_5mm_ujoint_base__2__1.npz",
+   "dst": "data/robot_final2/mesh/head_5mm_ujoint_base__2__1.npz",
+   "bytes": 70608,
+   "sha256": "cc874cd147f3c05d8706e1cf652deec515a8bda926e2a789a5f6c88d53240171"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/head_5mm_ujoint_base__3__1.npz",
+   "dst": "data/robot_final2/mesh/head_5mm_ujoint_base__3__1.npz",
+   "bytes": 70641,
+   "sha256": "cbaf8c66ecf0059956edad58207e2359a38e7b4d96ce5e0b5603316b2d673d52"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/head_5mm_ujoint_base__4__1.npz",
+   "dst": "data/robot_final2/mesh/head_5mm_ujoint_base__4__1.npz",
+   "bytes": 70475,
+   "sha256": "57e25a9c37f26f16cf0d09cfdbbedd21038f50b3e0dbd8cc46703070e8bbfa00"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/head_5mm_ujoint_base__5__1.npz",
+   "dst": "data/robot_final2/mesh/head_5mm_ujoint_base__5__1.npz",
+   "bytes": 70815,
+   "sha256": "86760fe66f19ec0db44c4f1d55a157ec04915f13dc5a6fe6d32a2009d5443c09"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/head_8mm_ujoint_base__1__1.npz",
+   "dst": "data/robot_final2/mesh/head_8mm_ujoint_base__1__1.npz",
+   "bytes": 66434,
+   "sha256": "0dae684cbcf891268b7daf6dd94252ea8d66948627f0503e8637e26ee188ead0"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/head_8mm_ujoint_base__2__1.npz",
+   "dst": "data/robot_final2/mesh/head_8mm_ujoint_base__2__1.npz",
+   "bytes": 67002,
+   "sha256": "5e981c8ba0b26d2f64812f63a768740950cd8b73760d66abdd0589b4b9f57fb7"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/head_8mm_ujoint_base__3__1.npz",
+   "dst": "data/robot_final2/mesh/head_8mm_ujoint_base__3__1.npz",
+   "bytes": 68125,
+   "sha256": "e455ef1992ea94dd7534343ace2dba2e6873b1d30bb8fd10b6ae0c8a94284616"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/head_8mm_ujoint_base__4__1.npz",
+   "dst": "data/robot_final2/mesh/head_8mm_ujoint_base__4__1.npz",
+   "bytes": 66985,
+   "sha256": "5a11d4d0a12252bcaa8ba468431aa49d08a1ea6a8c5405aeab3c3ef4100aa184"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/head_8mm_ujoint_base__5__1.npz",
+   "dst": "data/robot_final2/mesh/head_8mm_ujoint_base__5__1.npz",
+   "bytes": 66999,
+   "sha256": "160cfd348145870c0eca70bb9eaed57a2f68d9c60cab43468aee025971b7381c"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/head_8mm_ujoint_base__6__1.npz",
+   "dst": "data/robot_final2/mesh/head_8mm_ujoint_base__6__1.npz",
+   "bytes": 67126,
+   "sha256": "02193702969f9ebb21ceecf56968d74b08bd095e6dc8264f10ed84ff0bcb7467"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/head_screw_reciever_1.npz",
+   "dst": "data/robot_final2/mesh/head_screw_reciever_1.npz",
+   "bytes": 193984,
+   "sha256": "d9f211d01e01e2054be8286508d4ecd145817f810030246e3ea05404913b922e"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/head_screw_reciever__1__1.npz",
+   "dst": "data/robot_final2/mesh/head_screw_reciever__1__1.npz",
+   "bytes": 192625,
+   "sha256": "58589d5ff139024e5740aa1d59a181be73e328dbd28a17652a52bae9d7e37fad"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/head_screw_reciever__2__1.npz",
+   "dst": "data/robot_final2/mesh/head_screw_reciever__2__1.npz",
+   "bytes": 196658,
+   "sha256": "b8c29760841f5cef73b70efe3746266f545ee328d7d614b5aeb5b8c69675fcd2"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/head_screw_reciever__3__1.npz",
+   "dst": "data/robot_final2/mesh/head_screw_reciever__3__1.npz",
+   "bytes": 195535,
+   "sha256": "384edec4b91de46fcfa224613283c36bfff268ecc26ee3568d3f6604d379bc67"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/head_screw_reciever__4__1.npz",
+   "dst": "data/robot_final2/mesh/head_screw_reciever__4__1.npz",
+   "bytes": 192325,
+   "sha256": "bf0e21e66abb77762ebd7026667f75a24e78f4d78fde2ce065a13993653d9ce5"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/head_screw_reciever__5__1.npz",
+   "dst": "data/robot_final2/mesh/head_screw_reciever__5__1.npz",
+   "bytes": 191861,
+   "sha256": "65a763abcfc3ff21a1f7f0f68c123ff04999eb67b9498ed794551c5c5a5c8c13"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/head_u_joint_center_1.npz",
+   "dst": "data/robot_final2/mesh/head_u_joint_center_1.npz",
+   "bytes": 21222,
+   "sha256": "6aa20e9ad69b355c4d765550dfefc5bb502bb5a524c85b473b9ccfa114f86b79"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/head_u_joint_center__10__1.npz",
+   "dst": "data/robot_final2/mesh/head_u_joint_center__10__1.npz",
+   "bytes": 20844,
+   "sha256": "9c5fb6563e2297803df6e9c52a246870a1369410d526d64884af61ca3af842b3"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/head_u_joint_center__11__1.npz",
+   "dst": "data/robot_final2/mesh/head_u_joint_center__11__1.npz",
+   "bytes": 20577,
+   "sha256": "d2202e3190a07dd97333000ed3b5ac745d32b2b5d210061c23e7b145f3d859f7"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/head_u_joint_center__1__1.npz",
+   "dst": "data/robot_final2/mesh/head_u_joint_center__1__1.npz",
+   "bytes": 20225,
+   "sha256": "105923baeba39ee25568dad2efb07d5a99126464b91338360c63cea119a13b2e"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/head_u_joint_center__2__1.npz",
+   "dst": "data/robot_final2/mesh/head_u_joint_center__2__1.npz",
+   "bytes": 20210,
+   "sha256": "a5902eff76549eb094fd02c56ab351ca1ba18653f4ae894fc1015b2d074b45c6"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/head_u_joint_center__3__1.npz",
+   "dst": "data/robot_final2/mesh/head_u_joint_center__3__1.npz",
+   "bytes": 20234,
+   "sha256": "fd86e0f1268ea1980a87978dee0ee9e2515e1be3dcc0c75aa38f765f7383f57b"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/head_u_joint_center__4__1.npz",
+   "dst": "data/robot_final2/mesh/head_u_joint_center__4__1.npz",
+   "bytes": 20638,
+   "sha256": "ac6a202a6e8893daba9a930dde998ea954f751d30667e3643f35f985552fc61a"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/head_u_joint_center__5__1.npz",
+   "dst": "data/robot_final2/mesh/head_u_joint_center__5__1.npz",
+   "bytes": 20107,
+   "sha256": "6ae0bf5c1cbe52a3876a89365e034fb9b6786d8caaa47e069f49e85964379155"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/head_u_joint_center__6__1.npz",
+   "dst": "data/robot_final2/mesh/head_u_joint_center__6__1.npz",
+   "bytes": 20625,
+   "sha256": "e27513076826e0ddb4edcf730b204eaa84164f8b3a8679e32ee5c8048636c38c"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/head_u_joint_center__7__1.npz",
+   "dst": "data/robot_final2/mesh/head_u_joint_center__7__1.npz",
+   "bytes": 20791,
+   "sha256": "53d6e305b70e36c535cbe595e2f1cb068d775aa36623d3c5c04a29bf69fc09be"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/head_u_joint_center__8__1.npz",
+   "dst": "data/robot_final2/mesh/head_u_joint_center__8__1.npz",
+   "bytes": 18872928,
+   "sha256": "aff799dea088d15112b18e2a6eec10f6f6ece6ac6c48cb9ddd15a644c444e351"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/head_u_joint_center__9__1.npz",
+   "dst": "data/robot_final2/mesh/head_u_joint_center__9__1.npz",
+   "bytes": 21220,
+   "sha256": "b35f8bf468dc58d700515ae8888522aa48052858cc78b1a833d74e46cbcc8a06"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/LH_6mm_bearing__4__1.npz",
+   "dst": "data/robot_final2/mesh/LH_6mm_bearing__4__1.npz",
+   "bytes": 786394,
+   "sha256": "063fabab740c61ac917fbed8fbb5cbf07896dc2cd15305b0edd207c5436eb481"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/LH_6mm_bearing__9__1.npz",
+   "dst": "data/robot_final2/mesh/LH_6mm_bearing__9__1.npz",
+   "bytes": 227614,
+   "sha256": "d0a14b7a1cca92300969b52f953ed955e47b6de044317341148e8bc5ff4d3984"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/LH_bicep_1.npz",
+   "dst": "data/robot_final2/mesh/LH_bicep_1.npz",
+   "bytes": 87238,
+   "sha256": "ee27002b304bb47c261d896471f9d61794aa05ece351666045b82b57b332b399"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/LH_bicep_motor_mate_1.npz",
+   "dst": "data/robot_final2/mesh/LH_bicep_motor_mate_1.npz",
+   "bytes": 448026,
+   "sha256": "378062075d005a39abfbbbe664a6332f1719eb4f40b1eb5668fbf3fc28128d73"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/LH_elbow_rear_hanger_1.npz",
+   "dst": "data/robot_final2/mesh/LH_elbow_rear_hanger_1.npz",
+   "bytes": 98477,
+   "sha256": "990d5a242b8bea3e734ef58c79fde45d41b03d98507e85494a6c8136c0f7523d"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/LH_elbow_rear_hanger__1__1.npz",
+   "dst": "data/robot_final2/mesh/LH_elbow_rear_hanger__1__1.npz",
+   "bytes": 98887,
+   "sha256": "5c1983cb16b5f2a69884723affafeaaf38ab214f2b0c7230e24d62cbb0a32225"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/LH_RMD_X8_Pro_MIR8_MIR1__1__1.npz",
+   "dst": "data/robot_final2/mesh/LH_RMD_X8_Pro_MIR8_MIR1__1__1.npz",
+   "bytes": 1280246,
+   "sha256": "09ab51ac6876652dbd59519f4642d50cae39a865ce815e5081c35a2cd8132e24"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/LH_RMD_X8_Pro_MIR8_MIR1__3__1.npz",
+   "dst": "data/robot_final2/mesh/LH_RMD_X8_Pro_MIR8_MIR1__3__1.npz",
+   "bytes": 2058349,
+   "sha256": "201360257368bbbb367132a4a40f10245d33033bae637a81611d8742c47cade4"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/LH_shoulder_ex_al_interface_1.npz",
+   "dst": "data/robot_final2/mesh/LH_shoulder_ex_al_interface_1.npz",
+   "bytes": 2341052,
+   "sha256": "7f55d7a0c63c7657683d14c445110f9460b704f30e9017bda8f4917ef6300f71"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/LL_210mm_tie_rod_v1_1.npz",
+   "dst": "data/robot_final2/mesh/LL_210mm_tie_rod_v1_1.npz",
+   "bytes": 14526,
+   "sha256": "1a64438cbdec5608856f08323cfb52fbf0178d1730315c915de4652e20f366c6"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/LL_290mm_tie_rod_v1_1.npz",
+   "dst": "data/robot_final2/mesh/LL_290mm_tie_rod_v1_1.npz",
+   "bytes": 13952,
+   "sha256": "4a4befb93ae6e14678007e255c9e58fb0efe13f16e99d1c14753ea38d1d430a0"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/LL_basis_left_1.npz",
+   "dst": "data/robot_final2/mesh/LL_basis_left_1.npz",
+   "bytes": 132835,
+   "sha256": "6a091bc742ff46c4908412fefb4cd40fb053ce146e1da9945743c487ec0d4c7e"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/LL_bearingstrap_1.npz",
+   "dst": "data/robot_final2/mesh/LL_bearingstrap_1.npz",
+   "bytes": 711802,
+   "sha256": "b0f9d41dce88491e7226210a4a9196a96bbfb3324d04045d19f87b667a981473"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/LL_bearingstrap_inner_thigh_1.npz",
+   "dst": "data/robot_final2/mesh/LL_bearingstrap_inner_thigh_1.npz",
+   "bytes": 919587,
+   "sha256": "e2595494f9a0ef7e5be849271ee7e628b2149a2bee3485d306aae711c6329727"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/LL_calf_motor_driver_ext_1.npz",
+   "dst": "data/robot_final2/mesh/LL_calf_motor_driver_ext_1.npz",
+   "bytes": 517813,
+   "sha256": "a8d5c6d9ee18ecbf71d26e917101b28dfa2c6dea7339ce6e231f279fbdc70b3f"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/LL_calf_motor_driver_ext_2.npz",
+   "dst": "data/robot_final2/mesh/LL_calf_motor_driver_ext_2.npz",
+   "bytes": 515722,
+   "sha256": "0e563d619b55054ced8649b613765cee802a8f99c68e93d60f408d8987c8558b"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/LL_double_bracket_10deg_MIR_MIR_MIR_1.npz",
+   "dst": "data/robot_final2/mesh/LL_double_bracket_10deg_MIR_MIR_MIR_1.npz",
+   "bytes": 2984014,
+   "sha256": "98c228d98d10be506e7a5e14afc4d892cc7b22eb33e4659c993a256820c04d86"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/LL_RMD_X10_S2_MIR4__3_Stator_1.npz",
+   "dst": "data/robot_final2/mesh/LL_RMD_X10_S2_MIR4__3_Stator_1.npz",
+   "bytes": 2273622,
+   "sha256": "7701e15cb73f78184f3352cb74baa0ee58e27d50b647bfb952dceb5d9560aca0"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/LL_RMD_X10_S2_MIR4Rotor_1.npz",
+   "dst": "data/robot_final2/mesh/LL_RMD_X10_S2_MIR4Rotor_1.npz",
+   "bytes": 1781434,
+   "sha256": "eaacd6c9729f4ed89d6286882185663fc9edefacc6309cf0490c60943bb176a1"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/LL_skateboard_bearing__13__1.npz",
+   "dst": "data/robot_final2/mesh/LL_skateboard_bearing__13__1.npz",
+   "bytes": 254894,
+   "sha256": "6f4175f90b1162c7f9eebac3b3d90cdb299f553f78dac1a3e8f76004fd227fe4"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/LL_skateboard_bearing__14__1.npz",
+   "dst": "data/robot_final2/mesh/LL_skateboard_bearing__14__1.npz",
+   "bytes": 258039,
+   "sha256": "88f96b2bff9603639a18dd2e4975c9385025376cfca3f1ca022dcc84ed720ac8"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/LL_skateboard_bearing__16__1.npz",
+   "dst": "data/robot_final2/mesh/LL_skateboard_bearing__16__1.npz",
+   "bytes": 103066,
+   "sha256": "275d8e5959135a67da66bcbf058efdb41f24fd41ce63ffe2a4478a6bd818147a"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/LL_skateboard_bearing__20__1.npz",
+   "dst": "data/robot_final2/mesh/LL_skateboard_bearing__20__1.npz",
+   "bytes": 103033,
+   "sha256": "2e35a74a299998e94c0f97d7a4bd1e7e5969f736567572c6173ccd73d065b054"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/LL_skateboard_bearing_left_2.npz",
+   "dst": "data/robot_final2/mesh/LL_skateboard_bearing_left_2.npz",
+   "bytes": 1670171,
+   "sha256": "ba4d6532c7f3d54d2e24193aa887ddc5156d857f5a9e462f04c813a84ca8bff6"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/PG_RMD_X10_S2_MIR4__1_Rotor_1.npz",
+   "dst": "data/robot_final2/mesh/PG_RMD_X10_S2_MIR4__1_Rotor_1.npz",
+   "bytes": 2118378,
+   "sha256": "1cfef32ded0fddcc01ae6a5c46c236d542b883837a9e9bbde4834993c10ac6cd"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/PG_RMD_X10_S2_MIR4__2_Rotor_1.npz",
+   "dst": "data/robot_final2/mesh/PG_RMD_X10_S2_MIR4__2_Rotor_1.npz",
+   "bytes": 2115761,
+   "sha256": "03c26d40b66f4d28254a703d5b498614dd248a3f2b98df69fd6fc76644cbc507"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/PG_RMD_X10_V3__1_Rotor_1.npz",
+   "dst": "data/robot_final2/mesh/PG_RMD_X10_V3__1_Rotor_1.npz",
+   "bytes": 1331275,
+   "sha256": "426f5d61c52803bf886da012197a0a79069d7690c52f11488b0d9d7eead1e8cc"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/PG_RMD_X10_V3Rotor_1.npz",
+   "dst": "data/robot_final2/mesh/PG_RMD_X10_V3Rotor_1.npz",
+   "bytes": 1177635,
+   "sha256": "dcfc91e562d3c330b9cbf8073699bf3dc12ae3f1b97a6178ae5d335eef7392c4"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/RH_6mm_bearing__4__1.npz",
+   "dst": "data/robot_final2/mesh/RH_6mm_bearing__4__1.npz",
+   "bytes": 785911,
+   "sha256": "61d7ab5a70aa9d8b8ac22d59b43db8f5a94c9f4f001e7216d36d6406ac0a033a"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/RH_6mm_bearing__9__1.npz",
+   "dst": "data/robot_final2/mesh/RH_6mm_bearing__9__1.npz",
+   "bytes": 268089,
+   "sha256": "1e21b7df977ca999d60ffd84c21d7b856f6f1f29aab5608c5671b136dbd3f5d5"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/RH_bicep_1.npz",
+   "dst": "data/robot_final2/mesh/RH_bicep_1.npz",
+   "bytes": 86970,
+   "sha256": "ad82a47c70a85d68ee29cb20c30ffeed2e9f55307cb3b95c961c15a840c1336c"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/RH_bicep_motor_mate_1.npz",
+   "dst": "data/robot_final2/mesh/RH_bicep_motor_mate_1.npz",
+   "bytes": 447091,
+   "sha256": "66c237fb83d54969d3fe6d2513ca52d047d4c7c96a59c211b5cd3b540da3fd5d"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/RH_elbow_rear_hanger_1.npz",
+   "dst": "data/robot_final2/mesh/RH_elbow_rear_hanger_1.npz",
+   "bytes": 112644,
+   "sha256": "876c892934d7f02896355a31893e143dc1bc8ef9afd1f5877b401d78b5320eac"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/RH_elbow_rear_hanger__1__1.npz",
+   "dst": "data/robot_final2/mesh/RH_elbow_rear_hanger__1__1.npz",
+   "bytes": 113049,
+   "sha256": "0cb804a5fed243597d16a7aa9983ccb70c7d632dcf5e4e0e1ce81127c9022d7e"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/RH_RMD_X8_Pro_MIR8_MIR1__1__1.npz",
+   "dst": "data/robot_final2/mesh/RH_RMD_X8_Pro_MIR8_MIR1__1__1.npz",
+   "bytes": 1278411,
+   "sha256": "d707de5538ee760a9ebe0d2e58a60502078773f0876a337a8917fe3678a369b6"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/RH_RMD_X8_Pro_MIR8_MIR1__3__1.npz",
+   "dst": "data/robot_final2/mesh/RH_RMD_X8_Pro_MIR8_MIR1__3__1.npz",
+   "bytes": 2043486,
+   "sha256": "576abbbbb459c5983fceb52d99f7fca96427c8c2e46a42d2861ef72aeb14ae8c"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/RH_shoulder_ex_al_interface_1.npz",
+   "dst": "data/robot_final2/mesh/RH_shoulder_ex_al_interface_1.npz",
+   "bytes": 2345932,
+   "sha256": "d044051b65953dcdce72840ad8378a7b7018ff74b5089994674617f98ca036ef"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/RL_210mm_tie_rod_v1_1.npz",
+   "dst": "data/robot_final2/mesh/RL_210mm_tie_rod_v1_1.npz",
+   "bytes": 14530,
+   "sha256": "c9ea90fbb670db54b7a42b5d8e8b93d1b59289b99f61eb22f8dcbbf7cb709468"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/RL_290mm_tie_rod_v1_1.npz",
+   "dst": "data/robot_final2/mesh/RL_290mm_tie_rod_v1_1.npz",
+   "bytes": 13935,
+   "sha256": "dbc6c05ba462b70b97af58ddaea039158598c512c994df47c33c5425af532ceb"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/RL_basis_left_1.npz",
+   "dst": "data/robot_final2/mesh/RL_basis_left_1.npz",
+   "bytes": 133024,
+   "sha256": "451f90e8b211c82e05f85ce63da70c269bf652dfcc0ec3a2c32952866f1d7aa0"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/RL_bearingstrap_1.npz",
+   "dst": "data/robot_final2/mesh/RL_bearingstrap_1.npz",
+   "bytes": 711479,
+   "sha256": "c45afa9c4775f420f25e747ea3490f3abc4b0476140dc9b93513989c5c613c8f"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/RL_bearingstrap_inner_thigh_1.npz",
+   "dst": "data/robot_final2/mesh/RL_bearingstrap_inner_thigh_1.npz",
+   "bytes": 919515,
+   "sha256": "a6b3ae8030e6cd55a223c4f16e62633953f2d6899979811f71a081afc28050c7"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/RL_calf_motor_driver_ext_1.npz",
+   "dst": "data/robot_final2/mesh/RL_calf_motor_driver_ext_1.npz",
+   "bytes": 514947,
+   "sha256": "bdb0905817f10f6d8cddc4c2c52883927eb8e5da3f97f7220db952a2b05c4fe5"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/RL_calf_motor_driver_ext_2.npz",
+   "dst": "data/robot_final2/mesh/RL_calf_motor_driver_ext_2.npz",
+   "bytes": 514907,
+   "sha256": "3341945172eb3e05fbd84e5eae812a92286741e4ceb886ad227c7d8143bf114d"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/RL_double_bracket_10deg_MIR_MIR_MIR_1.npz",
+   "dst": "data/robot_final2/mesh/RL_double_bracket_10deg_MIR_MIR_MIR_1.npz",
+   "bytes": 3005161,
+   "sha256": "878efb35f5e5b53580d660df48644223ff7986ceea61dd3be5cc0bb4ada5eebf"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/RL_RMD_X10_S2_MIR4__3_Stator_1.npz",
+   "dst": "data/robot_final2/mesh/RL_RMD_X10_S2_MIR4__3_Stator_1.npz",
+   "bytes": 2280995,
+   "sha256": "7432c86a669fad632ec367f054526d0c4db862c05a944a2d4cfac466d4c29e3b"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/RL_RMD_X10_S2_MIR4Rotor_1.npz",
+   "dst": "data/robot_final2/mesh/RL_RMD_X10_S2_MIR4Rotor_1.npz",
+   "bytes": 1777329,
+   "sha256": "7892aa04b4d66d513436e89e1bb2a02bbf519f1866c15032f49a89d5ff48791a"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/RL_skateboard_bearing__13__1.npz",
+   "dst": "data/robot_final2/mesh/RL_skateboard_bearing__13__1.npz",
+   "bytes": 253481,
+   "sha256": "b5fc6700986132c1e380907e5fdacdf58aa380a8716b2ec6b2c610143dcb852a"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/RL_skateboard_bearing__14__1.npz",
+   "dst": "data/robot_final2/mesh/RL_skateboard_bearing__14__1.npz",
+   "bytes": 259398,
+   "sha256": "9db2dbf897d59c27f561bc0b06340fe20d0d16b323cf4df917d32f8e881d6cde"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/RL_skateboard_bearing__16__1.npz",
+   "dst": "data/robot_final2/mesh/RL_skateboard_bearing__16__1.npz",
+   "bytes": 102984,
+   "sha256": "64dab7c811ae8a2d5fa4b22d56524adb955d617d148128c9d06baf442cfebaf2"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/RL_skateboard_bearing__20__1.npz",
+   "dst": "data/robot_final2/mesh/RL_skateboard_bearing__20__1.npz",
+   "bytes": 102684,
+   "sha256": "b7f20dfa55646005074a33549999fec7b799684e8bba923ad851488e4f60fa74"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/RL_skateboard_bearing_left_2.npz",
+   "dst": "data/robot_final2/mesh/RL_skateboard_bearing_left_2.npz",
+   "bytes": 1669310,
+   "sha256": "ea6f65197d02c87f8507ef2f020aad901382170f82e844051a2ac2e7b0c7d9c9"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/torso_RMD_X10__1_Rotor_1.npz",
+   "dst": "data/robot_final2/mesh/torso_RMD_X10__1_Rotor_1.npz",
+   "bytes": 1200612,
+   "sha256": "ad8e523d423fc3f6df6d7f8427ff511a2222ee153609e6d6ce6219d64ad47e00"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/torso_RMD_X10Rotot_1.npz",
+   "dst": "data/robot_final2/mesh/torso_RMD_X10Rotot_1.npz",
+   "bytes": 1127049,
+   "sha256": "b5504ffb78c15084c31b0cabc15e0aa792211e613a80548b78f70d37282c80ce"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh/world.npz",
+   "dst": "data/robot_final2/mesh/world.npz",
+   "bytes": 17219457,
+   "sha256": "e207136b7f2135ace54ca08fcb55565e79c0e869e6e5ec676e26661104ca823c"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh_hi/LH_shoulder_ex_al_interface_1.npz",
+   "dst": "data/robot_final2/mesh_hi/LH_shoulder_ex_al_interface_1.npz",
+   "bytes": 16313929,
+   "sha256": "e3b7c2070b1dba97b9c1d408b72a9f1f14851e28edacd7106575ba51115b1f88"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/mesh_hi/RH_shoulder_ex_al_interface_1.npz",
+   "dst": "data/robot_final2/mesh_hi/RH_shoulder_ex_al_interface_1.npz",
+   "bytes": 15987123,
+   "sha256": "a3718b482802fddd04c5c4ca189a1a0f7508ae9aa026fffeadbb8235bc3b51e0"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/poses_ankleL.npz",
+   "dst": "data/robot_final2/poses_ankleL.npz",
+   "bytes": 66722,
+   "sha256": "7ca1c659532bd0241b71a7d53b42b6b689f0c3fb2329a0c15454b10a725f7061"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/poses_ankleR.npz",
+   "dst": "data/robot_final2/poses_ankleR.npz",
+   "bytes": 67513,
+   "sha256": "5a46895161fa53651a28d896167a79ce1b7762fa1fbaba5bf33eb15ee516d513"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/poses_elbowL.npz",
+   "dst": "data/robot_final2/poses_elbowL.npz",
+   "bytes": 11212,
+   "sha256": "d2ee4fe4c182bff655c919a81c168f8e30a15962bb5d20034c738ffeefecdf2c"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/poses_elbowR.npz",
+   "dst": "data/robot_final2/poses_elbowR.npz",
+   "bytes": 10681,
+   "sha256": "d12ac25a52bbf6436a171cc38bab3bf8d0e87b0a60b73bb8a92b7c06ca68b1f1"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/poses_hipL.npz",
+   "dst": "data/robot_final2/poses_hipL.npz",
+   "bytes": 183401,
+   "sha256": "c7cfff76e890e12c8acb2646cb08f97bc69ab10e8055297d9a75ac6b16962b3f"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/poses_hipR.npz",
+   "dst": "data/robot_final2/poses_hipR.npz",
+   "bytes": 183575,
+   "sha256": "9f6ec1970e68667ea2494e2926e65073740f654e73acdaaa31bd60e9f999e22a"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/poses_kneeL.npz",
+   "dst": "data/robot_final2/poses_kneeL.npz",
+   "bytes": 17599,
+   "sha256": "6401de8d159eada050c71178dc873acec1e9c19b0a8662d0b9c26d4501519ccb"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/poses_kneeR.npz",
+   "dst": "data/robot_final2/poses_kneeR.npz",
+   "bytes": 17611,
+   "sha256": "f6e2047936cfa3dd1b5d88bd62576ac0233002f765dd533776683723665e8ed8"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/poses_shoulderL.npz",
+   "dst": "data/robot_final2/poses_shoulderL.npz",
+   "bytes": 172656,
+   "sha256": "fdd043493643cf16d3ea4386c0fef06e2e48b2d91433f02c5b4d1a4bd392979b"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/poses_shoulderR.npz",
+   "dst": "data/robot_final2/poses_shoulderR.npz",
+   "bytes": 172460,
+   "sha256": "0aca0677b809e80ae77ea8a643a4c65b86c136abbde905077b1413a39371b92a"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/poses_wristL.npz",
+   "dst": "data/robot_final2/poses_wristL.npz",
+   "bytes": 8128,
+   "sha256": "5f6ef844593b1300f963204a24c1f4cd4708671e51a5c504571bedc080053a71"
+  },
+  {
+   "group": "robot",
+   "hf": "data/robot_final2/poses_wristR.npz",
+   "dst": "data/robot_final2/poses_wristR.npz",
+   "bytes": 8064,
+   "sha256": "818d45efe9a72915b3005424709f77776035724e06fc37a4444d9067aeac23ac"
+  },
+  {
+   "group": "robot",
+   "hf": "data/hand/hand_A.npz",
+   "dst": "data/hand/hand_A.npz",
+   "bytes": 15173053,
+   "sha256": "17cf1bb55db9e725614e438a0fbcacdba82bda80689065eddaa2618b007292a8"
+  },
+  {
+   "group": "robot",
+   "hf": "data/hand/hand_B.npz",
+   "dst": "data/hand/hand_B.npz",
+   "bytes": 14920114,
+   "sha256": "834288353ce685cfb73898811d90271c257078f8d769e995b2046bd3717e7f41"
+  },
+  {
+   "group": "robot",
+   "hf": "data/hand/hand_export.json",
+   "dst": "data/hand/hand_export.json",
+   "bytes": 66349,
+   "sha256": "026df6addd97c4de30add25b9bfaf7479c540b8f82c03405c70e76d24c821279"
+  },
+  {
+   "group": "motions",
+   "hf": "data/wbc/logs/calibrate_settle/usd_joint_frames.json",
+   "dst": "data/wbc/logs/calibrate_settle/usd_joint_frames.json",
+   "bytes": 148453,
+   "sha256": "035bdcc38c0ec4a6727e69c6ae43498bd7b152325a45b95f13c2cefd7bafd344"
+  },
+  {
+   "group": "motions",
+   "hf": "data/wbc/logs/web_motions/arm_circles/rollout.npz",
+   "dst": "data/wbc/logs/web_motions/arm_circles/rollout.npz",
+   "bytes": 1386925,
+   "sha256": "63903164fb7010ad157dd7b1d546e992916e3f8a42841effd0081babbe4d6fdd"
+  },
+  {
+   "group": "motions",
+   "hf": "data/wbc/logs/web_motions/arm_circles/summary.json",
+   "dst": "data/wbc/logs/web_motions/arm_circles/summary.json",
+   "bytes": 22646,
+   "sha256": "2df274a5bb866c5f4f9f194dc5b3f51de27e987359eda748f32f4a66c2602948"
+  },
+  {
+   "group": "motions",
+   "hf": "data/wbc/logs/web_motions/arm_circles/telemetry.npz",
+   "dst": "data/wbc/logs/web_motions/arm_circles/telemetry.npz",
+   "bytes": 935526,
+   "sha256": "26336ab02be2128455f87c5f8da4a870cc134393c499d4ec42ad893711274d7a"
+  },
+  {
+   "group": "motions",
+   "hf": "data/wbc/logs/web_motions/celebrate/rollout.npz",
+   "dst": "data/wbc/logs/web_motions/celebrate/rollout.npz",
+   "bytes": 1111418,
+   "sha256": "786244af47d96df42f3a620cb162dc869881c879375878db78755d95e4d8bbf9"
+  },
+  {
+   "group": "motions",
+   "hf": "data/wbc/logs/web_motions/celebrate/summary.json",
+   "dst": "data/wbc/logs/web_motions/celebrate/summary.json",
+   "bytes": 22633,
+   "sha256": "342c5687c66026a30d98e39d855736b96a99c35481c6226084a0c8ee219ee9b8"
+  },
+  {
+   "group": "motions",
+   "hf": "data/wbc/logs/web_motions/celebrate/telemetry.npz",
+   "dst": "data/wbc/logs/web_motions/celebrate/telemetry.npz",
+   "bytes": 750891,
+   "sha256": "7a7802083890c910207e3ac15940afb60b09164bc17a7658fcb6e3967a858654"
+  },
+  {
+   "group": "motions",
+   "hf": "data/wbc/logs/web_motions/cheer/rollout.npz",
+   "dst": "data/wbc/logs/web_motions/cheer/rollout.npz",
+   "bytes": 1115860,
+   "sha256": "27a3fc05ae6657c038edb9526ed48217f86f1154e754f0aabc0c1e46e9a17f5d"
+  },
+  {
+   "group": "motions",
+   "hf": "data/wbc/logs/web_motions/cheer/summary.json",
+   "dst": "data/wbc/logs/web_motions/cheer/summary.json",
+   "bytes": 22611,
+   "sha256": "e2b23e5989d32a110e5cc22a35cb13679f0c3892c386b46fa52ed9706ac4e3e4"
+  },
+  {
+   "group": "motions",
+   "hf": "data/wbc/logs/web_motions/cheer/telemetry.npz",
+   "dst": "data/wbc/logs/web_motions/cheer/telemetry.npz",
+   "bytes": 751564,
+   "sha256": "60d0d2999a69dd0c9e1ce35394d7e58e5c022c79edcde4e295e4e558816dc5cc"
+  },
+  {
+   "group": "motions",
+   "hf": "data/wbc/logs/web_motions/dance_step/rollout.npz",
+   "dst": "data/wbc/logs/web_motions/dance_step/rollout.npz",
+   "bytes": 1664070,
+   "sha256": "cc56094083ea5c7bb9aaaeb6ba28255bf5b0e0e5dc0bcaf589b3133b1fac559f"
+  },
+  {
+   "group": "motions",
+   "hf": "data/wbc/logs/web_motions/dance_step/summary.json",
+   "dst": "data/wbc/logs/web_motions/dance_step/summary.json",
+   "bytes": 22636,
+   "sha256": "6cf5d154b5695e2cb837ea49d7329164a0c6af4c8d145e8bc23bcbcf433b6b15"
+  },
+  {
+   "group": "motions",
+   "hf": "data/wbc/logs/web_motions/dance_step/telemetry.npz",
+   "dst": "data/wbc/logs/web_motions/dance_step/telemetry.npz",
+   "bytes": 1126673,
+   "sha256": "2503d58ad6f248a4b6348db16fb026fd11ea1ffb8dfe34152dec9d9ae53b225e"
+  },
+  {
+   "group": "motions",
+   "hf": "data/wbc/logs/web_motions/disco/rollout.npz",
+   "dst": "data/wbc/logs/web_motions/disco/rollout.npz",
+   "bytes": 1381783,
+   "sha256": "6775a36d30f7b64062a443e4a6916ca78cd5c7dcdaff659c168f627377dc13ac"
+  },
+  {
+   "group": "motions",
+   "hf": "data/wbc/logs/web_motions/disco/summary.json",
+   "dst": "data/wbc/logs/web_motions/disco/summary.json",
+   "bytes": 22608,
+   "sha256": "41b182f5f59809ce75d9e53b3621db6c6e40554d999ffe8cf70ad9dc231e49df"
+  },
+  {
+   "group": "motions",
+   "hf": "data/wbc/logs/web_motions/disco/telemetry.npz",
+   "dst": "data/wbc/logs/web_motions/disco/telemetry.npz",
+   "bytes": 936737,
+   "sha256": "2d8a325e578d641c01db2377f16dc0b3d51990f62a00ef945f06284bc2aa8389"
+  },
+  {
+   "group": "motions",
+   "hf": "data/wbc/logs/web_motions/jump/rollout.npz",
+   "dst": "data/wbc/logs/web_motions/jump/rollout.npz",
+   "bytes": 992192,
+   "sha256": "c507f1f6201ddc96826462654d90306119a40fd71da83f637e8c7600052687cd"
+  },
+  {
+   "group": "motions",
+   "hf": "data/wbc/logs/web_motions/jump/summary.json",
+   "dst": "data/wbc/logs/web_motions/jump/summary.json",
+   "bytes": 22677,
+   "sha256": "abffaad8700e76eb07ba71e5d96b92578b890e08f4435b23a557cc96aabd25b0"
+  },
+  {
+   "group": "motions",
+   "hf": "data/wbc/logs/web_motions/jump/telemetry.npz",
+   "dst": "data/wbc/logs/web_motions/jump/telemetry.npz",
+   "bytes": 670559,
+   "sha256": "530724c9b2204b35052b26877e53dfbd068a82a04adc78736a076db7f4a90b10"
+  },
+  {
+   "group": "motions",
+   "hf": "data/wbc/logs/web_motions/jumping_jacks/rollout.npz",
+   "dst": "data/wbc/logs/web_motions/jumping_jacks/rollout.npz",
+   "bytes": 1391522,
+   "sha256": "a35f6754f1e23c9b2e1c8ebf948930549fe95bd3383ea1a240f6b714109697da"
+  },
+  {
+   "group": "motions",
+   "hf": "data/wbc/logs/web_motions/jumping_jacks/summary.json",
+   "dst": "data/wbc/logs/web_motions/jumping_jacks/summary.json",
+   "bytes": 22674,
+   "sha256": "119a99425f6736fc7cb57fc62376c8968bdfc1c5bd4db1c48be4481157dbd079"
+  },
+  {
+   "group": "motions",
+   "hf": "data/wbc/logs/web_motions/jumping_jacks/telemetry.npz",
+   "dst": "data/wbc/logs/web_motions/jumping_jacks/telemetry.npz",
+   "bytes": 937763,
+   "sha256": "a59586cc6aecf5aa0ed5b08e6b31178e679670e38764b56cccbc9a1c7e6cdc41"
+  },
+  {
+   "group": "motions",
+   "hf": "data/wbc/logs/web_motions/kick/rollout.npz",
+   "dst": "data/wbc/logs/web_motions/kick/rollout.npz",
+   "bytes": 1098902,
+   "sha256": "adb9671c80d77034580164551ab8bbf3e73ccc550d8a000e7ba1488dd2b221ff"
+  },
+  {
+   "group": "motions",
+   "hf": "data/wbc/logs/web_motions/kick/summary.json",
+   "dst": "data/wbc/logs/web_motions/kick/summary.json",
+   "bytes": 22668,
+   "sha256": "47e43f00d8ec29cc7c2df8d8eb535d51423340ec1db5d5babd14e16049b8f0be"
+  },
+  {
+   "group": "motions",
+   "hf": "data/wbc/logs/web_motions/kick/telemetry.npz",
+   "dst": "data/wbc/logs/web_motions/kick/telemetry.npz",
+   "bytes": 745335,
+   "sha256": "87dd1e8f71c248b5c7c60ab54245f5057f8901c7150754d634cebca9eab037d6"
+  },
+  {
+   "group": "motions",
+   "hf": "data/wbc/logs/web_motions/lunge/rollout.npz",
+   "dst": "data/wbc/logs/web_motions/lunge/rollout.npz",
+   "bytes": 1380180,
+   "sha256": "a42f4ac1e9caf142f5d97f671453ba73665a5c2c761b3705bb6aefd0e9c05c52"
+  },
+  {
+   "group": "motions",
+   "hf": "data/wbc/logs/web_motions/lunge/summary.json",
+   "dst": "data/wbc/logs/web_motions/lunge/summary.json",
+   "bytes": 22629,
+   "sha256": "1fa008d4987cb6a624bb3311493611a3798035c7ae06e71731de75b76003ecb8"
+  },
+  {
+   "group": "motions",
+   "hf": "data/wbc/logs/web_motions/lunge/telemetry.npz",
+   "dst": "data/wbc/logs/web_motions/lunge/telemetry.npz",
+   "bytes": 935787,
+   "sha256": "1c8e02f7dab724c537256c6c1321a1ecdbb5359d92dfcffbe43e546c1471638b"
+  },
+  {
+   "group": "motions",
+   "hf": "data/wbc/logs/web_motions/one_leg/rollout.npz",
+   "dst": "data/wbc/logs/web_motions/one_leg/rollout.npz",
+   "bytes": 2045968,
+   "sha256": "ea4c2d0550c33b7f254290a91f5b6c6b6c428db6168410352d81824b2fd61bde"
+  },
+  {
+   "group": "motions",
+   "hf": "data/wbc/logs/web_motions/one_leg/summary.json",
+   "dst": "data/wbc/logs/web_motions/one_leg/summary.json",
+   "bytes": 22666,
+   "sha256": "07ae94f47d1c8322f4fc0f923826501fd89c397e817a56a7b6afd833b1cb761f"
+  },
+  {
+   "group": "motions",
+   "hf": "data/wbc/logs/web_motions/one_leg/telemetry.npz",
+   "dst": "data/wbc/logs/web_motions/one_leg/telemetry.npz",
+   "bytes": 1357222,
+   "sha256": "4936c09d705dd111ba673375aa24a46542c1ea5f98fea11d8926db5445657de8"
+  },
+  {
+   "group": "motions",
+   "hf": "data/wbc/logs/web_motions/pick_up/rollout.npz",
+   "dst": "data/wbc/logs/web_motions/pick_up/rollout.npz",
+   "bytes": 2126049,
+   "sha256": "cc6446fcca88c193a85a31030a63d74b9477793c61ed008543855bbaaabc930f"
+  },
+  {
+   "group": "motions",
+   "hf": "data/wbc/logs/web_motions/pick_up/summary.json",
+   "dst": "data/wbc/logs/web_motions/pick_up/summary.json",
+   "bytes": 22642,
+   "sha256": "9e4b62ca7d7d9766944cba838eca0dfbd5d35a45a21f7c370546816ce75d33a4"
+  },
+  {
+   "group": "motions",
+   "hf": "data/wbc/logs/web_motions/pick_up/telemetry.npz",
+   "dst": "data/wbc/logs/web_motions/pick_up/telemetry.npz",
+   "bytes": 1416583,
+   "sha256": "fe7899ed7f3c507ac074d9b9544f22b33212fecb57a27befc5efd8f62419cb89"
+  },
+  {
+   "group": "motions",
+   "hf": "data/wbc/logs/web_motions/side_jump/rollout.npz",
+   "dst": "data/wbc/logs/web_motions/side_jump/rollout.npz",
+   "bytes": 1021874,
+   "sha256": "cb057e1bedd6fb2b64a4cdbf90572026c53dcc8fd5039b5322110136a168e62f"
+  },
+  {
+   "group": "motions",
+   "hf": "data/wbc/logs/web_motions/side_jump/summary.json",
+   "dst": "data/wbc/logs/web_motions/side_jump/summary.json",
+   "bytes": 22681,
+   "sha256": "8099515bd5a617991e863e7dc279821cad44f1f8cdf2e146150c82890d1a63c7"
+  },
+  {
+   "group": "motions",
+   "hf": "data/wbc/logs/web_motions/side_jump/telemetry.npz",
+   "dst": "data/wbc/logs/web_motions/side_jump/telemetry.npz",
+   "bytes": 688582,
+   "sha256": "954b6de67cb3c501740256c05daa32b9feb041cb9046985b446466a8a6729c64"
+  },
+  {
+   "group": "motions",
+   "hf": "data/wbc/logs/web_motions/squat/rollout.npz",
+   "dst": "data/wbc/logs/web_motions/squat/rollout.npz",
+   "bytes": 1706766,
+   "sha256": "0f7283c822c74eaad361401c29bc1ce1a778cc5f10185a6695c3bbd02ba055fb"
+  },
+  {
+   "group": "motions",
+   "hf": "data/wbc/logs/web_motions/squat/summary.json",
+   "dst": "data/wbc/logs/web_motions/squat/summary.json",
+   "bytes": 22682,
+   "sha256": "430fb8c1b6b1f78470df0cd0212d7bb39938d62d53bbac2cb64c334d6fb4470b"
+  },
+  {
+   "group": "motions",
+   "hf": "data/wbc/logs/web_motions/squat/telemetry.npz",
+   "dst": "data/wbc/logs/web_motions/squat/telemetry.npz",
+   "bytes": 1152896,
+   "sha256": "00bc44248a94888ddc092640622c291e5144d182835b9c19ddefb99c4f170704"
+  },
+  {
+   "group": "motions",
+   "hf": "data/wbc/logs/web_motions/stand/rollout.npz",
+   "dst": "data/wbc/logs/web_motions/stand/rollout.npz",
+   "bytes": 2324242,
+   "sha256": "def58495d1a25be6fb85a27d2f16f05a234012c9f940d4bbf7c4507749ba96d0"
+  },
+  {
+   "group": "motions",
+   "hf": "data/wbc/logs/web_motions/stand/summary.json",
+   "dst": "data/wbc/logs/web_motions/stand/summary.json",
+   "bytes": 22586,
+   "sha256": "67618be4b37ae1848e60e494aea3219d93aa30e29925a813b4f1cf54b6f8cc9e"
+  },
+  {
+   "group": "motions",
+   "hf": "data/wbc/logs/web_motions/stand/telemetry.npz",
+   "dst": "data/wbc/logs/web_motions/stand/telemetry.npz",
+   "bytes": 1574048,
+   "sha256": "57ed385e1c8e19a3d4ba6bd81a8108a60b5cfc6c5245ade89ffc96ae916751bf"
+  },
+  {
+   "group": "motions",
+   "hf": "data/wbc/logs/web_motions/walk/rollout.npz",
+   "dst": "data/wbc/logs/web_motions/walk/rollout.npz",
+   "bytes": 1655868,
+   "sha256": "9039d9bf95b893578d252e7175d275e9a8f0556eaf7789e8134550fb5d832059"
+  },
+  {
+   "group": "motions",
+   "hf": "data/wbc/logs/web_motions/walk/summary.json",
+   "dst": "data/wbc/logs/web_motions/walk/summary.json",
+   "bytes": 22629,
+   "sha256": "ccaa15fe06a375d985fc3bd9d6d0dd7283a63f68d6c24871b883186388e43d59"
+  },
+  {
+   "group": "motions",
+   "hf": "data/wbc/logs/web_motions/walk/telemetry.npz",
+   "dst": "data/wbc/logs/web_motions/walk/telemetry.npz",
+   "bytes": 1127570,
+   "sha256": "ccabb63b9210a3ac35da6fcb37380b54440bd10b60bcfdd30111a0189cf96198"
+  },
+  {
+   "group": "motions",
+   "hf": "data/wbc/logs/web_motions/walk_brisk/rollout.npz",
+   "dst": "data/wbc/logs/web_motions/walk_brisk/rollout.npz",
+   "bytes": 1656036,
+   "sha256": "f90b4a387d91adfc595fc40f7cd025ace3283a3bc20f7952928d9da2bcc2203f"
+  },
+  {
+   "group": "motions",
+   "hf": "data/wbc/logs/web_motions/walk_brisk/summary.json",
+   "dst": "data/wbc/logs/web_motions/walk_brisk/summary.json",
+   "bytes": 22649,
+   "sha256": "c1c5967676fffdd8eb5424c20dc1d724a2d4fb61f8751f52120f73a1985588dd"
+  },
+  {
+   "group": "motions",
+   "hf": "data/wbc/logs/web_motions/walk_brisk/telemetry.npz",
+   "dst": "data/wbc/logs/web_motions/walk_brisk/telemetry.npz",
+   "bytes": 1127194,
+   "sha256": "3c18b9da82461578e2eeea3c501ac90e0446cc00f787995ecb2e38d71219a15f"
+  },
+  {
+   "group": "motions",
+   "hf": "data/wbc/logs/web_motions/walker/rollout.npz",
+   "dst": "data/wbc/logs/web_motions/walker/rollout.npz",
+   "bytes": 2691563,
+   "sha256": "195e161dfed03bcb59e59ca3047f8f1feef457011e34fa53d9b3e0f8b415f108"
+  },
+  {
+   "group": "motions",
+   "hf": "data/wbc/logs/web_motions/walker/summary.json",
+   "dst": "data/wbc/logs/web_motions/walker/summary.json",
+   "bytes": 10543,
+   "sha256": "4e6b73429718e8c0bc082001407f70cca0d4fdc70830fa3ac82dcc2778324409"
+  },
+  {
+   "group": "motions",
+   "hf": "data/wbc/logs/web_motions/walker/telemetry.npz",
+   "dst": "data/wbc/logs/web_motions/walker/telemetry.npz",
+   "bytes": 3144240,
+   "sha256": "86f9de315c735a9e633072b0f80b8e9afbe9d5dad272aa96510665e687637021"
+  },
+  {
+   "group": "vendor",
+   "hf": "data/vendor/myactuator/X10-200.npz",
+   "dst": "data/vendor/myactuator/X10-200.npz",
+   "bytes": 5218569,
+   "sha256": "6811d5f6bb6fdc27923de1c8b98596bb0d99a72cfaffb6bad62eb6e1eaa45889"
+  },
+  {
+   "group": "vendor",
+   "hf": "data/vendor/myactuator/X6-60.npz",
+   "dst": "data/vendor/myactuator/X6-60.npz",
+   "bytes": 2924201,
+   "sha256": "bcc9f8e5d637f4160c060a0aaa8aacae61fe7164b133802a8f632c5b5134bce0"
+  },
+  {
+   "group": "vendor",
+   "hf": "data/vendor/myactuator/X8-120.npz",
+   "dst": "data/vendor/myactuator/X8-120.npz",
+   "bytes": 2849429,
+   "sha256": "06b33fc786e0b35eace65c42c29a634e18d0221717786a36cdb9c0d509265869"
+  },
+  {
+   "group": "vendor",
+   "hf": "data/vendor/myactuator/vendor_motors.json",
+   "dst": "data/vendor/myactuator/vendor_motors.json",
+   "bytes": 18474,
+   "sha256": "05545803323114ecd5ad9566fe30880109641fb2da05bc1f23f02995f86396b3"
+  },
+  {
+   "group": "fea",
+   "hf": "out/cad/fea/LH_elbow_joint__mount__elbow_hangar1_1.npz",
+   "dst": "out/cad/fea/LH_elbow_joint__mount__elbow_hangar1_1.npz",
+   "bytes": 1299599,
+   "sha256": "50f566f5110b3e801a03f9a093d50bbe874b6d3b8b5070da4e98e9cea51ce3e3"
+  },
+  {
+   "group": "fea",
+   "hf": "out/cad/fea/LH_elbow_joint__output__bicep_motor_mate_1.npz",
+   "dst": "out/cad/fea/LH_elbow_joint__output__bicep_motor_mate_1.npz",
+   "bytes": 1122229,
+   "sha256": "20683ffed5739e34c57eb25268e233d45c022bbf66a019359d904564644ba030"
+  },
+  {
+   "group": "fea",
+   "hf": "out/cad/fea/LH_pitch__mount__shoulder_motor_bicep_rotor_bracket_1.npz",
+   "dst": "out/cad/fea/LH_pitch__mount__shoulder_motor_bicep_rotor_bracket_1.npz",
+   "bytes": 1281336,
+   "sha256": "034db419666f487eeb2ab41d1e21c0f129ad2597cbbc5e82c1004a01a3d290b5"
+  },
+  {
+   "group": "fea",
+   "hf": "out/cad/fea/LH_yaw__mount__rear_right_shoulder_MIR_1.npz",
+   "dst": "out/cad/fea/LH_yaw__mount__rear_right_shoulder_MIR_1.npz",
+   "bytes": 1129587,
+   "sha256": "3fdc19074c9dcea1119e94e5affb69850787d262ece5e6134feef5cb572240cf"
+  },
+  {
+   "group": "fea",
+   "hf": "out/cad/fea/LL_hip_joint__mount__hip_motor_bracket_v5_right_MIR_1.npz",
+   "dst": "out/cad/fea/LL_hip_joint__mount__hip_motor_bracket_v5_right_MIR_1.npz",
+   "bytes": 4529872,
+   "sha256": "4d6fd15594659bfdb79f11e7c9649c23004f389c51f831549898de54edbd9dcb"
+  },
+  {
+   "group": "fea",
+   "hf": "out/cad/fea/LL_hip_joint__output__yaw_waist_adapter_motor_exal_MIR1__4__1.npz",
+   "dst": "out/cad/fea/LL_hip_joint__output__yaw_waist_adapter_motor_exal_MIR1__4__1.npz",
+   "bytes": 1532505,
+   "sha256": "d70d45df2f40b4d1fb90a7328c64a93f9e5407bf079895cae44a8977aa1dd572"
+  },
+  {
+   "group": "fea",
+   "hf": "out/cad/fea/LL_knee_actuator_joint__mount__hip_motor_bracket_v5_right_MIR__1__1.npz",
+   "dst": "out/cad/fea/LL_knee_actuator_joint__mount__hip_motor_bracket_v5_right_MIR__1__1.npz",
+   "bytes": 1200974,
+   "sha256": "9b50a30e84d9696f021ccd222d0393a9211c6433e924573226b1d926e4c95bf6"
+  },
+  {
+   "group": "fea",
+   "hf": "out/cad/fea/LL_Revolute67__mount__motor_calf_exal_mount_4.npz",
+   "dst": "out/cad/fea/LL_Revolute67__mount__motor_calf_exal_mount_4.npz",
+   "bytes": 1138796,
+   "sha256": "5f60e9c87f7d6916c129a279dc36912f7e7b6ec632d823cec5e6e82bba368727"
+  },
+  {
+   "group": "fea",
+   "hf": "out/cad/fea/LL_Revolute67__output__calf_motor_driver_ext_1.npz",
+   "dst": "out/cad/fea/LL_Revolute67__output__calf_motor_driver_ext_1.npz",
+   "bytes": 1357217,
+   "sha256": "8fcdc9beb77cfefec204f40ef8bf16ea138367c24bdc4f3e4ede300eba2b7f7c"
+  },
+  {
+   "group": "fea",
+   "hf": "out/cad/fea/LL_Revolute81__mount__motor_calf_exal_mount_2.npz",
+   "dst": "out/cad/fea/LL_Revolute81__mount__motor_calf_exal_mount_2.npz",
+   "bytes": 1666029,
+   "sha256": "fe721670a43225a50a038db703761d0ec844a45fbf0009a6ee33dffda11b0eaa"
+  },
+  {
+   "group": "fea",
+   "hf": "out/cad/fea/LL_Revolute81__output__calf_motor_driver_ext_2.npz",
+   "dst": "out/cad/fea/LL_Revolute81__output__calf_motor_driver_ext_2.npz",
+   "bytes": 1302533,
+   "sha256": "8e5e5b68d562d4203ad43e5fee4327ded4011832ae40bcd251f2e43cc59750b4"
+  },
+  {
+   "group": "fea",
+   "hf": "out/cad/fea/PG_left_leg_pitch__mount__butt_center_rear_bracket_1.npz",
+   "dst": "out/cad/fea/PG_left_leg_pitch__mount__butt_center_rear_bracket_1.npz",
+   "bytes": 1373700,
+   "sha256": "be50e707193024aa420407f9d818462139437b5823497eff4f63a31744be828b"
+  },
+  {
+   "group": "fea",
+   "hf": "out/cad/fea/PG_left_leg_pitch__output__yaw_waist_adapter_motor_exal_MIR1__2__1.npz",
+   "dst": "out/cad/fea/PG_left_leg_pitch__output__yaw_waist_adapter_motor_exal_MIR1__2__1.npz",
+   "bytes": 1623355,
+   "sha256": "1271856bfbf90d18a91334a420463dd2c52726430fc106ff7cff733fe7de3b71"
+  },
+  {
+   "group": "fea",
+   "hf": "out/cad/fea/PG_right_leg_pitch__mount__butt_center_rear_bracket_1.npz",
+   "dst": "out/cad/fea/PG_right_leg_pitch__mount__butt_center_rear_bracket_1.npz",
+   "bytes": 1377262,
+   "sha256": "b4fb9943eba2b9fb110d8b014a5d0753461f51373df8a72a701667c0e5a4b69c"
+  },
+  {
+   "group": "fea",
+   "hf": "out/cad/fea/PG_right_leg_pitch__output__yaw_waist_adapter_motor_exal_MIR1__1___1__1.npz",
+   "dst": "out/cad/fea/PG_right_leg_pitch__output__yaw_waist_adapter_motor_exal_MIR1__1___1__1.npz",
+   "bytes": 1354039,
+   "sha256": "15a73d42ec04acb5fd0a921442a0f69fac31d943c937f2e888a39941e078deae"
+  },
+  {
+   "group": "fea",
+   "hf": "out/cad/fea/RH_elbow_joint__mount__elbow_hangar1_1.npz",
+   "dst": "out/cad/fea/RH_elbow_joint__mount__elbow_hangar1_1.npz",
+   "bytes": 1264615,
+   "sha256": "78cdb64c1aa993c716dabc0d2a11163342d8042b561bc7e98feffd775f3d95ac"
+  },
+  {
+   "group": "fea",
+   "hf": "out/cad/fea/RH_elbow_joint__output__bicep_motor_mate_1.npz",
+   "dst": "out/cad/fea/RH_elbow_joint__output__bicep_motor_mate_1.npz",
+   "bytes": 1137750,
+   "sha256": "8cb14f0f1fae204c8f3c4c6ffe92bc321f37a7f1e01799082a251b4a1778509f"
+  },
+  {
+   "group": "fea",
+   "hf": "out/cad/fea/RH_pitch__mount__shoulder_motor_bicep_rotor_bracket_1.npz",
+   "dst": "out/cad/fea/RH_pitch__mount__shoulder_motor_bicep_rotor_bracket_1.npz",
+   "bytes": 1288735,
+   "sha256": "b3703236cb5488b401ec55f3aafd353cf6b413b57d97bf3daddd37816ec0391b"
+  },
+  {
+   "group": "fea",
+   "hf": "out/cad/fea/RH_yaw__mount__right_shoulder_motor_adapter_1.npz",
+   "dst": "out/cad/fea/RH_yaw__mount__right_shoulder_motor_adapter_1.npz",
+   "bytes": 911960,
+   "sha256": "b3ab24af13c72d450b356b8571989c8c735e27c4d07f7a56c4c46ead9467381f"
+  },
+  {
+   "group": "fea",
+   "hf": "out/cad/fea/RL_hip_joint__mount__hip_motor_bracket_v5_right_MIR_1.npz",
+   "dst": "out/cad/fea/RL_hip_joint__mount__hip_motor_bracket_v5_right_MIR_1.npz",
+   "bytes": 4416757,
+   "sha256": "b5fdbdc70c4bddb3e1744ee7aafe58b6c1bf0e948875916528da18f01d35ad08"
+  },
+  {
+   "group": "fea",
+   "hf": "out/cad/fea/RL_hip_joint__output__yaw_waist_adapter_motor_exal_MIR1__3__1.npz",
+   "dst": "out/cad/fea/RL_hip_joint__output__yaw_waist_adapter_motor_exal_MIR1__3__1.npz",
+   "bytes": 1599444,
+   "sha256": "e93adb1b1a77fd0b84b184b1fbfbcfbffb3338ae57a45d6b71b644e9c973a920"
+  },
+  {
+   "group": "fea",
+   "hf": "out/cad/fea/RL_knee_actuator_joint__mount__hip_motor_bracket_v5_right_MIR__1__1.npz",
+   "dst": "out/cad/fea/RL_knee_actuator_joint__mount__hip_motor_bracket_v5_right_MIR__1__1.npz",
+   "bytes": 1174171,
+   "sha256": "4176208ff9cc0c73c54171998a3ef439e6e7da22e37bac42b37454476beea8d6"
+  },
+  {
+   "group": "fea",
+   "hf": "out/cad/fea/RL_Revolute67__mount__motor_calf_exal_mount_4.npz",
+   "dst": "out/cad/fea/RL_Revolute67__mount__motor_calf_exal_mount_4.npz",
+   "bytes": 1163982,
+   "sha256": "9ab7f2f8f635be0749e6dc62ff619b63ea2d89566ec2e98efe6be67c1a77a227"
+  },
+  {
+   "group": "fea",
+   "hf": "out/cad/fea/RL_Revolute67__output__calf_motor_driver_ext_1.npz",
+   "dst": "out/cad/fea/RL_Revolute67__output__calf_motor_driver_ext_1.npz",
+   "bytes": 1256850,
+   "sha256": "b2cadc3117faec38d0d801928e18b8c84cea009a1fdbb4760e8094d816ca13d3"
+  },
+  {
+   "group": "fea",
+   "hf": "out/cad/fea/RL_Revolute81__mount__motor_calf_exal_mount_2.npz",
+   "dst": "out/cad/fea/RL_Revolute81__mount__motor_calf_exal_mount_2.npz",
+   "bytes": 1696684,
+   "sha256": "1f54d6f20d415cfe402a25c90f4381ce440679ebfe127a2fc7ed258840e7f019"
+  },
+  {
+   "group": "fea",
+   "hf": "out/cad/fea/RL_Revolute81__output__calf_motor_driver_ext_2.npz",
+   "dst": "out/cad/fea/RL_Revolute81__output__calf_motor_driver_ext_2.npz",
+   "bytes": 1283234,
+   "sha256": "9c5e33a82216c716c128e98044b715982bce2ed35a5ab6926f80463616208317"
+  },
+  {
+   "group": "web",
+   "hf": "out/actuators/new_motors.npz",
+   "dst": "out/actuators/new_motors.npz",
+   "bytes": 43620,
+   "sha256": "9583026aa0e1720c7ca77ebde3ba2faaf9369d267ae7ce63f4cba7d7c20e918f"
+  },
+  {
+   "group": "web",
+   "hf": "out/actuators/dropbear_final.glb",
+   "dst": "out/actuators/dropbear_final.glb",
+   "bytes": 6807128,
+   "sha256": "4d979f309b5e4d3b1e4bb04878ee3b601332634841bb0809f63439ce75e44dee"
+  },
+  {
+   "group": "scene",
+   "hf": "out/scene/robot_final2_review.blend",
+   "dst": "out/scene/robot_final2_review.blend",
+   "bytes": 324553924,
+   "sha256": "0db2b798f5a01b20218eb560eeaab0aa0da87fb6f781d79cf72c7cd932d23a2e"
+  },
+  {
+   "group": "vendor",
+   "url": "https://www.myactuator.com/_files/archives/cab28a_2f52d96407934978a1b0e6c98b33a928.zip?dn=X8-120%20Motor%20Parameter%20260920.zip",
+   "dst": "data/vendor/myactuator/X8-120.zip",
+   "bytes": 3212357,
+   "sha256": "555af3e05ac881194e1de20c4fba9736be66e5a1f417b5038f7b09bd680bb690"
+  },
+  {
+   "group": "vendor",
+   "url": "https://www.myactuator.com/_files/archives/cab28a_4231acdf891b41f3a56bb690f4c1d312.zip?dn=RMD-X6-P20-60%20260920.zip",
+   "dst": "data/vendor/myactuator/X6-60.zip",
+   "bytes": 2393640,
+   "sha256": "187e10e14faff52a98c6caa9b938fcea059aa1d6ea87e339fc60a163aef09e79"
+  },
+  {
+   "group": "vendor",
+   "url": "https://www.myactuator.com/_files/archives/cab28a_42e41abf73914f2dac51dcf8decf200b.zip?dn=RMD-X10-P20-200-E%20V4.1%20260920.zip",
+   "dst": "data/vendor/myactuator/X10-200.zip",
+   "bytes": 7728167,
+   "sha256": "385962dd12fef0d850831c4f780fe0076655220cb9df50335c9b6732225b4bca"
+  }
+ ]
+}

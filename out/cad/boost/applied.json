@@ -1,0 +1,40 @@
+{
+ "LL_hip_joint": {
+  "variant": "lim",
+  "params": {
+   "web": 4.0,
+   "grow": 0.0,
+   "back": 0.0,
+   "lim": true
+  },
+  "added_cm3": 5.83,
+  "added_g_pla": 7.2,
+  "motion_bulk_MPa": 10.69,
+  "stall_bulk_MPa": 9.93,
+  "screen_margin": 2.34,
+  "flat_margin": 4.79,
+  "best_margin": 5.87,
+  "worst_dir_margin": 4.2,
+  "verdict": "ok",
+  "tets": 222102
+ },
+ "RL_hip_joint": {
+  "variant": "lim",
+  "params": {
+   "web": 4.0,
+   "grow": 0.0,
+   "back": 0.0,
+   "lim": true
+  },
+  "added_cm3": 5.91,
+  "added_g_pla": 7.3,
+  "motion_bulk_MPa": 9.36,
+  "stall_bulk_MPa": 8.81,
+  "screen_margin": 2.67,
+  "flat_margin": 5.77,
+  "best_margin": 6.85,
+  "worst_dir_margin": 5.12,
+  "verdict": "ok",
+  "tets": 216257
+ }
+}

@@ -1,0 +1,660 @@
+{
+ "slug": "x10-200-details",
+ "pageTitle": "V4.1-X10-200 Details",
+ "fullName": "RMD-X10-P20-200-E",
+ "shortName": "X10-200",
+ "version": "V4.1",
+ "brake": "N (without Brake)",
+ "comms": "EtherCAT / CAN BUS",
+ "tags": [
+  "Dual encoder"
+ ],
+ "params": [
+  {
+   "label": "Gear Ratio",
+   "unit": "—",
+   "value": "20"
+  },
+  {
+   "label": "Input Voltage",
+   "unit": "V",
+   "value": "48"
+  },
+  {
+   "label": "Voltage Range",
+   "unit": "V",
+   "value": "20-55"
+  },
+  {
+   "label": "No-load Speed",
+   "unit": "RPM",
+   "value": "80"
+  },
+  {
+   "label": "No-load InputCurrent",
+   "unit": "A",
+   "value": "1"
+  },
+  {
+   "label": "Rated Speed",
+   "unit": "RPM",
+   "value": "74"
+  },
+  {
+   "label": "Rated Torque",
+   "unit": "N.m",
+   "value": "60"
+  },
+  {
+   "label": "Rated Output Power",
+   "unit": "W",
+   "value": "465"
+  },
+  {
+   "label": "Rated Phase Current",
+   "unit": "A(rms)",
+   "value": "12.7"
+  },
+  {
+   "label": "Rated Phase Current",
+   "unit": "A(peak)",
+   "value": "17.9"
+  },
+  {
+   "label": "Peak Torque",
+   "unit": "N.m",
+   "value": "170"
+  },
+  {
+   "label": "Stall Torque",
+   "unit": "N.m",
+   "value": "200"
+  },
+  {
+   "label": "Stall Phase Current",
+   "unit": "A(rms)",
+   "value": "56.6"
+  },
+  {
+   "label": "Efficiency",
+   "unit": "%",
+   "value": "80"
+  },
+  {
+   "label": "Motor Back-EMF Constant",
+   "unit": "Vdc/Krpm",
+   "value": "32.4"
+  },
+  {
+   "label": "Module Torque Constant",
+   "unit": "N.m/A(rms)",
+   "value": "5.1"
+  },
+  {
+   "label": "Module Torque Constant",
+   "unit": "N.m/A(peak)",
+   "value": "3.6"
+  },
+  {
+   "label": "Motor Line Resistance",
+   "unit": "Ω",
+   "value": "0.217"
+  },
+  {
+   "label": "Motor Line Inductance",
+   "unit": "mH",
+   "value": "0.304"
+  },
+  {
+   "label": "Pole Pairs",
+   "unit": "—",
+   "value": "20"
+  },
+  {
+   "label": "Wiring Mode",
+   "unit": "—",
+   "value": "Y"
+  },
+  {
+   "label": "Backdrive Torque",
+   "unit": "N.m",
+   "value": "1"
+  },
+  {
+   "label": "Backlash",
+   "unit": "Arcmin",
+   "value": "15"
+  },
+  {
+   "label": "Output Shaft Bearing Model",
+   "unit": "—",
+   "value": "CRBT 805"
+  },
+  {
+   "label": "Axial Load C",
+   "unit": "KN",
+   "value": "1.6"
+  },
+  {
+   "label": "Radial Load Cr",
+   "unit": "KN",
+   "value": "2.1"
+  },
+  {
+   "label": "Moment of Inertia",
+   "unit": "Kg.m²",
+   "value": "0.003387"
+  },
+  {
+   "label": "Encoder Type",
+   "unit": "—",
+   "value": "Dual Encoder ABS-17BIT/ABS-19BIT"
+  },
+  {
+   "label": "Absolute Positioning Accuracy",
+   "unit": "Degree",
+   "value": "0.2"
+  },
+  {
+   "label": "Repeat Positioning Accuracy",
+   "unit": "Degree",
+   "value": "0.1"
+  },
+  {
+   "label": "Communication Interface",
+   "unit": "—",
+   "value": "EtherCAT / CAN BUS"
+  },
+  {
+   "label": "Weight",
+   "unit": "Kg",
+   "value": "1.64"
+  },
+  {
+   "label": "Insulation Class",
+   "unit": "—",
+   "value": "F"
+  },
+  {
+   "label": "Dimensions",
+   "unit": "mm",
+   "value": "124×63.5"
+  },
+  {
+   "label": "Hollow Shaft Diameter",
+   "unit": "mm",
+   "value": "12"
+  }
+ ],
+ "notes": [
+  "1.The maximum operating voltage of the motor is 55V. It is recommended that customers add an external capacitor to regulate voltage, so as to ensure stable battery power supply and protect the PCB from damage caused by voltage fluctuations.",
+  "2. If voltage exceeds the rated value, the operating speed must not exceed the motor's rated speed."
+ ],
+ "stall": [],
+ "stallNote": "No separate 'Stall torque data' table on this V4.1 sheet; stall values are rows in the parameter table (Stall Torque 200 N.m, Stall Phase Current 56.6 A(rms)).",
+ "otherTables": [
+  {
+   "title": "Characteristic curve graph - header",
+   "rows": [
+    [
+     "客户名称 (Customer name)",
+     "Unknown"
+    ],
+    [
+     "特征说明 (Feature description)",
+     "No Feature!"
+    ],
+    [
+     "测试日期 (Test date)",
+     "2026年07月29日"
+    ],
+    [
+     "Left axes",
+     "Pin(W) 140.0-1400.0 step 140; U(V) 5.5-55.0 step 5.5; I(A) 3.0-30.0 step 3.0"
+    ],
+    [
+     "Right axes",
+     "Pout(W) 140.0-1400.0 step 140; N(r/min) 9-90 step 9; Eff(%) 10-100 step 10"
+    ],
+    [
+     "X axis",
+     "T(N.m) 0-140, ticks 0, 28, 56, 84, 112, 140"
+    ],
+    [
+     "Curves",
+     "U, N, Eff, Pin, I, Pout"
+    ]
+   ]
+  },
+  {
+   "title": "Characteristic curve test data (load sweep at ~48 V)",
+   "rows": [
+    [
+     "T(N.m)",
+     "N(r/min)",
+     "Pout(W)",
+     "U(V)",
+     "I(A)",
+     "Pin(W)",
+     "Eff(%)"
+    ],
+    [
+     "0.4",
+     "74",
+     "3.07",
+     "48.02",
+     "0.611",
+     "29.35",
+     "10.5"
+    ],
+    [
+     "0.4",
+     "74",
+     "3.07",
+     "48.01",
+     "0.608",
+     "29.23",
+     "10.5"
+    ],
+    [
+     "0.1",
+     "73",
+     "0.76",
+     "48.02",
+     "0.651",
+     "31.26",
+     "2.4"
+    ],
+    [
+     "0.8",
+     "73",
+     "6.21",
+     "48.01",
+     "0.859",
+     "41.25",
+     "15.1"
+    ],
+    [
+     "2.9",
+     "73",
+     "22.53",
+     "48.00",
+     "1.224",
+     "58.77",
+     "38.3"
+    ],
+    [
+     "6.1",
+     "73",
+     "46.61",
+     "47.99",
+     "1.782",
+     "85.54",
+     "54.5"
+    ],
+    [
+     "10.1",
+     "73",
+     "76.91",
+     "47.91",
+     "2.503",
+     "119.83",
+     "64.2"
+    ],
+    [
+     "14.9",
+     "73",
+     "114.20",
+     "47.86",
+     "3.364",
+     "161.05",
+     "70.9"
+    ],
+    [
+     "20.1",
+     "73",
+     "153.82",
+     "47.86",
+     "4.368",
+     "209.08",
+     "73.6"
+    ],
+    [
+     "26.1",
+     "73",
+     "199.65",
+     "47.86",
+     "5.444",
+     "260.63",
+     "76.6"
+    ],
+    [
+     "32.4",
+     "73",
+     "247.82",
+     "47.87",
+     "6.550",
+     "313.60",
+     "79.0"
+    ],
+    [
+     "39.1",
+     "73",
+     "299.09",
+     "47.87",
+     "8.043",
+     "385.05",
+     "77.7"
+    ],
+    [
+     "46.1",
+     "73",
+     "352.70",
+     "47.87",
+     "9.288",
+     "444.70",
+     "79.3"
+    ],
+    [
+     "53.2",
+     "73",
+     "407.08",
+     "47.87",
+     "10.593",
+     "507.11",
+     "80.3"
+    ],
+    [
+     "60.8",
+     "73",
+     "464.56",
+     "47.87",
+     "12.109",
+     "579.71",
+     "80.1"
+    ],
+    [
+     "68.2",
+     "73",
+     "521.27",
+     "47.87",
+     "13.700",
+     "655.85",
+     "79.5"
+    ],
+    [
+     "76.1",
+     "73",
+     "581.87",
+     "47.87",
+     "15.415",
+     "737.93",
+     "78.9"
+    ],
+    [
+     "83.8",
+     "73",
+     "640.91",
+     "47.87",
+     "17.196",
+     "823.30",
+     "77.8"
+    ],
+    [
+     "91.7",
+     "72",
+     "691.13",
+     "47.87",
+     "18.686",
+     "894.52",
+     "77.3"
+    ],
+    [
+     "99.7",
+     "71",
+     "741.22",
+     "47.87",
+     "20.274",
+     "970.62",
+     "76.4"
+    ],
+    [
+     "107.9",
+     "69",
+     "779.82",
+     "47.87",
+     "21.931",
+     "1049.83",
+     "74.3"
+    ],
+    [
+     "115.8",
+     "67",
+     "812.83",
+     "47.87",
+     "23.618",
+     "1130.61",
+     "71.9"
+    ],
+    [
+     "124.1",
+     "65",
+     "844.60",
+     "47.87",
+     "25.784",
+     "1234.29",
+     "68.4"
+    ]
+   ]
+  },
+  {
+   "title": "Characteristic curve summary",
+   "rows": [
+    [
+     "项目 (Item)",
+     "T(N.m)",
+     "N(r/min)",
+     "Pout(W)",
+     "U(V)",
+     "I(A)",
+     "Pin(W)",
+     "Eff(%)"
+    ],
+    [
+     "不加载点(No_Load)",
+     "0.4",
+     "74",
+     "3.07",
+     "48.02",
+     "0.611",
+     "29.35",
+     "10.5"
+    ],
+    [
+     "最高效率点(Max_Eff)",
+     "53.2",
+     "73",
+     "407.08",
+     "47.87",
+     "10.593",
+     "507.11",
+     "80.3"
+    ],
+    [
+     "最大输出功率点(Max_Pout)",
+     "124.1",
+     "65",
+     "844.60",
+     "47.87",
+     "25.784",
+     "1234.29",
+     "68.4"
+    ],
+    [
+     "最大转矩点(Max_Torque)",
+     "124.1",
+     "65",
+     "844.60",
+     "47.87",
+     "25.784",
+     "1234.29",
+     "68.4"
+    ],
+    [
+     "结束(The End)",
+     "124.1",
+     "65",
+     "844.60",
+     "47.87",
+     "25.784",
+     "1234.29",
+     "68.4"
+    ]
+   ]
+  }
+ ],
+ "drawing": {
+  "views": {
+   "left": "output/front face, labelled '(Front mounting hole)'",
+   "center": "side elevation, rear on the LEFT, output spigot on the RIGHT (mirrored vs X12/X15 sheets)",
+   "right": "rear face, labelled '(Rear mounting hole)'"
+  },
+  "annotations": [
+   {
+    "text": "16-M4 ↓8 (Front mounting hole)",
+    "view": "front",
+    "meaning": "16 front housing threads M4, 8 mm deep, on P.C.D Ø116.5"
+   },
+   {
+    "text": "12-M5 ↓7",
+    "view": "front",
+    "meaning": "12 output flange threads M5, 7 mm deep, on P.C.D Ø72"
+   },
+   {
+    "text": "3- Ø4 +0.02/0 ↓5",
+    "view": "front",
+    "meaning": "3 dowel/locating pin holes Ø4 (+0.02/0), 5 mm deep, on the Ø72 circle"
+   },
+   {
+    "text": "P.C.D Ø72",
+    "view": "front",
+    "meaning": "output flange bolt circle"
+   },
+   {
+    "text": "P.C.D Ø116.5",
+    "view": "front",
+    "meaning": "front housing bolt circle"
+   },
+   {
+    "text": "63.5 ±0.5",
+    "view": "side",
+    "meaning": "overall axial length, rear face to output spigot face"
+   },
+   {
+    "text": "9.5",
+    "view": "side",
+    "meaning": "output spigot face to front face of the Ø124 finned housing (Ø107 step + Ø85 spigot)"
+   },
+   {
+    "text": "2",
+    "view": "side",
+    "meaning": "axial protrusion of the Ø85 spigot beyond the Ø107 step face"
+   },
+   {
+    "text": "Ø124",
+    "view": "side",
+    "meaning": "overall housing outer diameter (no tolerance printed)"
+   },
+   {
+    "text": "Ø85 0/-0.03",
+    "view": "side",
+    "meaning": "output spigot / pilot diameter"
+   },
+   {
+    "text": "Ø107 0/-0.1",
+    "view": "side",
+    "meaning": "front step (shoulder) diameter"
+   },
+   {
+    "text": "4X2- Ø4.20 ↓10.5",
+    "view": "rear",
+    "meaning": "4 groups x 2 holes Ø4.20, 10.5 deep (leader to the same hole as the M4 callout), on P.C.D Ø115.6"
+   },
+   {
+    "text": "4X2-M4 ↓6 (Rear mounting hole)",
+    "view": "rear",
+    "meaning": "4 groups x 2 rear mounting threads M4, 6 mm deep, on P.C.D Ø115.6"
+   },
+   {
+    "text": "P.C.D Ø115.6",
+    "view": "rear",
+    "meaning": "rear mounting bolt circle (note: 115.6, not 116.5 as on the front)"
+   },
+   {
+    "text": "Through Hole Ø12",
+    "view": "rear",
+    "meaning": "central through hole"
+   }
+  ],
+  "derived": {
+   "maxDiameterMm": 124,
+   "maxDiameterNote": "Ø124 (side view); matches Dimensions row 124×63.5.",
+   "axialLengthMm": 63.5,
+   "axialLengthNote": "63.5 ±0.5 overall (rear face to Ø85 spigot face); nothing protrudes beyond it in the side view. Breakdown: 54 body (63.5 - 9.5, derived) + 7.5 Ø107 step (9.5 - 2, derived) + 2 Ø85 spigot.",
+   "outputFlange": {
+    "pcdMm": 72,
+    "holes": "12-M5 ↓7",
+    "pilotDiameterMm": 85,
+    "pilotTolerance": "0/-0.03",
+    "pilotProtrusionMm": 2,
+    "dowels": "3- Ø4 +0.02/0 ↓5"
+   },
+   "frontHousingMount": {
+    "pcdMm": 116.5,
+    "holes": "16-M4 ↓8",
+    "stepDiameterMm": 107,
+    "stepTolerance": "0/-0.1",
+    "stepLengthMm": 7.5
+   },
+   "rearMount": {
+    "pcdMm": 115.6,
+    "holes": "4X2-M4 ↓6 (8 threads in 4 pairs); also 4X2- Ø4.20 ↓10.5"
+   },
+   "throughHoleMm": 12,
+   "throughHoleNote": "Through Hole Ø12 on the rear view; Hollow Shaft Diameter 12 mm in the table."
+  }
+ },
+ "uncertain": [
+  {
+   "field": "rear 4X2- Ø4.20 ↓10.5 vs 4X2-M4 ↓6",
+   "reading": "both leaders converge on the same hole of the top pair",
+   "why": "Drawing does not make clear whether the Ø4.20 ↓10.5 holes are a separate set from the M4 threads (one of each per pair) or describe the same 8 holes; the rear view shows 4 pairs (8 small holes) on P.C.D Ø115.6 plus 4 larger counterbored cover screws."
+  },
+  {
+   "field": "otherTables[1] U(V) rows T=14.9/20.1/26.1",
+   "reading": "47.86",
+   "why": "Embedded curve image is low resolution; last digit could be 6 or 8 (Pin/I implies ~47.87)."
+  },
+  {
+   "field": "otherTables[1] U(V) row T=10.1",
+   "reading": "47.91",
+   "why": "Low-res; Pin/I = 47.87, so the printed value may differ from what Pin implies."
+  },
+  {
+   "field": "params Moment of Inertia",
+   "reading": "0.003387 Kg.m²",
+   "why": "Read clearly; note unit is Kg.m² here (= 33.87 kg.cm²) whereas other sheets use Kg.cm²; convert before comparing."
+  },
+  {
+   "field": "front dowel PCD",
+   "reading": "3x Ø4 dowels lie on the Ø72 bolt circle",
+   "why": "Inferred from hole positions; not separately dimensioned."
+  },
+  {
+   "field": "Peak vs Stall torque",
+   "reading": "Peak Torque 170 N.m, Stall Torque 200 N.m",
+   "why": "Transcribed verbatim; the model name says 200 but the sheet's 'Peak Torque' row is 170. Curve test data only reaches 124.1 N.m."
+  }
+ ],
+ "specImage": "https://static.wixstatic.com/media/cab28a_0c5c1e55fa1e431786fd4f3269c3b1f7~mv2.jpg"
+}

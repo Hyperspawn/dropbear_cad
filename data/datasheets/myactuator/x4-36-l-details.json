@@ -1,0 +1,683 @@
+{
+ "slug": "x4-36-l-details",
+ "pageTitle": "V4.1-X4-36-L  Details",
+ "fullName": "RMD-X4-P36-36-E-L",
+ "shortName": "X4-36-L",
+ "version": "V4.1",
+ "brake": "N (without Brake)",
+ "comms": "EtherCAT / CAN BUS",
+ "encoderTag": "Dual encoder",
+ "params": [
+  {
+   "label": "Reduction Ratio",
+   "unit": "—",
+   "value": "36"
+  },
+  {
+   "label": "Input Voltage",
+   "unit": "V",
+   "value": "24"
+  },
+  {
+   "label": "Voltage Range",
+   "unit": "V",
+   "value": "20-55"
+  },
+  {
+   "label": "No-load Speed",
+   "unit": "RPM",
+   "value": "111"
+  },
+  {
+   "label": "No-load InputCurrent",
+   "unit": "A",
+   "value": "0.9"
+  },
+  {
+   "label": "Rated Speed",
+   "unit": "RPM",
+   "value": "83"
+  },
+  {
+   "label": "Rated Torque",
+   "unit": "N.m",
+   "value": "10.5"
+  },
+  {
+   "label": "Rated Output Power",
+   "unit": "W",
+   "value": "100"
+  },
+  {
+   "label": "Rated Phase Current",
+   "unit": "A(rms)",
+   "value": "6.1"
+  },
+  {
+   "label": "Rated Phase Current",
+   "unit": "A(peak)",
+   "value": "8.6"
+  },
+  {
+   "label": "Peak Torque",
+   "unit": "N.m",
+   "value": "30"
+  },
+  {
+   "label": "Stall Torque",
+   "unit": "N.m",
+   "value": "36"
+  },
+  {
+   "label": "Stall Phase Current",
+   "unit": "A(rms)",
+   "value": "21.2"
+  },
+  {
+   "label": "Efficiency",
+   "unit": "%",
+   "value": "64.7"
+  },
+  {
+   "label": "Motor Back EMF Constant",
+   "unit": "Vdc/Krpm",
+   "value": "4.3"
+  },
+  {
+   "label": "Module Torque Constant",
+   "unit": "N.m/A(rms)",
+   "value": "1.8"
+  },
+  {
+   "label": "Module Torque Constant",
+   "unit": "N.m/A(peak)",
+   "value": "1.3"
+  },
+  {
+   "label": "Motor Line Resistance",
+   "unit": "Ω",
+   "value": "0.4"
+  },
+  {
+   "label": "Motor Line Inductance",
+   "unit": "mH",
+   "value": "0.18"
+  },
+  {
+   "label": "Pole Pairs",
+   "unit": "—",
+   "value": "11"
+  },
+  {
+   "label": "Wiring Mode",
+   "unit": "—",
+   "value": "Y"
+  },
+  {
+   "label": "Backdrive Torque",
+   "unit": "N.m",
+   "value": "0.2"
+  },
+  {
+   "label": "Backlash",
+   "unit": "Arcmin",
+   "value": "15"
+  },
+  {
+   "label": "Output Shaft Bearing Model",
+   "unit": "—",
+   "value": "XRBT 305"
+  },
+  {
+   "label": "Axial Load C",
+   "unit": "KN",
+   "value": "1.0"
+  },
+  {
+   "label": "Radial Load Cr",
+   "unit": "KN",
+   "value": "1.3"
+  },
+  {
+   "label": "Moment of Inertia",
+   "unit": "Kg.m²",
+   "value": "0.000082"
+  },
+  {
+   "label": "Encoder Type",
+   "unit": "—",
+   "value": "Dual Encoder ABS 17BIT/18BIT"
+  },
+  {
+   "label": "Absolute Positioning Accuracy",
+   "unit": "Degree",
+   "value": "0.4"
+  },
+  {
+   "label": "Repeat Positioning Accuracy",
+   "unit": "Degree",
+   "value": "0.3"
+  },
+  {
+   "label": "Communication Interface",
+   "unit": "—",
+   "value": "EtherCAT / CAN BUS"
+  },
+  {
+   "label": "Weight",
+   "unit": "Kg",
+   "value": "0.36"
+  },
+  {
+   "label": "Insulation Class",
+   "unit": "—",
+   "value": "F"
+  },
+  {
+   "label": "Dimensions",
+   "unit": "mm",
+   "value": "55×61"
+  },
+  {
+   "label": "Hollow Shaft Diameter",
+   "unit": "mm",
+   "value": "—"
+  }
+ ],
+ "notes": [
+  "1.The maximum operating voltage of the motor is 55V. It is recommended that customers add an external capacitor to regulate voltage, so as to ensure stable battery power supply and protect the PCB from damage caused by voltage fluctuations.",
+  "2. If voltage exceeds the rated value, the operating speed must not exceed the motor's rated speed."
+ ],
+ "stall": [],
+ "otherTables": [
+  {
+   "title": "Characteristic curve graph — header",
+   "rows": [
+    [
+     "Motor Type: RMD-X4-36",
+     "Rated Volt: 24.0(V)",
+     ""
+    ],
+    [
+     "Customer: Unknown",
+     "Feature: No Feature!",
+     "TestDate: 2026/06/06"
+    ]
+   ]
+  },
+  {
+   "title": "Characteristic curve graph — axis scales (chart itself not digitized)",
+   "rows": [
+    [
+     "Left axes",
+     "Pin(W) 0-350.0 (35.0/div)",
+     "U(V) 0-28.0 (2.8/div)",
+     "I(A) 0-16.0 (1.6/div)"
+    ],
+    [
+     "Right axes",
+     "Pout(W) 0-350.0 (35.0/div)",
+     "N(r/min) 0-100 (10/div)",
+     "Eff(%) 0-100 (10/div)"
+    ],
+    [
+     "X axis",
+     "T(N.m) 0-24.0 (ticks 0, 4.8, 9.6, 14.4, 19.2, 24.0)"
+    ]
+   ]
+  },
+  {
+   "title": "Characteristic curve graph — test data points",
+   "rows": [
+    [
+     "T(N.m)",
+     "N(r/min)",
+     "Pout(W)",
+     "U(V)",
+     "I(A)",
+     "Pin(W)",
+     "Eff(%)"
+    ],
+    [
+     "0.13",
+     "83",
+     "1.13",
+     "23.97",
+     "0.517",
+     "12.40",
+     "9.1"
+    ],
+    [
+     "0.13",
+     "83",
+     "1.13",
+     "23.97",
+     "0.527",
+     "12.63",
+     "8.9"
+    ],
+    [
+     "0.10",
+     "83",
+     "0.87",
+     "23.97",
+     "0.527",
+     "12.62",
+     "6.9"
+    ],
+    [
+     "0.00",
+     "82",
+     "0.00",
+     "23.97",
+     "0.600",
+     "14.38",
+     "0.0"
+    ],
+    [
+     "0.21",
+     "82",
+     "1.79",
+     "23.97",
+     "0.691",
+     "16.56",
+     "10.8"
+    ],
+    [
+     "0.52",
+     "84",
+     "4.55",
+     "23.96",
+     "0.802",
+     "19.21",
+     "23.7"
+    ],
+    [
+     "0.89",
+     "83",
+     "7.78",
+     "23.95",
+     "0.974",
+     "23.33",
+     "33.3"
+    ],
+    [
+     "1.34",
+     "83",
+     "11.67",
+     "23.95",
+     "1.253",
+     "30.02",
+     "38.9"
+    ],
+    [
+     "1.91",
+     "83",
+     "16.60",
+     "23.94",
+     "1.448",
+     "34.67",
+     "47.9"
+    ],
+    [
+     "2.58",
+     "83",
+     "22.39",
+     "23.93",
+     "1.811",
+     "43.34",
+     "51.7"
+    ],
+    [
+     "3.30",
+     "83",
+     "28.70",
+     "23.92",
+     "2.118",
+     "50.65",
+     "56.7"
+    ],
+    [
+     "4.11",
+     "83",
+     "35.70",
+     "23.90",
+     "2.476",
+     "59.18",
+     "60.3"
+    ],
+    [
+     "4.90",
+     "83",
+     "42.61",
+     "23.89",
+     "2.897",
+     "69.21",
+     "61.6"
+    ],
+    [
+     "5.80",
+     "83",
+     "50.39",
+     "23.87",
+     "3.343",
+     "79.80",
+     "63.1"
+    ],
+    [
+     "6.79",
+     "83",
+     "59.03",
+     "23.85",
+     "3.826",
+     "91.28",
+     "64.7"
+    ],
+    [
+     "7.79",
+     "83",
+     "67.68",
+     "23.83",
+     "4.407",
+     "105.05",
+     "64.4"
+    ],
+    [
+     "8.93",
+     "83",
+     "77.62",
+     "23.81",
+     "5.042",
+     "120.07",
+     "64.6"
+    ],
+    [
+     "10.01",
+     "83",
+     "87.04",
+     "23.79",
+     "5.698",
+     "135.55",
+     "64.2"
+    ],
+    [
+     "11.14",
+     "83",
+     "96.81",
+     "23.77",
+     "6.421",
+     "152.62",
+     "63.4"
+    ],
+    [
+     "12.25",
+     "83",
+     "106.49",
+     "23.74",
+     "7.138",
+     "169.46",
+     "62.8"
+    ],
+    [
+     "13.41",
+     "83",
+     "116.60",
+     "23.71",
+     "8.020",
+     "190.15",
+     "61.3"
+    ],
+    [
+     "14.65",
+     "83",
+     "127.32",
+     "23.68",
+     "8.944",
+     "211.78",
+     "60.1"
+    ],
+    [
+     "15.87",
+     "83",
+     "137.95",
+     "23.66",
+     "9.469",
+     "224.02",
+     "61.6"
+    ],
+    [
+     "17.18",
+     "82",
+     "147.56",
+     "23.61",
+     "10.494",
+     "247.84",
+     "59.5"
+    ],
+    [
+     "18.47",
+     "79",
+     "152.77",
+     "23.59",
+     "11.280",
+     "266.10",
+     "57.4"
+    ],
+    [
+     "19.82",
+     "74",
+     "153.58",
+     "23.55",
+     "12.278",
+     "289.20",
+     "53.1"
+    ],
+    [
+     "21.23",
+     "71",
+     "157.86",
+     "23.52",
+     "13.116",
+     "308.56",
+     "51.2"
+    ]
+   ]
+  },
+  {
+   "title": "Characteristic curve graph — summary",
+   "rows": [
+    [
+     "Description",
+     "T(N.m)",
+     "N(r/min)",
+     "Pout(W)",
+     "U(V)",
+     "I(A)",
+     "Pin(W)",
+     "Eff(%)"
+    ],
+    [
+     "No_Load",
+     "0.13",
+     "83",
+     "1.13",
+     "23.97",
+     "0.517",
+     "12.40",
+     "9.1"
+    ],
+    [
+     "Max_Eff",
+     "6.79",
+     "83",
+     "59.03",
+     "23.85",
+     "3.826",
+     "91.28",
+     "64.7"
+    ],
+    [
+     "Max_Pout",
+     "21.23",
+     "71",
+     "157.86",
+     "23.52",
+     "13.116",
+     "308.56",
+     "51.2"
+    ],
+    [
+     "Max_Torque",
+     "21.23",
+     "71",
+     "157.86",
+     "23.52",
+     "13.116",
+     "308.56",
+     "51.2"
+    ],
+    [
+     "The End",
+     "21.23",
+     "71",
+     "157.86",
+     "23.52",
+     "13.116",
+     "308.56",
+     "51.2"
+    ]
+   ]
+  }
+ ],
+ "drawing": {
+  "views": "Three views: left = end face WITHOUT the spigot (rear), centre = side elevation with the Ø35 spigot on the left, right = end face WITH the spigot (output). First-angle arrangement.",
+  "annotations": [
+   {
+    "text": "4 x ⌴ Ø2.7 ↓11 / 4 x M2.5 ↓5",
+    "view": "rear",
+    "meaning": "4 rear threaded holes: counterbore/relief symbol Ø2.7 11 deep, and M2.5 thread 5 deep; on rear P.C.D. Ø48 at ~65/155/245/335° (90° apart)"
+   },
+   {
+    "text": "P.C.D. Ø48",
+    "view": "rear",
+    "meaning": "rear-face bolt circle (also carries two hex socket screw heads at ~110°/290° and there is a small undimensioned dot/hole inside)"
+   },
+   {
+    "text": "Ø35 0/-0.03",
+    "view": "side",
+    "meaning": "diameter of the spigot protruding from the left (output) end"
+   },
+   {
+    "text": "Ø55 ±0.1",
+    "view": "side",
+    "meaning": "housing outer diameter (max diameter)"
+   },
+   {
+    "text": "61 ±0.5",
+    "view": "side",
+    "meaning": "overall axial length from the tip of the Ø35 spigot to the rear end face"
+   },
+   {
+    "text": "30°",
+    "view": "front",
+    "meaning": "upper-left: angular pitch between adjacent inner holes on P.C.D. Ø26 (pin at ~105° to M3 at ~135°)"
+   },
+   {
+    "text": "6 x M3 ↓6",
+    "view": "front",
+    "meaning": "upper-left callout: 6 threaded M3 holes, 6 deep, on inner P.C.D. Ø26"
+   },
+   {
+    "text": "P.C.D. Ø26",
+    "view": "front",
+    "meaning": "inner bolt circle on the Ø35 spigot (9 holes)"
+   },
+   {
+    "text": "P.C.D. Ø48",
+    "view": "front",
+    "meaning": "outer bolt circle on the housing annulus of the spigot face"
+   },
+   {
+    "text": "3 - Ø3 +0.03/0 ↓3",
+    "view": "front",
+    "meaning": "3 dowel-pin holes Ø3 (+0.03/0), 3 deep, on P.C.D. Ø26 (middle hole of each group; ~105/227/346°)"
+   },
+   {
+    "text": "6 x M3 ↓6",
+    "view": "front",
+    "meaning": "lower-left callout: 6 threaded M3 holes, 6 deep, on outer P.C.D. Ø48 at 60° spacing (~10/70/130/190/250/310°)"
+   },
+   {
+    "text": "2 - Ø3 +0.03/0 ↓4",
+    "view": "front",
+    "meaning": "2 dowel-pin holes Ø3 (+0.03/0), 4 deep, on outer P.C.D. Ø48, diametrically opposite (~115° and ~296°)"
+   },
+   {
+    "text": "30°",
+    "view": "front",
+    "meaning": "lower-right: angle between an outer assembly-screw centreline (~340°) and the adjacent outer M3 hole (~311°)"
+   },
+   {
+    "text": "15°",
+    "view": "front",
+    "meaning": "lower-right: angle between the outer M3 hole (~311°) and the adjacent outer Ø3 dowel hole (~296°)"
+   }
+  ],
+  "derived": {
+   "maxDiameterMm": 55,
+   "axialLengthMm": 61,
+   "axialLengthNote": "61 ±0.5 spans from the Ø35 spigot tip (left extension line drops from the spigot face) to the rear end face; matches 'Dimensions 55×61'. The spigot protrusion is NOT dimensioned on this sheet; by drawing scale it is ~3.3 mm (the non-L X4-36 sheet prints 3). A side connector is drawn on the cylindrical surface near the rear end, within the Ø55 outline; no axial protrusion.",
+   "outputFlange": {
+    "pcdMm": 26,
+    "holes": "6 x M3 ↓6 + 3 - Ø3 +0.03/0 ↓3 (9 holes on P.C.D. Ø26: three groups of three at 30° pitch, groups at 60° gaps)",
+    "pilotDiameterMm": 35,
+    "pilotNote": "Ø35 0/-0.03 spigot; output bearing XRBT 305 (crossed roller). Interpreted as the rotating output (not labeled as such)."
+   },
+   "frontHousingMount": {
+    "pcdMm": 48,
+    "holes": "6 x M3 ↓6 + 2 - Ø3 +0.03/0 ↓4",
+    "note": "Housing annulus on the spigot (output) face, between Ø35 and Ø55. Six hex socket screw heads in U-pockets on the same circle (~40/100/160/220/280/340°) are housing assembly screws (undimensioned)."
+   },
+   "rearMount": {
+    "pcdMm": 48,
+    "holes": "4 x ⌴ Ø2.7 ↓11 / 4 x M2.5 ↓5",
+    "note": "Rear face (opposite the spigot); 4 holes 90° apart, rotated ~25° off the drawing axes."
+   },
+   "throughHoleMm": null,
+   "throughHoleNote": "Hollow Shaft Diameter row is '—'. No through-hole dimensioned; spigot face shows an undimensioned ~Ø18 hub with two screw-head features."
+  }
+ },
+ "uncertain": [
+  {
+   "field": "drawing rear callout '4 x ⌴ Ø2.7 ↓11 / 4 x M2.5 ↓5'",
+   "reading": "Ø2.7 counterbore 11 deep + M2.5 thread 5 deep",
+   "why": "Two-line callout read clearly on zoom, but the geometry is unusual (an 11-deep Ø2.7 relief deeper than the 5-deep thread). It may mean the thread starts below an 11 mm relief, or that 11 is the drill depth; the sheet does not clarify. Verify on a physical part before choosing screw length."
+  },
+  {
+   "field": "drawing.derived.axialLengthNote (spigot protrusion)",
+   "reading": "~3.3 mm by scale",
+   "why": "Not printed on this sheet; estimated from pixels. Use 3 (from X4-36 sheet) only as a reference."
+  },
+  {
+   "field": "drawing.derived.outputFlange vs rear",
+   "reading": "spigot face = output, plain face = rear",
+   "why": "Not labeled on the sheet; inferred from geometry and first-angle layout."
+  },
+  {
+   "field": "drawing hole angular layout",
+   "reading": "see annotations",
+   "why": "Only 30°, 30°, 15° are printed; absolute angles estimated from pixel positions."
+  },
+  {
+   "field": "params Peak Torque vs Stall Torque",
+   "reading": "Peak Torque 30 N.m; Stall Torque 36 N.m",
+   "why": "Transcribed verbatim. Peak (30) is lower than the non-L X4-36 sheet's 34, and the tested curve only reaches 21.23 N.m at 24 V."
+  },
+  {
+   "field": "params Moment of Inertia",
+   "reading": "0.000082 Kg.m²",
+   "why": "Verbatim; unit is Kg.m² here (=0.82 Kg.cm²), different unit from the X4-36 sheet (0.3 Kg.cm²)."
+  }
+ ],
+ "specImage": "https://static.wixstatic.com/media/cab28a_d8a8e0059f92437fa9865849c288f823~mv2.jpg"
+}

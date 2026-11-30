@@ -1,0 +1,20 @@
+{
+ "LH_RMD_X8_Pro_MIR8_MIR1__3__1/arm_cuff_bicep_bracket_1": {
+  "fins_removed_mm3": 1183.3,
+  "volume_cm3": [
+   23.5,
+   22.32
+  ],
+  "pieces": 1,
+  "fin_pieces": 3
+ },
+ "RH_RMD_X8_Pro_MIR8_MIR1__3__1/arm_cuff_bicep_bracket_1": {
+  "fins_removed_mm3": 1181.2,
+  "volume_cm3": [
+   23.5,
+   22.32
+  ],
+  "pieces": 1,
+  "fin_pieces": 3
+ }
+}

@@ -1,0 +1,87 @@
+[
+ {
+  "slot": "LH_elbow_joint",
+  "part": "power_mount_arm_1",
+  "body": "LH_RMD_X8_Pro_MIR8_MIR1__3__1",
+  "action": "pin hole",
+  "pins_deg": [
+   292.5
+  ],
+  "removed_mm3": 46.6
+ },
+ {
+  "slot": "LL_Revolute81",
+  "part": "motor_calf_exal_mount_2",
+  "body": "LL_double_bracket_10deg_MIR_MIR_MIR_1",
+  "action": "pin hole",
+  "pins_deg": [
+   112.52,
+   292.56
+  ],
+  "removed_mm3": 117.1
+ },
+ {
+  "slot": "LL_hip_joint",
+  "part": "motor_yaw_cap__1__1",
+  "body": "PG_RMD_X10_V3Rotor_1",
+  "action": "pin left out (the part sweeps through it as the joint turns)",
+  "pins_deg": [
+   112.52
+  ],
+  "slot_angles_deg": [
+   30.0,
+   66.0
+  ]
+ },
+ {
+  "slot": "PG_left_leg_roll",
+  "part": "hard_limit_MIR_1",
+  "body": "PG_RMD_X10_S2_MIR4__2_Rotor_1",
+  "action": "pin hole",
+  "pins_deg": [
+   112.52
+  ],
+  "removed_mm3": 13.0
+ },
+ {
+  "slot": "PG_right_leg_roll",
+  "part": "hip_roll_front_bracket_strap_motor_1",
+  "body": "PG_RMD_X10_S2_MIR4__1_Rotor_1",
+  "action": "pin hole",
+  "pins_deg": [
+   112.52
+  ],
+  "removed_mm3": 12.0
+ },
+ {
+  "slot": "RH_elbow_joint",
+  "part": "power_mount_arm_1",
+  "body": "RH_RMD_X8_Pro_MIR8_MIR1__3__1",
+  "action": "pin hole",
+  "pins_deg": [
+   112.52
+  ],
+  "removed_mm3": 45.4
+ },
+ {
+  "slot": "RL_Revolute81",
+  "part": "motor_calf_exal_mount_2",
+  "body": "RL_double_bracket_10deg_MIR_MIR_MIR_1",
+  "action": "pin hole",
+  "pins_deg": [
+   112.52,
+   292.56
+  ],
+  "removed_mm3": 117.0
+ },
+ {
+  "slot": "RL_hip_joint",
+  "part": "motor_yaw_cap_1",
+  "body": "PG_RMD_X10_V3__1_Rotor_1",
+  "action": "pin left out (part turns or is not printed)",
+  "pins_deg": [
+   292.5
+  ],
+  "overlap_mm3": 36.9
+ }
+]

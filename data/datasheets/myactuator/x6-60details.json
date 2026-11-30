@@ -1,0 +1,355 @@
+{
+ "slug": "x6-60details",
+ "pageTitle": "V4-X6-60 Details",
+ "fullName": "RMD-X6-P20-60-C / RMD-X6-P20-60-E",
+ "shortName": "X6-60",
+ "version": "V4",
+ "brake": "N (without brake)",
+ "comms": "EtherCAT & CAN BUS",
+ "params": [
+  {
+   "label": "Reduction Ratio",
+   "unit": "—",
+   "value": "19.612"
+  },
+  {
+   "label": "Input Voltage",
+   "unit": "V",
+   "value": "48"
+  },
+  {
+   "label": "Voltage Range",
+   "unit": "V",
+   "value": "20-55"
+  },
+  {
+   "label": "No-Load Speed",
+   "unit": "RPM",
+   "value": "176"
+  },
+  {
+   "label": "No-Load Input Current",
+   "unit": "A",
+   "value": "0.9"
+  },
+  {
+   "label": "Rated Speed",
+   "unit": "RPM",
+   "value": "153"
+  },
+  {
+   "label": "Rated Torque",
+   "unit": "N.m",
+   "value": "20"
+  },
+  {
+   "label": "Rated Output Power",
+   "unit": "W",
+   "value": "320"
+  },
+  {
+   "label": "Rated Phase Current",
+   "unit": "A(rms)",
+   "value": "9.5"
+  },
+  {
+   "label": "Peak Torque",
+   "unit": "N.m",
+   "value": "60"
+  },
+  {
+   "label": "Peak Phase Current",
+   "unit": "A(rms)",
+   "value": "29.1"
+  },
+  {
+   "label": "Efficiency",
+   "unit": "%",
+   "value": "72.7"
+  },
+  {
+   "label": "Motor Back EMF Constant",
+   "unit": "Vdc/Krpm",
+   "value": "16"
+  },
+  {
+   "label": "Module Torque Constant",
+   "unit": "N.m/A",
+   "value": "2.1"
+  },
+  {
+   "label": "Line Resistance",
+   "unit": "Ω",
+   "value": "0.41"
+  },
+  {
+   "label": "Line Inductance",
+   "unit": "mH",
+   "value": "0.51"
+  },
+  {
+   "label": "Pole Pairs",
+   "unit": "—",
+   "value": "10"
+  },
+  {
+   "label": "Wiring Mode",
+   "unit": "—",
+   "value": "Y"
+  },
+  {
+   "label": "Backdrive Torque",
+   "unit": "N.m",
+   "value": "1.6"
+  },
+  {
+   "label": "Backlash",
+   "unit": "Arcmin",
+   "value": "≤15"
+  },
+  {
+   "label": "Output Bearing Type",
+   "unit": "—",
+   "value": "Crossed Roller Bearings"
+  },
+  {
+   "label": "Axial Load / Tensile load",
+   "unit": "KN",
+   "value": "1.8"
+  },
+  {
+   "label": "Axial Load / Compressive load",
+   "unit": "KN",
+   "value": "0.8"
+  },
+  {
+   "label": "Radial Load",
+   "unit": "KN",
+   "value": "2"
+  },
+  {
+   "label": "Moment of Inertia",
+   "unit": "Kg.cm²",
+   "value": "0.66"
+  },
+  {
+   "label": "Encoder Type",
+   "unit": "—",
+   "value": "Dual Encoder ABS-17BIT(Input) / 17BIT(Output)"
+  },
+  {
+   "label": "Control Accuracy",
+   "unit": "Degree",
+   "value": "<0.01"
+  },
+  {
+   "label": "Communication Interface",
+   "unit": "—",
+   "value": "EtherCAT & CAN BUS"
+  },
+  {
+   "label": "Weight",
+   "unit": "Kg",
+   "value": "0.82"
+  },
+  {
+   "label": "Insulation Class",
+   "unit": "—",
+   "value": "F"
+  }
+ ],
+ "notes": [
+  "1.The maximum operating voltage of the motor is 55V. It is recommended that customers add an external capacitor to regulate voltage, so as to ensure stable battery power supply and protect the PCB from damage caused by voltage fluctuations.",
+  "2. If voltage exceeds the rated value, the operating speed must not exceed the motor's rated speed."
+ ],
+ "stall": [
+  {
+   "torqueNm": "30",
+   "tempRiseC": "17",
+   "timeS": "15",
+   "phaseCurrentArms": "12.7"
+  },
+  {
+   "torqueNm": "40",
+   "tempRiseC": "29",
+   "timeS": "10",
+   "phaseCurrentArms": "17.7"
+  },
+  {
+   "torqueNm": "50",
+   "tempRiseC": "37",
+   "timeS": "8",
+   "phaseCurrentArms": "22.6"
+  },
+  {
+   "torqueNm": "60",
+   "tempRiseC": "24",
+   "timeS": "5",
+   "phaseCurrentArms": "28.3"
+  }
+ ],
+ "otherTables": [
+  {
+   "title": "Product Information (Dual encoder)",
+   "rows": [
+    [
+     "Actuator Full Name",
+     "With Brake/Without Brake",
+     "Communication"
+    ],
+    [
+     "RMD-X6-P20-60-C",
+     "N (without brake)",
+     "CAN BUS"
+    ],
+    [
+     "RMD-X6-P20-60-E",
+     "N (without brake)",
+     "EtherCAT"
+    ]
+   ]
+  }
+ ],
+ "drawing": {
+  "annotations": [
+   {
+    "text": "Ø8.6 Through Hole",
+    "view": "rear end (left)",
+    "meaning": "central through-hole diameter"
+   },
+   {
+    "text": "Ø80 ±0.1",
+    "view": "rear end (left)",
+    "meaning": "housing outer diameter (max)"
+   },
+   {
+    "text": "Ø53 0/-0.03",
+    "view": "side",
+    "meaning": "output flange / spigot diameter, tolerance 0/-0.03"
+   },
+   {
+    "text": "2 - Ø5 0/-0.02",
+    "view": "side",
+    "meaning": "2 locating pins Ø5, tolerance 0/-0.02, protruding from the output-side housing face"
+   },
+   {
+    "text": "2",
+    "view": "side",
+    "meaning": "locating pin protrusion beyond the output-side housing face"
+   },
+   {
+    "text": "3",
+    "view": "side",
+    "meaning": "Ø53 output flange face protrusion beyond the output-side housing face"
+   },
+   {
+    "text": "67.5 ±0.5",
+    "view": "side",
+    "meaning": "overall axial length, Ø53 output flange face to rear face"
+   },
+   {
+    "text": "45°",
+    "view": "output end (right)",
+    "meaning": "angle between two radial reference lines on PCD Ø72.5 (lines at ~67.5° and ~112.5°)"
+   },
+   {
+    "text": "22.5°",
+    "view": "output end (right)",
+    "meaning": "angular pitch of the outer M3 hole pattern on PCD Ø72.5"
+   },
+   {
+    "text": "2 x ⌴ Ø3 ↓8 / M3 ↓3",
+    "view": "output end (right)",
+    "meaning": "2 features on PCD Ø72.5, 180° apart, at the locating-pin positions: counterbore-symbol Ø3 depth 8 with M3 thread depth 3 (exact meaning unclear)"
+   },
+   {
+    "text": "10 x ⌴ Ø3.4 ↓3 / M3 ↓6",
+    "view": "output end (right)",
+    "meaning": "10 mounting holes on PCD Ø72.5: Ø3.4 counterbore/relief 3 deep, then M3 thread 6 deep"
+   },
+   {
+    "text": "Ø32",
+    "view": "output end (right)",
+    "meaning": "outer diameter of the hatched (recessed) central area"
+   },
+   {
+    "text": "Ø18",
+    "view": "output end (right)",
+    "meaning": "inner diameter circle within the hatched central area"
+   },
+   {
+    "text": "Depth of the shaded area 3.2",
+    "view": "output end (right)",
+    "meaning": "hatched central area is recessed 3.2 mm"
+   },
+   {
+    "text": "12 x M4 ↓5",
+    "view": "output end (right)",
+    "meaning": "12 tapped M4 holes, 5 mm deep, in the output flange"
+   },
+   {
+    "text": "P.C.D. Ø44",
+    "view": "output end (right)",
+    "meaning": "pitch circle of the 12×M4↓5 output flange holes"
+   },
+   {
+    "text": "P.C.D. Ø72.5",
+    "view": "output end (right)",
+    "meaning": "pitch circle of the outer housing-face hole pattern (10×M3 and 2× pin features)"
+   }
+  ],
+  "derived": {
+   "maxDiameterMm": 80,
+   "axialLengthMm": 67.5,
+   "axialLengthNote": "67.5 ±0.5 printed overall, measured from the Ø53 output flange face (which protrudes 3 from the housing face) to the rear face. The 2-Ø5 pins protrude only 2 from the housing face, so they do not extend the length. Housing body without flange protrusion = 64.5 (derived).",
+   "outputFlange": {
+    "pcdMm": 44,
+    "holes": "12 x M4 ↓5",
+    "pilotDiameterMm": 53,
+    "pilotTolerance": "0/-0.03",
+    "note": "Central hatched area Ø32 (with Ø18 circle) is recessed 3.2. Output flange protrudes 3 from housing face."
+   },
+   "outputSideHousingMount": {
+    "pcdMm": 72.5,
+    "holes": "10 x ⌴ Ø3.4 ↓3 / M3 ↓6",
+    "locating": "2 - Ø5 0/-0.02 pins protruding 2, on PCD Ø72.5 180° apart (callout 2 x ⌴ Ø3 ↓8 / M3 ↓3)"
+   },
+   "rearMount": null,
+   "rearMountNote": "Rear view shows 4 holes in lobes at 90° but they carry no dimension callout; no rear mounting spec on this sheet.",
+   "throughHoleMm": 8.6
+  }
+ },
+ "uncertain": [
+  {
+   "field": "2 x ⌴ Ø3 ↓8 / M3 ↓3",
+   "reading": "2 x ⌴ Ø3 ↓8, M3 ↓3",
+   "why": "Text is clearly legible, but a Ø3 counterbore combined with an M3 thread is unusual; the leader points to the double-circle features that coincide with the 2-Ø5 pins shown in the side view. Could be tapped pins / pin holes. Do not rely on this callout for pin-hole sizing without the CAD."
+  },
+  {
+   "field": "Ø32 / Ø18 / shaded area",
+   "reading": "hatched area between ~Ø18 and Ø32 recessed 3.2",
+   "why": "Hatching boundaries are clear at Ø32; whether the hatch also covers inside Ø18 (down to the Ø8.6 hole) is ambiguous at this resolution."
+  },
+  {
+   "field": "stall row 60 Nm",
+   "reading": "60 N.m / 24 °C / 5 s / 28.3 Arms",
+   "why": "Transcribed as printed (verified on zoom); temperature rise 24 is lower than the 50 N.m row (37), which looks like a datasheet inconsistency."
+  },
+  {
+   "field": "fullName",
+   "reading": "RMD-X6-P20-60-C / RMD-X6-P20-60-E",
+   "why": "Two full names listed (CAN BUS vs EtherCAT variants)."
+  },
+  {
+   "field": "4 large double-circle holes on PCD Ø72.5",
+   "reading": "unannotated",
+   "why": "Four larger double-circle holes at ~90° spacing on the outer ring carry no callout; not included in the 10 x M3 count."
+  },
+  {
+   "field": "45° / 22.5° reference lines",
+   "reading": "45°, 22.5°",
+   "why": "Values clear; the exact features the angle lines reference were inferred from geometry."
+  }
+ ],
+ "specImage": "https://static.wixstatic.com/media/cab28a_e1bfa52ed5ae4315b776f8945bf57dcb~mv2.jpg"
+}

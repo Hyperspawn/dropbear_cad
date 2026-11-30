@@ -1,0 +1,30 @@
+[
+ {
+  "motor": "ACT_X8-120_RL_hip_joint",
+  "body": "RH_shoulder_ex_al_interface_1",
+  "part": "aero_finger_navy",
+  "overlap_mm3": 380.5,
+  "class": "hand"
+ },
+ {
+  "motor": "ACT_X8-120_RL_hip_joint",
+  "body": "RH_shoulder_ex_al_interface_1",
+  "part": "aero_finger_accent",
+  "overlap_mm3": 182.9,
+  "class": "hand"
+ },
+ {
+  "motor": "ACT_X8-120_RL_hip_joint",
+  "body": "RH_shoulder_ex_al_interface_1",
+  "part": "aero_finger_steel",
+  "overlap_mm3": 10.6,
+  "class": "hand"
+ },
+ {
+  "motor": "ACT_X8-120_RL_hip_joint",
+  "body": "RH_shoulder_ex_al_interface_1",
+  "part": "aero_finger_light",
+  "overlap_mm3": 6.6,
+  "class": "hand"
+ }
+]

@@ -1,0 +1,131 @@
+{
+ "slot": "LL_hip_joint",
+ "slot_name": "hip pitch",
+ "motor": "X8-120",
+ "role": "mount",
+ "part": "hip_motor_bracket_v5_right_MIR_1",
+ "body": "LL_RMD_X10_S2_MIR4__3_Stator_1",
+ "nodes": 51251,
+ "tets": 246158,
+ "supports": 3303,
+ "loaded_nodes": 2028,
+ "held_at": "contacts with its link",
+ "volume_cm3": 67.62,
+ "loads": {
+  "F_rad_N": 1579.7,
+  "F_ax_N": 242.4,
+  "M_bend_Nm": 146.34,
+  "M_ax_Nm": 152.92,
+  "stall_Nm": 120.0,
+  "source": "joint wrench (PhysX) + peak motor torque",
+  "torque_from": "lunge",
+  "from": {
+   "F_rad": "lunge",
+   "F_ax": "walker",
+   "M_bend": "lunge",
+   "M_ax": "lunge"
+  }
+ },
+ "cases": {
+  "motion_0": {
+   "vm_max_MPa": 49.87,
+   "vm_away_MPa": 8.18,
+   "vm_vol995_MPa": 10.33,
+   "over_allow_cm3": 0.015,
+   "disp_max_mm": 0.0234
+  },
+  "motion_90": {
+   "vm_max_MPa": 62.04,
+   "vm_away_MPa": 8.16,
+   "vm_vol995_MPa": 10.24,
+   "over_allow_cm3": 0.012,
+   "disp_max_mm": 0.0288
+  },
+  "motion_180": {
+   "vm_max_MPa": 37.66,
+   "vm_away_MPa": 6.4,
+   "vm_vol995_MPa": 9.59,
+   "over_allow_cm3": 0.002,
+   "disp_max_mm": 0.0184
+  },
+  "motion_270": {
+   "vm_max_MPa": 52.62,
+   "vm_away_MPa": 9.25,
+   "vm_vol995_MPa": 10.2,
+   "over_allow_cm3": 0.009,
+   "disp_max_mm": 0.025
+  },
+  "stall_0": {
+   "vm_max_MPa": 46.47,
+   "vm_away_MPa": 7.24,
+   "vm_vol995_MPa": 9.53,
+   "over_allow_cm3": 0.01,
+   "disp_max_mm": 0.022
+  },
+  "stall_90": {
+   "vm_max_MPa": 59.84,
+   "vm_away_MPa": 7.86,
+   "vm_vol995_MPa": 9.57,
+   "over_allow_cm3": 0.012,
+   "disp_max_mm": 0.0278
+  },
+  "stall_180": {
+   "vm_max_MPa": 35.25,
+   "vm_away_MPa": 5.9,
+   "vm_vol995_MPa": 8.97,
+   "over_allow_cm3": 0.001,
+   "disp_max_mm": 0.0179
+  },
+  "stall_270": {
+   "vm_max_MPa": 51.56,
+   "vm_away_MPa": 8.8,
+   "vm_vol995_MPa": 9.47,
+   "over_allow_cm3": 0.008,
+   "disp_max_mm": 0.0247
+  }
+ },
+ "motion": {
+  "case": "motion_270",
+  "vm_MPa": 9.25,
+  "vm_vol995_MPa": 10.2,
+  "over_allow_cm3": 0.009,
+  "safety_factor": 2.7,
+  "safety_factor_bulk": 2.45,
+  "disp_max_mm": 0.025
+ },
+ "stall": {
+  "case": "stall_270",
+  "vm_MPa": 8.8,
+  "vm_vol995_MPa": 9.47,
+  "over_allow_cm3": 0.008,
+  "safety_factor": 2.84,
+  "safety_factor_bulk": 2.64,
+  "disp_max_mm": 0.0247
+ },
+ "fatigue_ok": true,
+ "material": "PLA (solid print)",
+ "allowable_MPa": 25.0,
+ "verdict": "ok",
+ "peak_rule": "away from supports and the loaded face by 2.0 mm, no slivers",
+ "print": {
+  "best_build_axis_world": [
+   -0.707,
+   -0.123,
+   -0.696
+  ],
+  "best_from_motor_axis_deg": 90.0,
+  "best_margin_bulk": 6.37,
+  "best_margin_peak": 5.32,
+  "flat_margin_bulk": 5.02,
+  "flat_margin_peak": 3.84,
+  "worst_margin_bulk": 4.48,
+  "worst_margin_peak": 2.78,
+  "strengths_MPa": {
+   "in_layer": 50.0,
+   "across_layers": 25.0,
+   "shear_between_layers": 20.0
+  },
+  "note": "flat = build axis along the motor axis (layers parallel to the motor's mounting face)"
+ },
+ "solve_s": 450.6
+}

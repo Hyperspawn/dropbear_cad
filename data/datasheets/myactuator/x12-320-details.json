@@ -1,0 +1,333 @@
+{
+ "slug": "x12-320-details",
+ "pageTitle": "V4-X12-320 Details",
+ "fullName": "RMD-X12-P20-320-E",
+ "shortName": "X12-320",
+ "version": "V4",
+ "brake": "N (without Brake)",
+ "comms": "EtherCAT & CAN BUS",
+ "tags": [
+  "Dual encoder"
+ ],
+ "params": [
+  {
+   "label": "Reduction Ratio",
+   "unit": "—",
+   "value": "20"
+  },
+  {
+   "label": "Input Voltage",
+   "unit": "V",
+   "value": "48"
+  },
+  {
+   "label": "Voltage Range",
+   "unit": "V",
+   "value": "20-70"
+  },
+  {
+   "label": "No-Load Speed",
+   "unit": "RPM",
+   "value": "125"
+  },
+  {
+   "label": "No-Load Input Current",
+   "unit": "A",
+   "value": "2.7"
+  },
+  {
+   "label": "Rated Speed",
+   "unit": "RPM",
+   "value": "100"
+  },
+  {
+   "label": "Rated Torque",
+   "unit": "N.m",
+   "value": "85"
+  },
+  {
+   "label": "Rated Output Power",
+   "unit": "W",
+   "value": "900"
+  },
+  {
+   "label": "Rated Phase Current",
+   "unit": "A(rms)",
+   "value": "30"
+  },
+  {
+   "label": "Peak Torque",
+   "unit": "N.m",
+   "value": "320"
+  },
+  {
+   "label": "Peak Phase Current",
+   "unit": "A(rms)",
+   "value": "100"
+  },
+  {
+   "label": "Efficiency",
+   "unit": "%",
+   "value": "75"
+  },
+  {
+   "label": "Motor Back EMF Constant",
+   "unit": "Vdc/Krpm",
+   "value": "17.9"
+  },
+  {
+   "label": "Module Torque Constant",
+   "unit": "N.m/A",
+   "value": "3.3"
+  },
+  {
+   "label": "Line Resistance",
+   "unit": "Ω",
+   "value": "0.12"
+  },
+  {
+   "label": "Line Inductance",
+   "unit": "mH",
+   "value": "0.05"
+  },
+  {
+   "label": "Pole Pairs",
+   "unit": "—",
+   "value": "20"
+  },
+  {
+   "label": "Wiring Mode",
+   "unit": "—",
+   "value": "Y"
+  },
+  {
+   "label": "Backdrive Torque",
+   "unit": "N.m",
+   "value": "3.8"
+  },
+  {
+   "label": "Backlash",
+   "unit": "Arcmin",
+   "value": "≤15"
+  },
+  {
+   "label": "Output Bearing Type",
+   "unit": "—",
+   "value": "Crossed Roller Bearings"
+  },
+  {
+   "label": "Axial Load / Tensile load",
+   "unit": "KN",
+   "value": "4.5"
+  },
+  {
+   "label": "Axial Load / Compressive load",
+   "unit": "KN",
+   "value": "4.5"
+  },
+  {
+   "label": "Radial Load",
+   "unit": "KN",
+   "value": "5"
+  },
+  {
+   "label": "Moment of Inertia",
+   "unit": "Kg.cm²",
+   "value": "12.9"
+  },
+  {
+   "label": "Encoder Type & Interface",
+   "unit": "—",
+   "value": "Dual Encoder ABS-17BIT (Input) /17BIT (Output)"
+  },
+  {
+   "label": "Control Accuracy",
+   "unit": "Degree",
+   "value": "<0.01"
+  },
+  {
+   "label": "Communication Interface",
+   "unit": "—",
+   "value": "EtherCAT & CAN BUS"
+  },
+  {
+   "label": "Weight",
+   "unit": "Kg",
+   "value": "2.37"
+  },
+  {
+   "label": "Insulation Class",
+   "unit": "—",
+   "value": "F"
+  }
+ ],
+ "notes": [
+  "1.The maximum operating voltage of the motor is 55V. It is recommended that customers add an external capacitor to regulate voltage, so as to ensure stable battery power supply and protect the PCB from damage caused by voltage fluctuations.",
+  "2. If voltage exceeds the rated value, the operating speed must not exceed the motor's rated speed."
+ ],
+ "stall": [
+  {
+   "torqueNm": "150",
+   "tempRiseC": "13",
+   "timeS": "10",
+   "phaseCurrentArms": "37.5"
+  },
+  {
+   "torqueNm": "200",
+   "tempRiseC": "5",
+   "timeS": "8",
+   "phaseCurrentArms": "49.5"
+  },
+  {
+   "torqueNm": "250",
+   "tempRiseC": "7",
+   "timeS": "7",
+   "phaseCurrentArms": "61.5"
+  },
+  {
+   "torqueNm": "300",
+   "tempRiseC": "43",
+   "timeS": "3",
+   "phaseCurrentArms": "75.3"
+  }
+ ],
+ "stallHeaders": [
+  "Torque (N.m)",
+  "Temperature Rise (℃)",
+  "Stall Time (s)",
+  "Phase Current (Arms)"
+ ],
+ "otherTables": [],
+ "drawing": {
+  "views": {
+   "left": "rear face (driver cover with heat-sink grooves, connector cut-out, through hole, 4 counterbored cover screws)",
+   "center": "side elevation, output side on the left, small rear boss on the right",
+   "right": "output (front) face: output flange + front housing ring"
+  },
+  "annotations": [
+   {
+    "text": "Ø124 ±0.1",
+    "view": "rear",
+    "meaning": "overall housing outer diameter (diameter leader across the outer circle of the rear view)"
+   },
+   {
+    "text": "Through Hole Ø12.6",
+    "view": "rear",
+    "meaning": "central through hole"
+   },
+   {
+    "text": "Ø109 0/-0.1",
+    "view": "side",
+    "meaning": "front step (shoulder) diameter behind the output spigot"
+   },
+   {
+    "text": "Ø85 0/-0.03",
+    "view": "side",
+    "meaning": "output spigot / pilot diameter (front-most)"
+   },
+   {
+    "text": "3",
+    "view": "side",
+    "meaning": "axial protrusion of the Ø85 spigot beyond the Ø109 step face"
+   },
+   {
+    "text": "12.5",
+    "view": "side",
+    "meaning": "axial length of the Ø109 step (Ø109 face to start of the Ø124 finned housing)"
+   },
+   {
+    "text": "65",
+    "view": "side",
+    "meaning": "axial length of the Ø124 finned housing incl. rear cover (excl. the small rear boss)"
+   },
+   {
+    "text": "85 ±0.5",
+    "view": "side",
+    "meaning": "overall axial length, Ø85 spigot face to the end of the rear boss"
+   },
+   {
+    "text": "3 x Ø4 +0.012/0 ↓5",
+    "view": "output",
+    "meaning": "3 dowel/locating pin holes Ø4 (+0.012/0), 5 mm deep, on P.C.D. Ø72 (120° apart, one at 15° above horizontal)"
+   },
+   {
+    "text": "12 x M5 - 6H ↓9",
+    "view": "output",
+    "meaning": "12 output flange threads M5-6H, 9 mm deep, on P.C.D. Ø72"
+   },
+   {
+    "text": "P.C.D Ø116.5",
+    "view": "output",
+    "meaning": "front housing bolt circle (outer ring)"
+   },
+   {
+    "text": "P.C.D. Ø72",
+    "view": "output",
+    "meaning": "output flange bolt circle"
+   },
+   {
+    "text": "16 x M4 - 6H ↓8",
+    "view": "output",
+    "meaning": "16 front housing threads M4-6H, 8 mm deep, on P.C.D Ø116.5"
+   },
+   {
+    "text": "15°",
+    "view": "output",
+    "meaning": "angular position of a Ø4 dowel hole above the horizontal centreline"
+   }
+  ],
+  "derived": {
+   "maxDiameterMm": 124,
+   "maxDiameterNote": "Ø124 ±0.1 shown on the rear view only; the side view does not repeat the housing OD.",
+   "axialLengthMm": 85,
+   "axialLengthNote": "85 ±0.5 is the overall dimension. Stack: 3 (Ø85 spigot) + 12.5 (Ø109 step) + 65 (Ø124 housing) + ~4.5 (rear boss, not dimensioned; = 85 - 80.5, confirmed by pixel measurement).",
+   "outputFlange": {
+    "pcdMm": 72,
+    "holes": "12 x M5 - 6H ↓9",
+    "pilotDiameterMm": 85,
+    "pilotTolerance": "0/-0.03",
+    "pilotProtrusionMm": 3,
+    "dowels": "3 x Ø4 +0.012/0 ↓5 on P.C.D. Ø72"
+   },
+   "frontHousingMount": {
+    "pcdMm": 116.5,
+    "holes": "16 x M4 - 6H ↓8",
+    "stepDiameterMm": 109,
+    "stepTolerance": "0/-0.1",
+    "stepLengthMm": 12.5
+   },
+   "rearMount": null,
+   "rearMountNote": "No rear mounting PCD or threads are annotated; the rear view shows only 4 counterbored cover screws (undimensioned).",
+   "throughHoleMm": 12.6,
+   "throughHoleNote": "Through Hole Ø12.6 annotated on the rear view."
+  }
+ },
+ "uncertain": [
+  {
+   "field": "drawing.views",
+   "reading": "left = rear, right = output face",
+   "why": "Views are not labelled; inferred from geometry (Ø85/Ø109 match the right-view rings, heat-sink cover + through hole on the left view)."
+  },
+  {
+   "field": "dowel P.C.D.",
+   "reading": "3 x Ø4 dowels sit on the P.C.D. Ø72 circle",
+   "why": "Inferred from hole positions in the zoomed view; the drawing does not give a separate dowel PCD."
+  },
+  {
+   "field": "rear boss length",
+   "reading": "~4.5 mm",
+   "why": "Not annotated; derived from 85 - 3 - 12.5 - 65."
+  },
+  {
+   "field": "stall[].tempRiseC",
+   "reading": "13, 5, 7, 43",
+   "why": "Read clearly from the full-resolution image (verified twice), but the sequence is non-monotonic vs torque; possible error on the source sheet."
+  },
+  {
+   "field": "notes[0]",
+   "reading": "maximum operating voltage of the motor is 55V",
+   "why": "Verbatim; conflicts with Voltage Range 20-70 V in the same sheet."
+  }
+ ],
+ "specImage": "https://static.wixstatic.com/media/cab28a_8a7a81c696f9428882ab98f45930d4f1~mv2.jpg"
+}

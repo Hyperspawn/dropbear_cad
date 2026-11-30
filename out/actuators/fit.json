@@ -1,0 +1,2248 @@
+[
+ {
+  "joint": "PG_left_leg_pitch",
+  "slot": "hip roll",
+  "final": "X8-120",
+  "today": null,
+  "cad_parts": [
+   "RMD_X10_S2_MIR4__2_Stator_1",
+   "RMD_X10_S2_MIR4__2_Rotor_1"
+  ],
+  "old_envelope_mm": {
+   "dia": 122.0,
+   "len": 74.0
+  },
+  "new_envelope_mm": {
+   "dia": 96.0,
+   "len": 76.0
+  },
+  "grows_mm": {
+   "radius": -13.0,
+   "length": 2.0
+  },
+  "hits": [
+   {
+    "body": "world",
+    "part": "butt_mag__1__1",
+    "points": 526,
+    "depth_mm": 1.5
+   }
+  ],
+  "worst_depth_mm": 1.5,
+  "candidates": {
+   "X8 Pro": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X10 1:7": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "CEM-60": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X6-60": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X8-150": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X8-120": {
+    "worst_depth_mm": 1.5,
+    "hits": [
+     "butt_mag__1__1 1.5"
+    ]
+   },
+   "X10-200": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   }
+  },
+  "anchor": [
+   -0.0853319987654686,
+   -0.008719978854060173,
+   1.1976709365844727
+  ],
+  "axis": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "out_face_s": 0.0005000092787668109,
+  "back": -1.0,
+  "own_parts": [
+   [
+    "world",
+    "RMD_X10_S2_MIR4__2_Stator_1"
+   ],
+   [
+    "PG_RMD_X10_S2_MIR4__2_Rotor_1",
+    "RMD_X10_S2_MIR4__2_Rotor_1"
+   ]
+  ]
+ },
+ {
+  "joint": "PG_left_leg_roll",
+  "slot": "hip yaw",
+  "final": "X8-120",
+  "today": "X10 1:7",
+  "cad_parts": [
+   "RMD_X10_V3Stator_1",
+   "RMD_X10_V3Rotor_1"
+  ],
+  "old_envelope_mm": {
+   "dia": 122.0,
+   "len": 51.1
+  },
+  "new_envelope_mm": {
+   "dia": 96.0,
+   "len": 76.0
+  },
+  "grows_mm": {
+   "radius": -13.0,
+   "length": 24.9
+  },
+  "hits": [],
+  "worst_depth_mm": 0.0,
+  "candidates": {
+   "X8 Pro": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X10 1:7": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "CEM-60": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X6-60": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X8-150": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X8-120": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X10-200": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   }
+  },
+  "anchor": [
+   0.02616800367832184,
+   -0.003329978324472904,
+   1.1764119379222393
+  ],
+  "axis": [
+   -0.0,
+   -0.17364796311995495,
+   -0.9848077908426045
+  ],
+  "out_face_s": 0.0005004512261434649,
+  "back": -1.0,
+  "own_parts": [
+   [
+    "PG_RMD_X10_S2_MIR4__2_Rotor_1",
+    "RMD_X10_V3Stator_1"
+   ],
+   [
+    "PG_RMD_X10_V3Rotor_1",
+    "RMD_X10_V3Rotor_1"
+   ]
+  ]
+ },
+ {
+  "joint": "PG_right_leg_pitch",
+  "slot": "hip roll",
+  "final": "X8-120",
+  "today": null,
+  "cad_parts": [
+   "RMD_X10_S2_MIR4__1_Stator_1",
+   "RMD_X10_S2_MIR4__1_Rotor_1"
+  ],
+  "old_envelope_mm": {
+   "dia": 122.0,
+   "len": 74.0
+  },
+  "new_envelope_mm": {
+   "dia": 96.0,
+   "len": 76.0
+  },
+  "grows_mm": {
+   "radius": -13.0,
+   "length": 2.0
+  },
+  "hits": [
+   {
+    "body": "world",
+    "part": "butt_mag_1",
+    "points": 526,
+    "depth_mm": 1.5
+   }
+  ],
+  "worst_depth_mm": 1.5,
+  "candidates": {
+   "X8 Pro": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X10 1:7": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "CEM-60": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X6-60": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X8-150": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X8-120": {
+    "worst_depth_mm": 1.5,
+    "hits": [
+     "butt_mag_1 1.5"
+    ]
+   },
+   "X10-200": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   }
+  },
+  "anchor": [
+   -0.0853319987654686,
+   -0.13071995973587036,
+   1.1976709365844727
+  ],
+  "axis": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "out_face_s": 0.0005000092787668109,
+  "back": -1.0,
+  "own_parts": [
+   [
+    "world",
+    "RMD_X10_S2_MIR4__1_Stator_1"
+   ],
+   [
+    "PG_RMD_X10_S2_MIR4__1_Rotor_1",
+    "RMD_X10_S2_MIR4__1_Rotor_1"
+   ]
+  ]
+ },
+ {
+  "joint": "PG_right_leg_roll",
+  "slot": "hip yaw",
+  "final": "X8-120",
+  "today": "X10 1:7",
+  "cad_parts": [
+   "RMD_X10_V3__1_Stator_1",
+   "RMD_X10_V3__1_Rotor_1"
+  ],
+  "old_envelope_mm": {
+   "dia": 122.0,
+   "len": 51.1
+  },
+  "new_envelope_mm": {
+   "dia": 96.0,
+   "len": 76.0
+  },
+  "grows_mm": {
+   "radius": -13.0,
+   "length": 24.9
+  },
+  "hits": [],
+  "worst_depth_mm": 0.0,
+  "candidates": {
+   "X8 Pro": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X10 1:7": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "CEM-60": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X6-60": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X8-150": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X8-120": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X10-200": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   }
+  },
+  "anchor": [
+   0.02616800367832184,
+   -0.13611096190288663,
+   1.1764119360595942
+  ],
+  "axis": [
+   -0.0,
+   0.17364796311995495,
+   -0.9848077908426045
+  ],
+  "out_face_s": 0.0005005128677862359,
+  "back": -1.0,
+  "own_parts": [
+   [
+    "PG_RMD_X10_S2_MIR4__1_Rotor_1",
+    "RMD_X10_V3__1_Stator_1"
+   ],
+   [
+    "PG_RMD_X10_V3__1_Rotor_1",
+    "RMD_X10_V3__1_Rotor_1"
+   ]
+  ]
+ },
+ {
+  "joint": "LL_hip_joint",
+  "slot": "hip pitch",
+  "final": "X8-120",
+  "today": "CEM-60",
+  "cad_parts": [
+   "RMD_X10_S2_MIR4__3_Rotor_1",
+   "RMD_X10_S2_MIR4__3_Stator_1"
+  ],
+  "old_envelope_mm": {
+   "dia": 122.0,
+   "len": 73.5
+  },
+  "new_envelope_mm": {
+   "dia": 96.0,
+   "len": 76.0
+  },
+  "grows_mm": {
+   "radius": -13.0,
+   "length": 2.5
+  },
+  "hits": [
+   {
+    "body": "LL_RMD_X10_S2_MIR4__3_Stator_1",
+    "part": "knee_bend_motor_bracket_hip__1__1",
+    "points": 482,
+    "depth_mm": 2.0
+   }
+  ],
+  "worst_depth_mm": 2.0,
+  "candidates": {
+   "X8 Pro": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X10 1:7": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "CEM-60": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X6-60": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X8-150": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X8-120": {
+    "worst_depth_mm": 2.0,
+    "hits": [
+     "knee_bend_motor_bracket_hip__1__1 2.0"
+    ]
+   },
+   "X10-200": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   }
+  },
+  "anchor": [
+   0.041756004095077515,
+   0.005687021650373936,
+   1.112372986972332
+  ],
+  "axis": [
+   0.0,
+   0.9848077908426045,
+   -0.17364796311995495
+  ],
+  "out_face_s": -1.1991442422365495e-09,
+  "back": 1.0,
+  "own_parts": [
+   [
+    "PG_RMD_X10_V3Rotor_1",
+    "RMD_X10_S2_MIR4__3_Rotor_1"
+   ],
+   [
+    "LL_RMD_X10_S2_MIR4__3_Stator_1",
+    "RMD_X10_S2_MIR4__3_Stator_1"
+   ]
+  ]
+ },
+ {
+  "joint": "LL_knee_actuator_joint",
+  "slot": "knee",
+  "final": "X10-200",
+  "today": "CEM-60",
+  "cad_parts": [
+   "RMD_X10_S2_MIR4Stator_1",
+   "RMD_X10_S2_MIR4Rotor_1"
+  ],
+  "old_envelope_mm": {
+   "dia": 122.0,
+   "len": 73.5
+  },
+  "new_envelope_mm": {
+   "dia": 124.0,
+   "len": 63.5
+  },
+  "grows_mm": {
+   "radius": 1.0,
+   "length": -10.0
+  },
+  "hits": [],
+  "worst_depth_mm": 0.0,
+  "candidates": {
+   "X8 Pro": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X10 1:7": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "CEM-60": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X6-60": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X8-150": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X8-120": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X10-200": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   }
+  },
+  "anchor": [
+   -0.02995399385690689,
+   0.05059085744986767,
+   1.0042326410826505
+  ],
+  "axis": [
+   0.0,
+   -0.9848077908426045,
+   0.17364796311995495
+  ],
+  "out_face_s": -4.639908119177805e-09,
+  "back": 1.0,
+  "own_parts": [
+   [
+    "LL_RMD_X10_S2_MIR4__3_Stator_1",
+    "RMD_X10_S2_MIR4Stator_1"
+   ],
+   [
+    "LL_RMD_X10_S2_MIR4Rotor_1",
+    "RMD_X10_S2_MIR4Rotor_1"
+   ]
+  ]
+ },
+ {
+  "joint": "LL_Revolute67",
+  "slot": "ankle A",
+  "final": "X6-60",
+  "today": "X8 Pro",
+  "cad_parts": [
+   "RMD_X8_Pro_MIR8_MIR1_2"
+  ],
+  "old_envelope_mm": {
+   "dia": 98.3,
+   "len": 51.7
+  },
+  "new_envelope_mm": {
+   "dia": 80.0,
+   "len": 67.5
+  },
+  "grows_mm": {
+   "radius": -9.1,
+   "length": 15.8
+  },
+  "hits": [
+   {
+    "body": "LL_double_bracket_10deg_MIR_MIR_MIR_1",
+    "part": "calf_cover_1",
+    "points": 781,
+    "depth_mm": 5.0
+   },
+   {
+    "body": "LL_double_bracket_10deg_MIR_MIR_MIR_1",
+    "part": "bearing_sensor_adapter_1",
+    "points": 375,
+    "depth_mm": 4.9
+   },
+   {
+    "body": "LL_double_bracket_10deg_MIR_MIR_MIR_1",
+    "part": "bearing_sensor_adapter_arm_1",
+    "points": 142,
+    "depth_mm": 4.9
+   }
+  ],
+  "worst_depth_mm": 5.0,
+  "candidates": {
+   "X8 Pro": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X10 1:7": {
+    "worst_depth_mm": 11.4,
+    "hits": [
+     "leftleg_2020_400mm_1 11.4",
+     "calf_skin_1 11.4",
+     "RMD_X8_Pro_MIR8_MIR1_1 11.3"
+    ]
+   },
+   "CEM-60": {
+    "worst_depth_mm": 3.8,
+    "hits": [
+     "calf_cover_1 3.8",
+     "bearing_sensor_adapter_1 1.1"
+    ]
+   },
+   "X6-60": {
+    "worst_depth_mm": 5.0,
+    "hits": [
+     "calf_cover_1 5.0",
+     "bearing_sensor_adapter_1 4.9",
+     "bearing_sensor_adapter_arm_1 4.9"
+    ]
+   },
+   "X8-150": {
+    "worst_depth_mm": 13.0,
+    "hits": [
+     "calf_cover_1 13.0",
+     "bearing_sensor_adapter_1 12.9",
+     "bearing_sensor_adapter_arm_1 8.5"
+    ]
+   },
+   "X8-120": {
+    "worst_depth_mm": 13.0,
+    "hits": [
+     "calf_cover_1 13.0",
+     "bearing_sensor_adapter_1 12.9",
+     "bearing_sensor_adapter_arm_1 12.9"
+    ]
+   },
+   "X10-200": {
+    "worst_depth_mm": 12.4,
+    "hits": [
+     "leftleg_2020_400mm_1 12.4",
+     "calf_skin_1 12.4",
+     "calf_cover_1 12.4"
+    ]
+   }
+  },
+  "anchor": [
+   0.020899008959531784,
+   -0.006216074535038307,
+   0.4878205590021345
+  ],
+  "axis": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "out_face_s": 0.0025379198789937246,
+  "back": -1.0,
+  "own_parts": [
+   [
+    "LL_double_bracket_10deg_MIR_MIR_MIR_1",
+    "RMD_X8_Pro_MIR8_MIR1_2"
+   ]
+  ]
+ },
+ {
+  "joint": "LL_Revolute81",
+  "slot": "ankle B",
+  "final": "X6-60",
+  "today": "X8 Pro",
+  "cad_parts": [
+   "RMD_X8_Pro_MIR8_MIR1_1"
+  ],
+  "old_envelope_mm": {
+   "dia": 98.1,
+   "len": 51.7
+  },
+  "new_envelope_mm": {
+   "dia": 80.0,
+   "len": 67.5
+  },
+  "grows_mm": {
+   "radius": -9.1,
+   "length": 15.8
+  },
+  "hits": [
+   {
+    "body": "LL_double_bracket_10deg_MIR_MIR_MIR_1",
+    "part": "calf_cover_2",
+    "points": 840,
+    "depth_mm": 5.4
+   },
+   {
+    "body": "LL_double_bracket_10deg_MIR_MIR_MIR_1",
+    "part": "bearing_sensor_adapter_2",
+    "points": 397,
+    "depth_mm": 5.1
+   },
+   {
+    "body": "LL_double_bracket_10deg_MIR_MIR_MIR_1",
+    "part": "bearing_sensor_adapter_arm_2",
+    "points": 148,
+    "depth_mm": 4.9
+   }
+  ],
+  "worst_depth_mm": 5.4,
+  "candidates": {
+   "X8 Pro": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X10 1:7": {
+    "worst_depth_mm": 11.4,
+    "hits": [
+     "leftleg_2020_400mm_1 11.4",
+     "RMD_X8_Pro_MIR8_MIR1_2 11.4",
+     "calf_lower_bracket_left_1 11.4"
+    ]
+   },
+   "CEM-60": {
+    "worst_depth_mm": 3.8,
+    "hits": [
+     "calf_cover_2 3.8",
+     "bearing_sensor_adapter_2 0.9"
+    ]
+   },
+   "X6-60": {
+    "worst_depth_mm": 5.4,
+    "hits": [
+     "calf_cover_2 5.4",
+     "bearing_sensor_adapter_2 5.1",
+     "bearing_sensor_adapter_arm_2 4.9"
+    ]
+   },
+   "X8-150": {
+    "worst_depth_mm": 13.4,
+    "hits": [
+     "calf_cover_2 13.4",
+     "bearing_sensor_adapter_2 13.1",
+     "bearing_sensor_adapter_arm_2 8.4"
+    ]
+   },
+   "X8-120": {
+    "worst_depth_mm": 13.4,
+    "hits": [
+     "calf_cover_2 13.4",
+     "bearing_sensor_adapter_2 13.1",
+     "bearing_sensor_adapter_arm_2 13.1"
+    ]
+   },
+   "X10-200": {
+    "worst_depth_mm": 12.4,
+    "hits": [
+     "leftleg_2020_400mm_1 12.4",
+     "RMD_X8_Pro_MIR8_MIR1_2 12.4",
+     "motor_calf_exal_mount_1 12.4"
+    ]
+   }
+  },
+  "anchor": [
+   0.02301500365138054,
+   0.03378848788730929,
+   0.3898971918841012
+  ],
+  "axis": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "out_face_s": -0.0025652686212297854,
+  "back": 1.0,
+  "own_parts": [
+   [
+    "LL_double_bracket_10deg_MIR_MIR_MIR_1",
+    "RMD_X8_Pro_MIR8_MIR1_1"
+   ]
+  ]
+ },
+ {
+  "joint": "RL_hip_joint",
+  "slot": "hip pitch",
+  "final": "X8-120",
+  "today": "CEM-60",
+  "cad_parts": [
+   "RMD_X10_S2_MIR4__3_Rotor_1",
+   "RMD_X10_S2_MIR4__3_Stator_1"
+  ],
+  "old_envelope_mm": {
+   "dia": 122.0,
+   "len": 73.5
+  },
+  "new_envelope_mm": {
+   "dia": 96.0,
+   "len": 76.0
+  },
+  "grows_mm": {
+   "radius": -13.0,
+   "length": 2.5
+  },
+  "hits": [
+   {
+    "body": "RL_RMD_X10_S2_MIR4__3_Stator_1",
+    "part": "knee_bend_motor_bracket_hip__1__1",
+    "points": 482,
+    "depth_mm": 2.0
+   },
+   {
+    "body": "RH_shoulder_ex_al_interface_1",
+    "part": "aero_finger_light",
+    "points": 16,
+    "depth_mm": 2.0
+   },
+   {
+    "body": "RH_shoulder_ex_al_interface_1",
+    "part": "aero_finger_navy",
+    "points": 2,
+    "depth_mm": 2.0
+   },
+   {
+    "body": "RH_shoulder_ex_al_interface_1",
+    "part": "aero_finger_steel",
+    "points": 35,
+    "depth_mm": 1.8
+   }
+  ],
+  "worst_depth_mm": 2.0,
+  "candidates": {
+   "X8 Pro": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X10 1:7": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "CEM-60": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X6-60": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X8-150": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X8-120": {
+    "worst_depth_mm": 2.0,
+    "hits": [
+     "knee_bend_motor_bracket_hip__1__1 2.0",
+     "aero_finger_light 2.0",
+     "aero_finger_navy 2.0"
+    ]
+   },
+   "X10-200": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   }
+  },
+  "anchor": [
+   0.041756004095077515,
+   -0.14512696117162704,
+   1.112372986972332
+  ],
+  "axis": [
+   0.0,
+   0.9848077908426045,
+   0.17364796311995495
+  ],
+  "out_face_s": 1.0574789689743458e-08,
+  "back": -1.0,
+  "own_parts": [
+   [
+    "PG_RMD_X10_V3__1_Rotor_1",
+    "RMD_X10_S2_MIR4__3_Rotor_1"
+   ],
+   [
+    "RL_RMD_X10_S2_MIR4__3_Stator_1",
+    "RMD_X10_S2_MIR4__3_Stator_1"
+   ]
+  ]
+ },
+ {
+  "joint": "RL_knee_actuator_joint",
+  "slot": "knee",
+  "final": "X10-200",
+  "today": "CEM-60",
+  "cad_parts": [
+   "RMD_X10_S2_MIR4Stator_1",
+   "RMD_X10_S2_MIR4Rotor_1"
+  ],
+  "old_envelope_mm": {
+   "dia": 122.0,
+   "len": 73.5
+  },
+  "new_envelope_mm": {
+   "dia": 124.0,
+   "len": 63.5
+  },
+  "grows_mm": {
+   "radius": 1.0,
+   "length": -10.0
+  },
+  "hits": [],
+  "worst_depth_mm": 0.0,
+  "candidates": {
+   "X8 Pro": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X10 1:7": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "CEM-60": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X6-60": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X8-150": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X8-120": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X10-200": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   }
+  },
+  "anchor": [
+   -0.02995399385690689,
+   -0.1900307561874725,
+   1.0042326210540444
+  ],
+  "axis": [
+   0.0,
+   -0.9848077908426045,
+   -0.17364796311995495
+  ],
+  "out_face_s": 1.7330559644486432e-08,
+  "back": -1.0,
+  "own_parts": [
+   [
+    "RL_RMD_X10_S2_MIR4__3_Stator_1",
+    "RMD_X10_S2_MIR4Stator_1"
+   ],
+   [
+    "RL_RMD_X10_S2_MIR4Rotor_1",
+    "RMD_X10_S2_MIR4Rotor_1"
+   ]
+  ]
+ },
+ {
+  "joint": "RL_Revolute67",
+  "slot": "ankle A",
+  "final": "X6-60",
+  "today": "X8 Pro",
+  "cad_parts": [
+   "RMD_X8_Pro_MIR8_MIR1_2"
+  ],
+  "old_envelope_mm": {
+   "dia": 98.3,
+   "len": 51.7
+  },
+  "new_envelope_mm": {
+   "dia": 80.0,
+   "len": 67.5
+  },
+  "grows_mm": {
+   "radius": -9.1,
+   "length": 15.8
+  },
+  "hits": [
+   {
+    "body": "RL_double_bracket_10deg_MIR_MIR_MIR_1",
+    "part": "calf_cover_1",
+    "points": 781,
+    "depth_mm": 4.9
+   },
+   {
+    "body": "RL_double_bracket_10deg_MIR_MIR_MIR_1",
+    "part": "bearing_sensor_adapter_1",
+    "points": 376,
+    "depth_mm": 4.9
+   },
+   {
+    "body": "RL_double_bracket_10deg_MIR_MIR_MIR_1",
+    "part": "bearing_sensor_adapter_arm_1",
+    "points": 141,
+    "depth_mm": 4.9
+   }
+  ],
+  "worst_depth_mm": 4.9,
+  "candidates": {
+   "X8 Pro": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X10 1:7": {
+    "worst_depth_mm": 11.4,
+    "hits": [
+     "rightleg_2020_400mm_1 11.4",
+     "calf_skin_1 11.4",
+     "RMD_X8_Pro_MIR8_MIR1_1 11.3"
+    ]
+   },
+   "CEM-60": {
+    "worst_depth_mm": 3.8,
+    "hits": [
+     "calf_cover_1 3.8",
+     "bearing_sensor_adapter_1 1.1"
+    ]
+   },
+   "X6-60": {
+    "worst_depth_mm": 4.9,
+    "hits": [
+     "calf_cover_1 4.9",
+     "bearing_sensor_adapter_1 4.9",
+     "bearing_sensor_adapter_arm_1 4.9"
+    ]
+   },
+   "X8-150": {
+    "worst_depth_mm": 12.9,
+    "hits": [
+     "calf_cover_1 12.9",
+     "bearing_sensor_adapter_1 12.9",
+     "bearing_sensor_adapter_arm_1 8.5"
+    ]
+   },
+   "X8-120": {
+    "worst_depth_mm": 12.9,
+    "hits": [
+     "calf_cover_1 12.9",
+     "bearing_sensor_adapter_1 12.9",
+     "bearing_sensor_adapter_arm_1 12.9"
+    ]
+   },
+   "X10-200": {
+    "worst_depth_mm": 12.4,
+    "hits": [
+     "rightleg_2020_400mm_1 12.4",
+     "calf_skin_1 12.4",
+     "calf_cover_1 12.4"
+    ]
+   }
+  },
+  "anchor": [
+   0.020899008959531784,
+   -0.13322361030919244,
+   0.4878206929049476
+  ],
+  "axis": [
+   0.0,
+   -0.9999999999995,
+   -9.999999999995e-07
+  ],
+  "out_face_s": -0.0025379262371172666,
+  "back": 1.0,
+  "own_parts": [
+   [
+    "RL_double_bracket_10deg_MIR_MIR_MIR_1",
+    "RMD_X8_Pro_MIR8_MIR1_2"
+   ]
+  ]
+ },
+ {
+  "joint": "RL_Revolute81",
+  "slot": "ankle B",
+  "final": "X6-60",
+  "today": "X8 Pro",
+  "cad_parts": [
+   "RMD_X8_Pro_MIR8_MIR1_1"
+  ],
+  "old_envelope_mm": {
+   "dia": 98.1,
+   "len": 51.7
+  },
+  "new_envelope_mm": {
+   "dia": 80.0,
+   "len": 67.5
+  },
+  "grows_mm": {
+   "radius": -9.1,
+   "length": 15.8
+  },
+  "hits": [
+   {
+    "body": "RL_double_bracket_10deg_MIR_MIR_MIR_1",
+    "part": "calf_cover_2",
+    "points": 839,
+    "depth_mm": 5.4
+   },
+   {
+    "body": "RL_double_bracket_10deg_MIR_MIR_MIR_1",
+    "part": "bearing_sensor_adapter_2",
+    "points": 399,
+    "depth_mm": 5.1
+   },
+   {
+    "body": "RL_double_bracket_10deg_MIR_MIR_MIR_1",
+    "part": "bearing_sensor_adapter_arm_2",
+    "points": 147,
+    "depth_mm": 4.9
+   }
+  ],
+  "worst_depth_mm": 5.4,
+  "candidates": {
+   "X8 Pro": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X10 1:7": {
+    "worst_depth_mm": 11.4,
+    "hits": [
+     "rightleg_2020_400mm_1 11.4",
+     "RMD_X8_Pro_MIR8_MIR1_2 11.4",
+     "calf_lower_bracket_left_1 11.4"
+    ]
+   },
+   "CEM-60": {
+    "worst_depth_mm": 3.8,
+    "hits": [
+     "calf_cover_2 3.8",
+     "bearing_sensor_adapter_2 0.9"
+    ]
+   },
+   "X6-60": {
+    "worst_depth_mm": 5.4,
+    "hits": [
+     "calf_cover_2 5.4",
+     "bearing_sensor_adapter_2 5.1",
+     "bearing_sensor_adapter_arm_2 4.9"
+    ]
+   },
+   "X8-150": {
+    "worst_depth_mm": 13.4,
+    "hits": [
+     "calf_cover_2 13.4",
+     "bearing_sensor_adapter_2 13.1",
+     "bearing_sensor_adapter_arm_2 8.4"
+    ]
+   },
+   "X8-120": {
+    "worst_depth_mm": 13.4,
+    "hits": [
+     "calf_cover_2 13.4",
+     "bearing_sensor_adapter_2 13.1",
+     "bearing_sensor_adapter_arm_2 13.1"
+    ]
+   },
+   "X10-200": {
+    "worst_depth_mm": 12.4,
+    "hits": [
+     "rightleg_2020_400mm_1 12.4",
+     "RMD_X8_Pro_MIR8_MIR1_2 12.4",
+     "motor_calf_exal_mount_1 12.4"
+    ]
+   }
+  },
+  "anchor": [
+   0.02301500365138054,
+   -0.17322812905443014,
+   0.38989730794354754
+  ],
+  "axis": [
+   0.0,
+   -0.9999999999995,
+   -9.999999999995e-07
+  ],
+  "out_face_s": 0.0025652685433924446,
+  "back": -1.0,
+  "own_parts": [
+   [
+    "RL_double_bracket_10deg_MIR_MIR_MIR_1",
+    "RMD_X8_Pro_MIR8_MIR1_1"
+   ]
+  ]
+ },
+ {
+  "joint": "LH_yaw",
+  "slot": "shoulder pitch",
+  "final": "X10-200",
+  "today": "X10 1:7",
+  "cad_parts": [
+   "RMD_X10__1_Stator_1",
+   "RMD_X10__1_Rotor_1"
+  ],
+  "old_envelope_mm": {
+   "dia": 120.0,
+   "len": 50.2
+  },
+  "new_envelope_mm": {
+   "dia": 124.0,
+   "len": 63.5
+  },
+  "grows_mm": {
+   "radius": 2.0,
+   "length": 13.3
+  },
+  "hits": [
+   {
+    "body": "world",
+    "part": "rear_right_shoulder_MIR_1",
+    "points": 8481,
+    "depth_mm": 12.8
+   },
+   {
+    "body": "world",
+    "part": "stepper_1",
+    "points": 990,
+    "depth_mm": 11.3
+   },
+   {
+    "body": "world",
+    "part": "base_stepper_mount__2__1",
+    "points": 999,
+    "depth_mm": 11.0
+   },
+   {
+    "body": "world",
+    "part": "neck_chest_interface2_1",
+    "points": 1796,
+    "depth_mm": 9.0
+   },
+   {
+    "body": "world",
+    "part": "right_shoulder_motor_adapter_MIR_1",
+    "points": 239,
+    "depth_mm": 1.5
+   },
+   {
+    "body": "world",
+    "part": "torso_2020_100mm__8__1",
+    "points": 171,
+    "depth_mm": 1.1
+   }
+  ],
+  "worst_depth_mm": 12.8,
+  "candidates": {
+   "X8 Pro": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X10 1:7": {
+    "worst_depth_mm": 2.3,
+    "hits": [
+     "rear_right_shoulder_MIR_1 2.3",
+     "stepper_1 0.8",
+     "base_stepper_mount__2__1 0.5"
+    ]
+   },
+   "CEM-60": {
+    "worst_depth_mm": 4.8,
+    "hits": [
+     "rear_right_shoulder_MIR_1 4.8",
+     "stepper_1 3.8",
+     "base_stepper_mount__2__1 3.5"
+    ]
+   },
+   "X6-60": {
+    "worst_depth_mm": 15.3,
+    "hits": [
+     "stepper_1 15.3",
+     "base_stepper_mount__2__1 15.0",
+     "rear_right_shoulder_MIR_1 12.6"
+    ]
+   },
+   "X8-150": {
+    "worst_depth_mm": 18.8,
+    "hits": [
+     "stepper_1 18.8",
+     "base_stepper_mount__2__1 18.5",
+     "rear_right_shoulder_MIR_1 16.5"
+    ]
+   },
+   "X8-120": {
+    "worst_depth_mm": 23.8,
+    "hits": [
+     "stepper_1 23.8",
+     "base_stepper_mount__2__1 23.5",
+     "rear_right_shoulder_MIR_1 20.9"
+    ]
+   },
+   "X10-200": {
+    "worst_depth_mm": 12.8,
+    "hits": [
+     "rear_right_shoulder_MIR_1 12.8",
+     "stepper_1 11.3",
+     "base_stepper_mount__2__1 11.0"
+    ]
+   }
+  },
+  "anchor": [
+   -0.034930016845464706,
+   0.10477998107671738,
+   1.6214560270309448
+  ],
+  "axis": [
+   0.0,
+   -1.0,
+   -0.0
+  ],
+  "out_face_s": -0.0034996066317823926,
+  "back": 1.0,
+  "own_parts": [
+   [
+    "world",
+    "RMD_X10__1_Stator_1"
+   ],
+   [
+    "torso_RMD_X10__1_Rotor_1",
+    "RMD_X10__1_Rotor_1"
+   ]
+  ]
+ },
+ {
+  "joint": "LH_pitch",
+  "slot": "shoulder roll",
+  "final": "X8-120",
+  "today": "X8 Pro",
+  "cad_parts": [
+   "RMD_X8_Pro_MIR8_MIR1__1__1"
+  ],
+  "old_envelope_mm": {
+   "dia": 98.0,
+   "len": 51.5
+  },
+  "new_envelope_mm": {
+   "dia": 96.0,
+   "len": 76.0
+  },
+  "grows_mm": {
+   "radius": -1.0,
+   "length": 24.5
+  },
+  "hits": [],
+  "worst_depth_mm": 0.0,
+  "candidates": {
+   "X8 Pro": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X10 1:7": {
+    "worst_depth_mm": 11.5,
+    "hits": [
+     "shoulder_motor_bicep_rotor_bracket_1 11.5",
+     "bicep_rear_motor_adapter_1 11.0",
+     "bicep_shoulder_bracket_exal__2__1 11.0"
+    ]
+   },
+   "CEM-60": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X6-60": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X8-150": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X8-120": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X10-200": {
+    "worst_depth_mm": 12.5,
+    "hits": [
+     "shoulder_motor_bicep_rotor_bracket_1 12.5",
+     "bicep_rear_motor_adapter_1 12.0",
+     "bicep_shoulder_bracket_exal__2__1 12.0"
+    ]
+   }
+  },
+  "anchor": [
+   -0.06193001754581928,
+   0.15477998182177444,
+   1.6214560371717412
+  ],
+  "axis": [
+   -1.0,
+   -0.0,
+   0.0
+  ],
+  "out_face_s": -0.0025000013411045074,
+  "back": 1.0,
+  "own_parts": [
+   [
+    "LH_RMD_X8_Pro_MIR8_MIR1__1__1",
+    "RMD_X8_Pro_MIR8_MIR1__1__1"
+   ]
+  ]
+ },
+ {
+  "joint": "LH_roll",
+  "slot": "upper-arm twist",
+  "final": "X8 Pro",
+  "today": "X8 Pro",
+  "cad_parts": [
+   "RMD_X8_Pro_MIR8_MIR1__3__1"
+  ],
+  "old_envelope_mm": {
+   "dia": 98.0,
+   "len": 51.5
+  },
+  "new_envelope_mm": {
+   "dia": 98.0,
+   "len": 51.0
+  },
+  "grows_mm": {
+   "radius": -0.0,
+   "length": -0.5
+  },
+  "hits": [],
+  "worst_depth_mm": 0.0,
+  "candidates": {
+   "X8 Pro": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X10 1:7": {
+    "worst_depth_mm": 0.9,
+    "hits": [
+     "bicep_rotational_cuff_second_motor_bracket_1 0.9",
+     "arm_cuff_bicep_bracket_1 0.8"
+    ]
+   },
+   "CEM-60": {
+    "worst_depth_mm": 3.7,
+    "hits": [
+     "arm_cuff_bicep_bracket_1 3.7",
+     "bicep_rotational_cuff_second_motor_bracket_1 1.9",
+     "RMD_X8_Pro_MIR8_MIR1__2__1 1.0"
+    ]
+   },
+   "X6-60": {
+    "worst_depth_mm": 12.5,
+    "hits": [
+     "bicep_rotational_cuff_second_motor_bracket_1 12.5",
+     "RMD_X8_Pro_MIR8_MIR1__2__1 12.5",
+     "arm_cuff_bicep_bracket_1 11.6"
+    ]
+   },
+   "X8-150": {
+    "worst_depth_mm": 16.0,
+    "hits": [
+     "bicep_rotational_cuff_second_motor_bracket_1 16.0",
+     "arm_cuff_bicep_bracket_1 16.0",
+     "RMD_X8_Pro_MIR8_MIR1__2__1 16.0"
+    ]
+   },
+   "X8-120": {
+    "worst_depth_mm": 21.0,
+    "hits": [
+     "bicep_rotational_cuff_second_motor_bracket_1 21.0",
+     "RMD_X8_Pro_MIR8_MIR1__2__1 21.0",
+     "arm_cuff_bicep_bracket_1 19.7"
+    ]
+   },
+   "X10-200": {
+    "worst_depth_mm": 11.4,
+    "hits": [
+     "bicep_rotational_cuff_second_motor_bracket_1 11.4",
+     "arm_cuff_bicep_bracket_1 11.3",
+     "RMD_X8_Pro_MIR8_MIR1__2__1 8.5"
+    ]
+   }
+  },
+  "anchor": [
+   -0.03493001312017441,
+   0.1687799918480181,
+   1.5144560365460902
+  ],
+  "axis": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "out_face_s": -0.0024999960546479016,
+  "back": 1.0,
+  "own_parts": [
+   [
+    "LH_RMD_X8_Pro_MIR8_MIR1__3__1",
+    "RMD_X8_Pro_MIR8_MIR1__3__1"
+   ]
+  ]
+ },
+ {
+  "joint": "LH_elbow_joint",
+  "slot": "elbow",
+  "final": "X10-200",
+  "today": "X8 Pro",
+  "cad_parts": [
+   "RMD_X8_Pro_MIR8_MIR1__2__1"
+  ],
+  "old_envelope_mm": {
+   "dia": 98.0,
+   "len": 51.5
+  },
+  "new_envelope_mm": {
+   "dia": 124.0,
+   "len": 63.5
+  },
+  "grows_mm": {
+   "radius": 13.0,
+   "length": 12.0
+  },
+  "hits": [
+   {
+    "body": "LH_RMD_X8_Pro_MIR8_MIR1__3__1",
+    "part": "arm_cuff_bicep_bracket_1",
+    "points": 36337,
+    "depth_mm": 12.5
+   },
+   {
+    "body": "LH_RMD_X8_Pro_MIR8_MIR1__3__1",
+    "part": "elbow_hangar_1",
+    "points": 4413,
+    "depth_mm": 12.5
+   },
+   {
+    "body": "LH_RMD_X8_Pro_MIR8_MIR1__3__1",
+    "part": "fan_mount_1",
+    "points": 34839,
+    "depth_mm": 12.0
+   },
+   {
+    "body": "LH_bicep_1",
+    "part": "bicep_1",
+    "points": 4924,
+    "depth_mm": 10.5
+   },
+   {
+    "body": "LH_RMD_X8_Pro_MIR8_MIR1__3__1",
+    "part": "RMD_X8_Pro_MIR8_MIR1__3__1",
+    "points": 5491,
+    "depth_mm": 9.5
+   },
+   {
+    "body": "LH_bicep_motor_mate_1",
+    "part": "leftarm_6mm_bearing_1",
+    "points": 1599,
+    "depth_mm": 9.5
+   },
+   {
+    "body": "LH_bicep_motor_mate_1",
+    "part": "bicep_motor_mate_1",
+    "points": 2238,
+    "depth_mm": 5.5
+   },
+   {
+    "body": "LH_RMD_X8_Pro_MIR8_MIR1__3__1",
+    "part": "bicep_rotational_cuff_second_motor_bracket_1",
+    "points": 7348,
+    "depth_mm": 5.3
+   },
+   {
+    "body": "LH_RMD_X8_Pro_MIR8_MIR1__3__1",
+    "part": "elbow_hangar1_1",
+    "points": 2209,
+    "depth_mm": 5.0
+   },
+   {
+    "body": "LH_RMD_X8_Pro_MIR8_MIR1__3__1",
+    "part": "power_mount_arm_1",
+    "points": 601,
+    "depth_mm": 5.0
+   },
+   {
+    "body": "LH_6mm_bearing__9__1",
+    "part": "straight_tendon_1",
+    "points": 1902,
+    "depth_mm": 4.4
+   },
+   {
+    "body": "LH_RMD_X8_Pro_MIR8_MIR1__3__1",
+    "part": "leftarm_6mm_bearing__1__1",
+    "points": 253,
+    "depth_mm": 1.9
+   }
+  ],
+  "worst_depth_mm": 12.5,
+  "candidates": {
+   "X8 Pro": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X10 1:7": {
+    "worst_depth_mm": 11.5,
+    "hits": [
+     "arm_cuff_bicep_bracket_1 11.5",
+     "elbow_hangar_1 11.5",
+     "fan_mount_1 11.0"
+    ]
+   },
+   "CEM-60": {
+    "worst_depth_mm": 4.0,
+    "hits": [
+     "arm_cuff_bicep_bracket_1 4.0"
+    ]
+   },
+   "X6-60": {
+    "worst_depth_mm": 11.9,
+    "hits": [
+     "arm_cuff_bicep_bracket_1 11.9"
+    ]
+   },
+   "X8-150": {
+    "worst_depth_mm": 19.0,
+    "hits": [
+     "arm_cuff_bicep_bracket_1 19.0"
+    ]
+   },
+   "X8-120": {
+    "worst_depth_mm": 19.9,
+    "hits": [
+     "arm_cuff_bicep_bracket_1 19.9"
+    ]
+   },
+   "X10-200": {
+    "worst_depth_mm": 12.5,
+    "hits": [
+     "arm_cuff_bicep_bracket_1 12.5",
+     "elbow_hangar_1 12.5",
+     "fan_mount_1 12.0"
+    ]
+   }
+  },
+  "anchor": [
+   -0.034930016845464706,
+   0.15978000508980053,
+   1.4129560348019514
+  ],
+  "axis": [
+   0.0,
+   -1.0,
+   -0.0
+  ],
+  "out_face_s": 0.003000001405226521,
+  "back": -1.0,
+  "own_parts": [
+   [
+    "LH_RMD_X8_Pro_MIR8_MIR1__3__1",
+    "RMD_X8_Pro_MIR8_MIR1__2__1"
+   ]
+  ]
+ },
+ {
+  "joint": "LH_wrist_roll",
+  "slot": "wrist roll",
+  "final": "X8 Pro",
+  "today": "X8 Pro",
+  "cad_parts": [
+   "RMD_X8_Pro_MIR8_MIR1__4__1"
+  ],
+  "old_envelope_mm": {
+   "dia": 98.0,
+   "len": 51.5
+  },
+  "new_envelope_mm": {
+   "dia": 98.0,
+   "len": 51.0
+  },
+  "grows_mm": {
+   "radius": -0.0,
+   "length": -0.5
+  },
+  "hits": [],
+  "worst_depth_mm": 0.0,
+  "candidates": {
+   "X8 Pro": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X10 1:7": {
+    "worst_depth_mm": 8.8,
+    "hits": [
+     "aero_palm_light 8.8",
+     "second_forearm_motor_strap_1 1.0",
+     "fore_arm_bicep_motor_attatch_1 1.0"
+    ]
+   },
+   "CEM-60": {
+    "worst_depth_mm": 4.0,
+    "hits": [
+     "second_forearm_motor_strap_1 4.0",
+     "fore_arm_bicep_motor_attatch_1 4.0",
+     "elbow_rear_hanger__1__1 1.2"
+    ]
+   },
+   "X6-60": {
+    "worst_depth_mm": 14.5,
+    "hits": [
+     "fore_arm_bicep_motor_attatch_1 14.5",
+     "elbow_rear_hanger__1__1 12.7",
+     "elbow_rear_hanger_1 12.7"
+    ]
+   },
+   "X8-150": {
+    "worst_depth_mm": 18.0,
+    "hits": [
+     "fore_arm_bicep_motor_attatch_1 18.0",
+     "elbow_rear_hanger__1__1 16.2",
+     "elbow_rear_hanger_1 16.2"
+    ]
+   },
+   "X8-120": {
+    "worst_depth_mm": 23.0,
+    "hits": [
+     "fore_arm_bicep_motor_attatch_1 23.0",
+     "elbow_rear_hanger__1__1 21.2",
+     "elbow_rear_hanger_1 21.2"
+    ]
+   },
+   "X10-200": {
+    "worst_depth_mm": 11.5,
+    "hits": [
+     "second_forearm_motor_strap_1 11.5",
+     "fore_arm_bicep_motor_attatch_1 11.5",
+     "aero_palm_light 8.8"
+    ]
+   }
+  },
+  "anchor": [
+   -0.034959014505147934,
+   0.1687800200770742,
+   1.2169440779939977
+  ],
+  "axis": [
+   0.0,
+   -0.0,
+   1.0
+  ],
+  "out_face_s": -0.0030052005737937204,
+  "back": 1.0,
+  "own_parts": [
+   [
+    "LH_6mm_bearing__4__1",
+    "RMD_X8_Pro_MIR8_MIR1__4__1"
+   ]
+  ]
+ },
+ {
+  "joint": "RH_yaw",
+  "slot": "shoulder pitch",
+  "final": "X10-200",
+  "today": "X10 1:7",
+  "cad_parts": [
+   "RMD_X10Stator_1",
+   "RMD_X10Rotot_1"
+  ],
+  "old_envelope_mm": {
+   "dia": 120.0,
+   "len": 50.2
+  },
+  "new_envelope_mm": {
+   "dia": 124.0,
+   "len": 63.5
+  },
+  "grows_mm": {
+   "radius": 2.0,
+   "length": 13.3
+  },
+  "hits": [
+   {
+    "body": "world",
+    "part": "rear_right_shoulder_1",
+    "points": 8481,
+    "depth_mm": 12.8
+   },
+   {
+    "body": "world",
+    "part": "stepper__5__1",
+    "points": 991,
+    "depth_mm": 11.3
+   },
+   {
+    "body": "world",
+    "part": "base_stepper_mount_1",
+    "points": 1008,
+    "depth_mm": 11.1
+   },
+   {
+    "body": "world",
+    "part": "neck_chest_interface2_1",
+    "points": 1786,
+    "depth_mm": 9.0
+   },
+   {
+    "body": "world",
+    "part": "right_shoulder_motor_adapter_1",
+    "points": 238,
+    "depth_mm": 1.5
+   },
+   {
+    "body": "world",
+    "part": "torso_2020_100mm__5__1",
+    "points": 173,
+    "depth_mm": 1.1
+   }
+  ],
+  "worst_depth_mm": 12.8,
+  "candidates": {
+   "X8 Pro": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X10 1:7": {
+    "worst_depth_mm": 2.3,
+    "hits": [
+     "rear_right_shoulder_1 2.3",
+     "stepper__5__1 0.8",
+     "base_stepper_mount_1 0.6"
+    ]
+   },
+   "CEM-60": {
+    "worst_depth_mm": 4.8,
+    "hits": [
+     "rear_right_shoulder_1 4.8",
+     "stepper__5__1 3.8",
+     "base_stepper_mount_1 3.6"
+    ]
+   },
+   "X6-60": {
+    "worst_depth_mm": 15.3,
+    "hits": [
+     "stepper__5__1 15.3",
+     "base_stepper_mount_1 15.1",
+     "rear_right_shoulder_1 12.6"
+    ]
+   },
+   "X8-150": {
+    "worst_depth_mm": 18.8,
+    "hits": [
+     "stepper__5__1 18.8",
+     "base_stepper_mount_1 18.6",
+     "rear_right_shoulder_1 16.5"
+    ]
+   },
+   "X8-120": {
+    "worst_depth_mm": 23.8,
+    "hits": [
+     "stepper__5__1 23.8",
+     "base_stepper_mount_1 23.6",
+     "rear_right_shoulder_1 20.9"
+    ]
+   },
+   "X10-200": {
+    "worst_depth_mm": 12.8,
+    "hits": [
+     "rear_right_shoulder_1 12.8",
+     "stepper__5__1 11.3",
+     "base_stepper_mount_1 11.1"
+    ]
+   }
+  },
+  "anchor": [
+   -0.034930016845464706,
+   -0.24422000348567963,
+   1.6214559078216553
+  ],
+  "axis": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "out_face_s": -0.0035004089667151628,
+  "back": 1.0,
+  "own_parts": [
+   [
+    "world",
+    "RMD_X10Stator_1"
+   ],
+   [
+    "torso_RMD_X10Rotot_1",
+    "RMD_X10Rotot_1"
+   ]
+  ]
+ },
+ {
+  "joint": "RH_pitch",
+  "slot": "shoulder roll",
+  "final": "X8-120",
+  "today": "X8 Pro",
+  "cad_parts": [
+   "RMD_X8_Pro_MIR8_MIR1__1__1"
+  ],
+  "old_envelope_mm": {
+   "dia": 98.0,
+   "len": 51.5
+  },
+  "new_envelope_mm": {
+   "dia": 96.0,
+   "len": 76.0
+  },
+  "grows_mm": {
+   "radius": -1.0,
+   "length": 24.5
+  },
+  "hits": [],
+  "worst_depth_mm": 0.0,
+  "candidates": {
+   "X8 Pro": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X10 1:7": {
+    "worst_depth_mm": 11.5,
+    "hits": [
+     "shoulder_motor_bicep_rotor_bracket_1 11.5",
+     "bicep_rear_motor_adapter_1 11.0",
+     "bicep_shoulder_bracket_exal__2__1 11.0"
+    ]
+   },
+   "CEM-60": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X6-60": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X8-150": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X8-120": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X10-200": {
+    "worst_depth_mm": 12.5,
+    "hits": [
+     "shoulder_motor_bicep_rotor_bracket_1 12.5",
+     "bicep_rear_motor_adapter_1 12.0",
+     "bicep_shoulder_bracket_exal__2__1 12.0"
+    ]
+   }
+  },
+  "anchor": [
+   -0.06193001754581928,
+   -0.2942200042307367,
+   1.6214558976808588
+  ],
+  "axis": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "out_face_s": 0.0025000013411045074,
+  "back": -1.0,
+  "own_parts": [
+   [
+    "RH_RMD_X8_Pro_MIR8_MIR1__1__1",
+    "RMD_X8_Pro_MIR8_MIR1__1__1"
+   ]
+  ]
+ },
+ {
+  "joint": "RH_roll",
+  "slot": "upper-arm twist",
+  "final": "X8 Pro",
+  "today": "X8 Pro",
+  "cad_parts": [
+   "RMD_X8_Pro_MIR8_MIR1__3__1"
+  ],
+  "old_envelope_mm": {
+   "dia": 98.0,
+   "len": 51.5
+  },
+  "new_envelope_mm": {
+   "dia": 98.0,
+   "len": 51.0
+  },
+  "grows_mm": {
+   "radius": -0.0,
+   "length": -0.5
+  },
+  "hits": [],
+  "worst_depth_mm": 0.0,
+  "candidates": {
+   "X8 Pro": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X10 1:7": {
+    "worst_depth_mm": 0.9,
+    "hits": [
+     "bicep_rotational_cuff_second_motor_bracket_1 0.9",
+     "arm_cuff_bicep_bracket_1 0.8"
+    ]
+   },
+   "CEM-60": {
+    "worst_depth_mm": 3.7,
+    "hits": [
+     "arm_cuff_bicep_bracket_1 3.7",
+     "bicep_rotational_cuff_second_motor_bracket_1 1.9",
+     "RMD_X8_Pro_MIR8_MIR1__2__1 1.0"
+    ]
+   },
+   "X6-60": {
+    "worst_depth_mm": 12.5,
+    "hits": [
+     "bicep_rotational_cuff_second_motor_bracket_1 12.5",
+     "RMD_X8_Pro_MIR8_MIR1__2__1 12.5",
+     "arm_cuff_bicep_bracket_1 11.6"
+    ]
+   },
+   "X8-150": {
+    "worst_depth_mm": 16.0,
+    "hits": [
+     "bicep_rotational_cuff_second_motor_bracket_1 16.0",
+     "arm_cuff_bicep_bracket_1 16.0",
+     "RMD_X8_Pro_MIR8_MIR1__2__1 16.0"
+    ]
+   },
+   "X8-120": {
+    "worst_depth_mm": 21.0,
+    "hits": [
+     "bicep_rotational_cuff_second_motor_bracket_1 21.0",
+     "RMD_X8_Pro_MIR8_MIR1__2__1 21.0",
+     "arm_cuff_bicep_bracket_1 19.7"
+    ]
+   },
+   "X10-200": {
+    "worst_depth_mm": 11.4,
+    "hits": [
+     "bicep_rotational_cuff_second_motor_bracket_1 11.4",
+     "arm_cuff_bicep_bracket_1 11.3",
+     "RMD_X8_Pro_MIR8_MIR1__2__1 8.5"
+    ]
+   }
+  },
+  "anchor": [
+   -0.03493001312017441,
+   -0.30821997830495546,
+   1.5144559116579548
+  ],
+  "axis": [
+   0.0,
+   -0.0,
+   1.0
+  ],
+  "out_face_s": 0.0025000003672286386,
+  "back": -1.0,
+  "own_parts": [
+   [
+    "RH_RMD_X8_Pro_MIR8_MIR1__3__1",
+    "RMD_X8_Pro_MIR8_MIR1__3__1"
+   ]
+  ]
+ },
+ {
+  "joint": "RH_elbow_joint",
+  "slot": "elbow",
+  "final": "X10-200",
+  "today": "X8 Pro",
+  "cad_parts": [
+   "RMD_X8_Pro_MIR8_MIR1__2__1"
+  ],
+  "old_envelope_mm": {
+   "dia": 98.0,
+   "len": 51.5
+  },
+  "new_envelope_mm": {
+   "dia": 124.0,
+   "len": 63.5
+  },
+  "grows_mm": {
+   "radius": 13.0,
+   "length": 12.0
+  },
+  "hits": [
+   {
+    "body": "RH_RMD_X8_Pro_MIR8_MIR1__3__1",
+    "part": "arm_cuff_bicep_bracket_1",
+    "points": 40283,
+    "depth_mm": 12.5
+   },
+   {
+    "body": "RH_RMD_X8_Pro_MIR8_MIR1__3__1",
+    "part": "elbow_hangar_1",
+    "points": 4413,
+    "depth_mm": 12.5
+   },
+   {
+    "body": "RH_RMD_X8_Pro_MIR8_MIR1__3__1",
+    "part": "fan_mount_1",
+    "points": 34839,
+    "depth_mm": 12.0
+   },
+   {
+    "body": "RH_bicep_1",
+    "part": "bicep_1",
+    "points": 4924,
+    "depth_mm": 10.5
+   },
+   {
+    "body": "RH_RMD_X8_Pro_MIR8_MIR1__3__1",
+    "part": "RMD_X8_Pro_MIR8_MIR1__3__1",
+    "points": 5489,
+    "depth_mm": 9.5
+   },
+   {
+    "body": "RH_bicep_motor_mate_1",
+    "part": "rightarm_6mm_bearing_1",
+    "points": 1599,
+    "depth_mm": 9.5
+   },
+   {
+    "body": "RH_bicep_motor_mate_1",
+    "part": "bicep_motor_mate_1",
+    "points": 2240,
+    "depth_mm": 5.5
+   },
+   {
+    "body": "RH_RMD_X8_Pro_MIR8_MIR1__3__1",
+    "part": "bicep_rotational_cuff_second_motor_bracket_1",
+    "points": 7347,
+    "depth_mm": 5.3
+   },
+   {
+    "body": "RH_RMD_X8_Pro_MIR8_MIR1__3__1",
+    "part": "elbow_hangar1_1",
+    "points": 2213,
+    "depth_mm": 5.0
+   },
+   {
+    "body": "RH_RMD_X8_Pro_MIR8_MIR1__3__1",
+    "part": "power_mount_arm_1",
+    "points": 603,
+    "depth_mm": 5.0
+   },
+   {
+    "body": "RH_6mm_bearing__9__1",
+    "part": "straight_tendon_1",
+    "points": 1902,
+    "depth_mm": 4.4
+   },
+   {
+    "body": "RH_RMD_X8_Pro_MIR8_MIR1__3__1",
+    "part": "rightarm_6mm_bearing__1__1",
+    "points": 253,
+    "depth_mm": 1.9
+   }
+  ],
+  "worst_depth_mm": 12.5,
+  "candidates": {
+   "X8 Pro": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X10 1:7": {
+    "worst_depth_mm": 11.5,
+    "hits": [
+     "arm_cuff_bicep_bracket_1 11.5",
+     "elbow_hangar_1 11.5",
+     "fan_mount_1 11.0"
+    ]
+   },
+   "CEM-60": {
+    "worst_depth_mm": 4.0,
+    "hits": [
+     "arm_cuff_bicep_bracket_1 4.0"
+    ]
+   },
+   "X6-60": {
+    "worst_depth_mm": 11.9,
+    "hits": [
+     "arm_cuff_bicep_bracket_1 11.9"
+    ]
+   },
+   "X8-150": {
+    "worst_depth_mm": 19.0,
+    "hits": [
+     "arm_cuff_bicep_bracket_1 19.0"
+    ]
+   },
+   "X8-120": {
+    "worst_depth_mm": 19.9,
+    "hits": [
+     "arm_cuff_bicep_bracket_1 19.9"
+    ]
+   },
+   "X10-200": {
+    "worst_depth_mm": 12.5,
+    "hits": [
+     "arm_cuff_bicep_bracket_1 12.5",
+     "elbow_hangar_1 12.5",
+     "fan_mount_1 12.0"
+    ]
+   }
+  },
+  "anchor": [
+   -0.034930016845464706,
+   -0.299219949074228,
+   1.4129559192433483
+  ],
+  "axis": [
+   0.0,
+   -1.0,
+   -0.0
+  ],
+  "out_face_s": -0.0030000014052310453,
+  "back": 1.0,
+  "own_parts": [
+   [
+    "RH_RMD_X8_Pro_MIR8_MIR1__3__1",
+    "RMD_X8_Pro_MIR8_MIR1__2__1"
+   ]
+  ]
+ },
+ {
+  "joint": "RH_wrist_roll",
+  "slot": "wrist roll",
+  "final": "X8 Pro",
+  "today": "X8 Pro",
+  "cad_parts": [
+   "RMD_X8_Pro_MIR8_MIR1__4__1"
+  ],
+  "old_envelope_mm": {
+   "dia": 98.0,
+   "len": 51.5
+  },
+  "new_envelope_mm": {
+   "dia": 98.0,
+   "len": 51.0
+  },
+  "grows_mm": {
+   "radius": -0.0,
+   "length": -0.5
+  },
+  "hits": [],
+  "worst_depth_mm": 0.0,
+  "candidates": {
+   "X8 Pro": {
+    "worst_depth_mm": 0.0,
+    "hits": []
+   },
+   "X10 1:7": {
+    "worst_depth_mm": 9.5,
+    "hits": [
+     "aero_palm_light 9.5",
+     "second_forearm_motor_strap_1 1.0",
+     "fore_arm_bicep_motor_attatch_1 1.0"
+    ]
+   },
+   "CEM-60": {
+    "worst_depth_mm": 4.0,
+    "hits": [
+     "second_forearm_motor_strap_1 4.0",
+     "fore_arm_bicep_motor_attatch_1 4.0",
+     "elbow_rear_hanger__1__1 1.2"
+    ]
+   },
+   "X6-60": {
+    "worst_depth_mm": 14.5,
+    "hits": [
+     "fore_arm_bicep_motor_attatch_1 14.5",
+     "elbow_rear_hanger__1__1 12.7",
+     "elbow_rear_hanger_1 12.7"
+    ]
+   },
+   "X8-150": {
+    "worst_depth_mm": 18.0,
+    "hits": [
+     "fore_arm_bicep_motor_attatch_1 18.0",
+     "elbow_rear_hanger__1__1 16.2",
+     "elbow_rear_hanger_1 16.2"
+    ]
+   },
+   "X8-120": {
+    "worst_depth_mm": 23.0,
+    "hits": [
+     "fore_arm_bicep_motor_attatch_1 23.0",
+     "elbow_rear_hanger__1__1 21.2",
+     "elbow_rear_hanger_1 21.2"
+    ]
+   },
+   "X10-200": {
+    "worst_depth_mm": 11.5,
+    "hits": [
+     "second_forearm_motor_strap_1 11.5",
+     "fore_arm_bicep_motor_attatch_1 11.5",
+     "aero_palm_light 9.5"
+    ]
+   }
+  },
+  "anchor": [
+   -0.034959014505147934,
+   -0.3082199258615141,
+   1.2169438507302945
+  ],
+  "axis": [
+   0.0,
+   -0.0,
+   1.0
+  ],
+  "out_face_s": -0.003005197788928493,
+  "back": 1.0,
+  "own_parts": [
+   [
+    "RH_6mm_bearing__4__1",
+    "RMD_X8_Pro_MIR8_MIR1__4__1"
+   ]
+  ]
+ }
+]

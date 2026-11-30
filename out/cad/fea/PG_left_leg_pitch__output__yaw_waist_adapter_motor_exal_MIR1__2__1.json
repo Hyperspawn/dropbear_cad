@@ -1,0 +1,115 @@
+{
+ "slot": "PG_left_leg_pitch",
+ "slot_name": "hip roll",
+ "motor": "X8-120",
+ "role": "output",
+ "part": "yaw_waist_adapter_motor_exal_MIR1__2__1",
+ "body": "PG_RMD_X10_S2_MIR4__2_Rotor_1",
+ "nodes": 18675,
+ "tets": 81179,
+ "supports": 2197,
+ "loaded_nodes": 1800,
+ "held_at": "contacts with its link",
+ "volume_cm3": 40.79,
+ "loads": {
+  "F_rad_N": 349.0,
+  "F_ax_N": 1168.5,
+  "M_bend_Nm": 134.91,
+  "M_ax_Nm": 94.09,
+  "stall_Nm": 120.0,
+  "source": "joint wrench (PhysX) + peak motor torque",
+  "torque_from": "squat",
+  "from": {
+   "F_rad": "dance_step",
+   "F_ax": "lunge",
+   "M_bend": "walker",
+   "M_ax": "squat"
+  }
+ },
+ "cases": {
+  "motion_0": {
+   "vm_max_MPa": 52.72,
+   "vm_away_MPa": 15.44,
+   "vm_vol995_MPa": 19.44,
+   "over_allow_cm3": 0.0,
+   "disp_max_mm": 0.0464
+  },
+  "motion_90": {
+   "vm_max_MPa": 74.24,
+   "vm_away_MPa": 18.27,
+   "vm_vol995_MPa": 22.6,
+   "over_allow_cm3": 0.0,
+   "disp_max_mm": 0.0455
+  },
+  "motion_180": {
+   "vm_max_MPa": 60.85,
+   "vm_away_MPa": 17.13,
+   "vm_vol995_MPa": 20.0,
+   "over_allow_cm3": 0.0,
+   "disp_max_mm": 0.0528
+  },
+  "motion_270": {
+   "vm_max_MPa": 89.02,
+   "vm_away_MPa": 19.98,
+   "vm_vol995_MPa": 23.69,
+   "over_allow_cm3": 0.0,
+   "disp_max_mm": 0.0525
+  },
+  "stall_0": {
+   "vm_max_MPa": 59.55,
+   "vm_away_MPa": 16.47,
+   "vm_vol995_MPa": 21.02,
+   "over_allow_cm3": 0.0,
+   "disp_max_mm": 0.0481
+  },
+  "stall_90": {
+   "vm_max_MPa": 81.23,
+   "vm_away_MPa": 19.17,
+   "vm_vol995_MPa": 23.93,
+   "over_allow_cm3": 0.0,
+   "disp_max_mm": 0.0478
+  },
+  "stall_180": {
+   "vm_max_MPa": 61.42,
+   "vm_away_MPa": 18.31,
+   "vm_vol995_MPa": 21.56,
+   "over_allow_cm3": 0.0,
+   "disp_max_mm": 0.0543
+  },
+  "stall_270": {
+   "vm_max_MPa": 95.39,
+   "vm_away_MPa": 20.84,
+   "vm_vol995_MPa": 25.12,
+   "over_allow_cm3": 0.0,
+   "disp_max_mm": 0.0542
+  }
+ },
+ "motion": {
+  "case": "motion_270",
+  "vm_MPa": 19.98,
+  "vm_vol995_MPa": 23.69,
+  "over_allow_cm3": 0.0,
+  "safety_factor": 16.78,
+  "safety_factor_bulk": 14.16,
+  "disp_max_mm": 0.0525,
+  "vm_MPa_old": 19.98,
+  "vm_vol995_MPa_old": 23.69
+ },
+ "stall": {
+  "case": "stall_270",
+  "vm_MPa": 20.84,
+  "vm_vol995_MPa": 25.12,
+  "over_allow_cm3": 0.0,
+  "safety_factor": 16.09,
+  "safety_factor_bulk": 13.35,
+  "disp_max_mm": 0.0542,
+  "vm_MPa_old": 20.84,
+  "vm_vol995_MPa_old": 25.12
+ },
+ "fatigue_ok": true,
+ "material": "7075-T6",
+ "allowable_MPa": 335.3333333333333,
+ "verdict": "ok",
+ "peak_rule": "away from supports and the loaded face by 2.0 mm, no slivers",
+ "solve_s": 119.2
+}

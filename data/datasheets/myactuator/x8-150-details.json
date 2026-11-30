@@ -1,0 +1,651 @@
+{
+ "slug": "x8-150-details",
+ "pageTitle": "V4.1-X8-150 Details",
+ "fullName": "RMD-X8-P20-150-E",
+ "shortName": "X8-150",
+ "version": "V4.1",
+ "brake": "N (without Brake)",
+ "comms": "EtherCAT / CAN BUS",
+ "tags": [
+  "Dual encoder"
+ ],
+ "params": [
+  {
+   "label": "Reduction Ratio",
+   "unit": "—",
+   "value": "19.612"
+  },
+  {
+   "label": "Input Voltage",
+   "unit": "V",
+   "value": "48"
+  },
+  {
+   "label": "Voltage Range",
+   "unit": "V",
+   "value": "20-55"
+  },
+  {
+   "label": "No-load Speed",
+   "unit": "RPM",
+   "value": "158"
+  },
+  {
+   "label": "No-load InputCurrent",
+   "unit": "A",
+   "value": "1.6"
+  },
+  {
+   "label": "Rated Speed",
+   "unit": "RPM",
+   "value": "127"
+  },
+  {
+   "label": "Rated Torque",
+   "unit": "N.m",
+   "value": "43"
+  },
+  {
+   "label": "Rated Output Power",
+   "unit": "W",
+   "value": "574"
+  },
+  {
+   "label": "Rated Phase Current",
+   "unit": "A(rms)",
+   "value": "17.6"
+  },
+  {
+   "label": "Rated Phase Current",
+   "unit": "A(peak)",
+   "value": "24.89"
+  },
+  {
+   "label": "Peak Torque",
+   "unit": "N.m",
+   "value": "120"
+  },
+  {
+   "label": "Stall Torque",
+   "unit": "N.m",
+   "value": "150"
+  },
+  {
+   "label": "Stall Phase Current",
+   "unit": "A(rms)",
+   "value": "67.18"
+  },
+  {
+   "label": "Efficiency",
+   "unit": "%",
+   "value": "75"
+  },
+  {
+   "label": "Motor Back EMF Constant",
+   "unit": "Vdc/Krpm",
+   "value": "13.74"
+  },
+  {
+   "label": "Module Torque Constant",
+   "unit": "N.m/A(rms)",
+   "value": "2.97"
+  },
+  {
+   "label": "Module Torque Constant",
+   "unit": "N.m/A(peak)",
+   "value": "2.1"
+  },
+  {
+   "label": "Motor Line Resistance",
+   "unit": "Ω",
+   "value": "0.18"
+  },
+  {
+   "label": "Motor Line Inductance",
+   "unit": "mH",
+   "value": "0.33"
+  },
+  {
+   "label": "Pole Pairs",
+   "unit": "—",
+   "value": "10"
+  },
+  {
+   "label": "Wiring Mode",
+   "unit": "—",
+   "value": "Y"
+  },
+  {
+   "label": "Backdrive Torque",
+   "unit": "N.m",
+   "value": "0.34"
+  },
+  {
+   "label": "Backlash",
+   "unit": "Arcmin",
+   "value": "15"
+  },
+  {
+   "label": "Output Shaft Bearing Model",
+   "unit": "—",
+   "value": "CRBT 655"
+  },
+  {
+   "label": "Axial Load C",
+   "unit": "KN",
+   "value": "1.4"
+  },
+  {
+   "label": "Radial Load Cr",
+   "unit": "KN",
+   "value": "1.9"
+  },
+  {
+   "label": "Moment of Inertia",
+   "unit": "Kg.m²",
+   "value": "0.001023"
+  },
+  {
+   "label": "Encoder Type",
+   "unit": "—",
+   "value": "Dual Encoder ABS-17BIT/ABS-19BIT"
+  },
+  {
+   "label": "Absolute Positioning Accuracy",
+   "unit": "Degree",
+   "value": "0.1"
+  },
+  {
+   "label": "Repeat Positioning Accuracy",
+   "unit": "Degree",
+   "value": "0.2"
+  },
+  {
+   "label": "Communication Interface",
+   "unit": "—",
+   "value": "EtherCAT / CAN BUS"
+  },
+  {
+   "label": "Weight",
+   "unit": "Kg",
+   "value": "1.33"
+  },
+  {
+   "label": "Insulation Class",
+   "unit": "—",
+   "value": "F"
+  },
+  {
+   "label": "Dimensions",
+   "unit": "mm",
+   "value": "96×71"
+  },
+  {
+   "label": "Hollow Shaft Diameter",
+   "unit": "mm",
+   "value": "12.6"
+  }
+ ],
+ "notes": [
+  "1.The maximum operating voltage of the motor is 55V. It is recommended that customers add an external capacitor to regulate voltage, so as to ensure stable battery power supply and protect the PCB from damage caused by voltage fluctuations.",
+  "2. If voltage exceeds the rated value, the operating speed must not exceed the motor's rated speed."
+ ],
+ "stall": [],
+ "stallNote": "No separate 'Stall torque data' table on this V4.1 sheet; stall values are rows in the parameter table (Stall Torque 150 N.m, Stall Phase Current 67.18 A(rms)).",
+ "otherTables": [
+  {
+   "title": "Characteristic curve graph - header",
+   "rows": [
+    [
+     "Motor Type",
+     "X8-P20-120"
+    ],
+    [
+     "Rated Volt",
+     "48.0(V)"
+    ],
+    [
+     "Customer",
+     "Unknown"
+    ],
+    [
+     "Feature",
+     "No Feature!"
+    ],
+    [
+     "TestDate",
+     "2026/06/03"
+    ],
+    [
+     "Left axes",
+     "Eff(%) 10-100 step 10; I(A) 4.0-40.0 step 4.0; Pin(W) 180.0-1800.0 step 180"
+    ],
+    [
+     "Right axes",
+     "U(V) 5.5-55.0 step 5.5; N(r/min) 16-160 step 16"
+    ],
+    [
+     "X axis",
+     "T(N.m) 0-110, ticks 0, 22, 44, 66, 88, 110"
+    ],
+    [
+     "Curves",
+     "U, N, Eff, Pin, I"
+    ]
+   ]
+  },
+  {
+   "title": "Characteristic curve test data (load sweep at 48 V rated)",
+   "rows": [
+    [
+     "T(N.m)",
+     "N(r/min)",
+     "Pout(W)",
+     "U(V)",
+     "I(A)",
+     "Pin(W)",
+     "Eff(%)"
+    ],
+    [
+     "0.8",
+     "124",
+     "10.16",
+     "47.87",
+     "1.875",
+     "89.78",
+     "11.3"
+    ],
+    [
+     "0.8",
+     "123",
+     "10.08",
+     "47.87",
+     "2.151",
+     "102.98",
+     "9.8"
+    ],
+    [
+     "0.3",
+     "126",
+     "3.87",
+     "47.86",
+     "2.046",
+     "97.96",
+     "4.0"
+    ],
+    [
+     "1.4",
+     "126",
+     "18.29",
+     "47.85",
+     "2.637",
+     "126.20",
+     "14.5"
+    ],
+    [
+     "4.9",
+     "126",
+     "64.01",
+     "47.82",
+     "3.566",
+     "170.53",
+     "37.5"
+    ],
+    [
+     "9.5",
+     "125",
+     "124.41",
+     "47.77",
+     "4.861",
+     "232.20",
+     "53.6"
+    ],
+    [
+     "15.1",
+     "124",
+     "196.69",
+     "47.71",
+     "6.635",
+     "316.42",
+     "62.2"
+    ],
+    [
+     "21.7",
+     "122",
+     "277.00",
+     "47.64",
+     "8.821",
+     "419.96",
+     "66.0"
+    ],
+    [
+     "29.2",
+     "123",
+     "376.19",
+     "47.55",
+     "11.378",
+     "540.68",
+     "69.6"
+    ],
+    [
+     "37.4",
+     "125",
+     "489.87",
+     "47.45",
+     "13.697",
+     "649.64",
+     "75.4"
+    ],
+    [
+     "45.9",
+     "124",
+     "596.51",
+     "47.34",
+     "17.467",
+     "826.18",
+     "72.2"
+    ],
+    [
+     "54.9",
+     "123",
+     "707.74",
+     "47.21",
+     "20.403",
+     "962.54",
+     "73.5"
+    ],
+    [
+     "64.8",
+     "118",
+     "801.31",
+     "47.08",
+     "23.271",
+     "1095.12",
+     "73.2"
+    ],
+    [
+     "74.9",
+     "113",
+     "886.85",
+     "46.93",
+     "28.440",
+     "1333.83",
+     "66.5"
+    ],
+    [
+     "85.2",
+     "106",
+     "946.21",
+     "46.80",
+     "31.721",
+     "1497.06",
+     "63.2"
+    ],
+    [
+     "95.8",
+     "100",
+     "1003.58",
+     "46.68",
+     "35.273",
+     "1589.47",
+     "63.1"
+    ]
+   ]
+  },
+  {
+   "title": "Characteristic curve summary",
+   "rows": [
+    [
+     "Description",
+     "T(N.m)",
+     "N(r/min)",
+     "Pout(W)",
+     "U(V)",
+     "I(A)",
+     "Pin(W)",
+     "Eff(%)"
+    ],
+    [
+     "No_Load",
+     "0.8",
+     "124",
+     "10.16",
+     "47.87",
+     "1.875",
+     "89.78",
+     "11.3"
+    ],
+    [
+     "Max_Eff",
+     "37.4",
+     "125",
+     "489.87",
+     "47.45",
+     "13.697",
+     "649.64",
+     "75.4"
+    ],
+    [
+     "Max_Pout",
+     "95.8",
+     "100",
+     "1003.58",
+     "46.68",
+     "35.273",
+     "1589.47",
+     "63.1"
+    ],
+    [
+     "Max_Torque",
+     "95.8",
+     "100",
+     "1003.58",
+     "46.68",
+     "35.273",
+     "1589.47",
+     "63.1"
+    ],
+    [
+     "The End",
+     "95.8",
+     "100",
+     "1003.58",
+     "46.68",
+     "35.273",
+     "1589.47",
+     "63.1"
+    ]
+   ]
+  }
+ ],
+ "drawing": {
+  "views": {
+   "left": "rear face (heat-sink grooves, through hole 过孔 Ø12.60)",
+   "center": "side elevation, output spigot on the LEFT, rear face on the right (connector at upper right)",
+   "right": "output (front) face: output flange (PCD Ø55) + front housing ring (PCD Ø88)"
+  },
+  "annotations": [
+   {
+    "text": "8 x ⌴ Ø3.2 ↓8.9 / M3 - 6H ↓6",
+    "view": "rear",
+    "meaning": "8 rear holes on P.C.D. Ø88: counterbore symbol Ø3.2 ↓8.9 with M3-6H thread ↓6 (two-line callout, one leader)"
+   },
+   {
+    "text": "过孔 Ø12.60",
+    "view": "rear",
+    "meaning": "through hole Ø12.60 (Chinese label only; 过孔 = through hole)"
+   },
+   {
+    "text": "P.C.D. Ø88",
+    "view": "rear",
+    "meaning": "rear bolt circle"
+   },
+   {
+    "text": "Ø96 ±0.1",
+    "view": "rear",
+    "meaning": "overall housing outer diameter"
+   },
+   {
+    "text": "33.10",
+    "view": "side",
+    "meaning": "axial distance from housing front face (behind the Ø64 spigot) to the first column of radial side holes"
+   },
+   {
+    "text": "8",
+    "view": "side",
+    "meaning": "axial spacing between the two columns of radial side holes"
+   },
+   {
+    "text": "4 - 4 x M3 ↓4 圆周分布",
+    "view": "side",
+    "meaning": "4 groups of 4 radial M3 threads, 4 mm deep, distributed around the circumference (圆周分布 = circumferentially distributed); each group a 2x2 pattern 8 (axial) x 6"
+   },
+   {
+    "text": "6",
+    "view": "side",
+    "meaning": "spacing between the two rows of a radial side-hole group (perpendicular to axis)"
+   },
+   {
+    "text": "Ø64 0/-0.03",
+    "view": "side",
+    "meaning": "output spigot / pilot diameter"
+   },
+   {
+    "text": "Ø5 0/-0.02",
+    "view": "side",
+    "meaning": "small locating pin/boss protruding from the housing front face (drawn at top and bottom of the side view)"
+   },
+   {
+    "text": "2",
+    "view": "side",
+    "meaning": "axial offset from the Ø64 spigot face back to the face of the Ø5 pin/boss"
+   },
+   {
+    "text": "4",
+    "view": "side",
+    "meaning": "axial protrusion of the Ø64 spigot beyond the housing front face"
+   },
+   {
+    "text": "71 ±0.5",
+    "view": "side",
+    "meaning": "overall axial length, Ø64 spigot face to rear face"
+   },
+   {
+    "text": "2x ⌴ Ø3 ↓6 / M3 ↓8",
+    "view": "output",
+    "meaning": "2 holes on P.C.D Ø88 (diametrically opposite, at 22.5° either side of vertical): counterbore symbol Ø3 ↓6 with M3 thread ↓8"
+   },
+   {
+    "text": "10 x ⌴ Ø3.4 ↓2 / M3 ↓8",
+    "view": "output",
+    "meaning": "10 holes on P.C.D Ø88: counterbore symbol Ø3.4 ↓2 with M3 thread ↓8 (front housing mounting)"
+   },
+   {
+    "text": "P.C.D Ø88",
+    "view": "output",
+    "meaning": "front housing bolt circle (12 M3 holes total = 2x + 10x)"
+   },
+   {
+    "text": "P.C.D Ø55",
+    "view": "output",
+    "meaning": "output flange bolt circle"
+   },
+   {
+    "text": "12-M4 ↓8",
+    "view": "output",
+    "meaning": "12 output flange threads M4, 8 mm deep, on P.C.D Ø55"
+   },
+   {
+    "text": "2 - Ø4 +0.012/0 ↓4",
+    "view": "output",
+    "meaning": "2 dowel/locating pin holes Ø4 (+0.012/0), 4 mm deep, on P.C.D Ø55 at top and bottom of the vertical centreline"
+   },
+   {
+    "text": "88 ±0.02",
+    "view": "output",
+    "meaning": "centre distance between the two '2x' M3 holes (diametrically opposite on P.C.D Ø88)"
+   },
+   {
+    "text": "55 ±0.02",
+    "view": "output",
+    "meaning": "centre distance between the two Ø4 dowel holes (diametrically opposite on P.C.D Ø55)"
+   },
+   {
+    "text": "22.50°",
+    "view": "output",
+    "meaning": "angular pitch between adjacent M3 holes on P.C.D Ø88 (holes at 22.5°, 45°, 67.5° in each quadrant; none on the 0/90/180/270° axes)"
+   },
+   {
+    "text": "15°",
+    "view": "output",
+    "meaning": "angle between a Ø4 dowel hole (on vertical centreline) and the adjacent M4 hole on P.C.D Ø55 (M4 holes at 30° pitch offset 15°)"
+   },
+   {
+    "text": "45°",
+    "view": "output",
+    "meaning": "angle between the two M3 holes straddling the bottom vertical centreline on P.C.D Ø88 (at 157.5° and 202.5°)"
+   }
+  ],
+  "derived": {
+   "maxDiameterMm": 96,
+   "maxDiameterNote": "Ø96 ±0.1 (rear view); matches Dimensions row 96×71.",
+   "axialLengthMm": 71,
+   "axialLengthNote": "71 ±0.5 overall from Ø64 spigot face to rear face; nothing protrudes beyond it in the side view. Breakdown: 4 (Ø64 spigot) + 67 housing (derived). Ø5 pins on the front face protrude ~2 mm (their face sits 2 mm behind the spigot face).",
+   "outputFlange": {
+    "pcdMm": 55,
+    "holes": "12-M4 ↓8",
+    "pilotDiameterMm": 64,
+    "pilotTolerance": "0/-0.03",
+    "pilotProtrusionMm": 4,
+    "dowels": "2 - Ø4 +0.012/0 ↓4 on P.C.D Ø55 (55 ±0.02 apart)"
+   },
+   "frontHousingMount": {
+    "pcdMm": 88,
+    "holes": "10 x ⌴ Ø3.4 ↓2 M3 ↓8 + 2x ⌴ Ø3 ↓6 M3 ↓8 (12 x M3 total)",
+    "locatingPins": "Ø5 0/-0.02 pins/bosses on the front face"
+   },
+   "sideMount": {
+    "holes": "4 - 4 x M3 ↓4, circumferential (4 groups of 2x2, 8 axial x 6 apart, first column 33.10 from housing front face)"
+   },
+   "rearMount": {
+    "pcdMm": 88,
+    "holes": "8 x ⌴ Ø3.2 ↓8.9 / M3 - 6H ↓6"
+   },
+   "throughHoleMm": 12.6,
+   "throughHoleNote": "过孔 Ø12.60 (rear view); Hollow Shaft Diameter 12.6 mm in the table."
+  }
+ },
+ "uncertain": [
+  {
+   "field": "counterbore callouts (⌴ Ø3.2 ↓8.9 + M3-6H ↓6; ⌴ Ø3 ↓6 + M3 ↓8; ⌴ Ø3.4 ↓2 + M3 ↓8)",
+   "reading": "transcribed exactly as printed",
+   "why": "Counterbore diameters (Ø3-Ø3.4) are about the M3 major diameter, so these likely mean a plain entry bore/relief of that diameter and depth above the thread, not a screw-head counterbore. Confirm thread engagement with the vendor before choosing screw length."
+  },
+  {
+   "field": "Ø5 0/-0.02 feature",
+   "reading": "locating pins/bosses protruding ~2 mm from the housing front face",
+   "why": "Their count and positions are not dimensioned. The output view shows 4 larger circles on the Ø88 circle (at roughly 11°, 79°, 169° and 259°) that are probably these pins, but this is inferred."
+  },
+  {
+   "field": "otherTables[0] Motor Type",
+   "reading": "X8-P20-120",
+   "why": "Printed clearly, but the curve was tested on an X8-P20-120, not this X8-P20-150 sheet's model. Curve data may not represent the 150 variant."
+  },
+  {
+   "field": "angle meanings 22.50° / 45° / 15°",
+   "reading": "hole angular positions computed from the zoomed drawing",
+   "why": "The angle dimensions' witness lines are close together. The meanings come from measuring hole positions (M3 holes at 22.5° pitch with none on the axes, M4 holes at 30° pitch offset 15° from the dowels)."
+  },
+  {
+   "field": "params Moment of Inertia",
+   "reading": "0.001023 Kg.m²",
+   "why": "Read clearly. The unit is Kg.m² (= 10.23 kg.cm²), not the Kg.cm² used on the V3/V4 sheets."
+  },
+  {
+   "field": "params Absolute/Repeat Positioning Accuracy",
+   "reading": "Absolute 0.1, Repeat 0.2",
+   "why": "Verbatim. This is swapped relative to the X10-200 V4.1 sheet (Absolute 0.2, Repeat 0.1), so it may be a sheet error."
+  }
+ ],
+ "specImage": "https://static.wixstatic.com/media/cab28a_856ade5d6f3047c4b292fcec951e2434~mv2.jpg"
+}

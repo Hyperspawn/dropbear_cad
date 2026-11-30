@@ -1,0 +1,319 @@
+{
+ "slug": "x4-10-l-details",
+ "pageTitle": "X10-10-L  Details",
+ "fullName": "RMD-X4-P12-10-E-L",
+ "shortName": "X4-10-L",
+ "version": null,
+ "brake": "N (without Brake)",
+ "comms": "EtherCAT / CAN BUS",
+ "encoderTag": "Dual encoder",
+ "params": [
+  {
+   "label": "Reduction Ratio",
+   "unit": "—",
+   "value": "12.5"
+  },
+  {
+   "label": "Input Voltage",
+   "unit": "V",
+   "value": "24"
+  },
+  {
+   "label": "Voltage Range",
+   "unit": "V",
+   "value": "20-55"
+  },
+  {
+   "label": "No-load Speed",
+   "unit": "RPM",
+   "value": "317"
+  },
+  {
+   "label": "No-load InputCurrent",
+   "unit": "A",
+   "value": "1"
+  },
+  {
+   "label": "Rated Speed",
+   "unit": "RPM",
+   "value": "238"
+  },
+  {
+   "label": "Rated Torque",
+   "unit": "N.m",
+   "value": "4"
+  },
+  {
+   "label": "Rated Output Power",
+   "unit": "W",
+   "value": "100"
+  },
+  {
+   "label": "Rated Phase Current",
+   "unit": "A(rms)",
+   "value": "7.8"
+  },
+  {
+   "label": "Rated Phase Current",
+   "unit": "A(peak)",
+   "value": "-"
+  },
+  {
+   "label": "Peak Torque",
+   "unit": "N.m",
+   "value": "10"
+  },
+  {
+   "label": "Stall Torque",
+   "unit": "N.m",
+   "value": "-"
+  },
+  {
+   "label": "Stall Phase Current",
+   "unit": "A(rms)",
+   "value": "-"
+  },
+  {
+   "label": "Efficiency",
+   "unit": "%",
+   "value": "69.5"
+  },
+  {
+   "label": "Motor Back EMF Constant",
+   "unit": "Vdc/Krpm",
+   "value": "6"
+  },
+  {
+   "label": "Module Torque Constant",
+   "unit": "N.m/A(rms)",
+   "value": "0.8"
+  },
+  {
+   "label": "Module Torque Constant",
+   "unit": "N.m/A(peak)",
+   "value": "-"
+  },
+  {
+   "label": "Motor Line Resistance",
+   "unit": "Ω",
+   "value": "0.32"
+  },
+  {
+   "label": "Motor Line Inductance",
+   "unit": "mH",
+   "value": "0.14"
+  },
+  {
+   "label": "Pole Pairs",
+   "unit": "—",
+   "value": "11"
+  },
+  {
+   "label": "Wiring Mode",
+   "unit": "—",
+   "value": "Y"
+  },
+  {
+   "label": "Backdrive Torque",
+   "unit": "N.m",
+   "value": "0.8"
+  },
+  {
+   "label": "Backlash",
+   "unit": "Arcmin",
+   "value": "≤15"
+  },
+  {
+   "label": "Output Shaft Bearing Model",
+   "unit": "—",
+   "value": "-"
+  },
+  {
+   "label": "Axial Load C",
+   "unit": "KN",
+   "value": "-"
+  },
+  {
+   "label": "Radial Load Cr",
+   "unit": "KN",
+   "value": "-"
+  },
+  {
+   "label": "Moment of Inertia",
+   "unit": "Kg.cm²",
+   "value": "0.25"
+  },
+  {
+   "label": "Encoder Type",
+   "unit": "—",
+   "value": "Dual Encoder ABS 17BIT/18BIT"
+  },
+  {
+   "label": "Absolute Positioning Accuracy",
+   "unit": "Degree",
+   "value": "-"
+  },
+  {
+   "label": "Repeat Positioning Accuracy",
+   "unit": "Degree",
+   "value": "<0.01°"
+  },
+  {
+   "label": "Communication Interface",
+   "unit": "—",
+   "value": "EtherCAT / CAN BUS"
+  },
+  {
+   "label": "Weight",
+   "unit": "Kg",
+   "value": "0.33"
+  },
+  {
+   "label": "Insulation Class",
+   "unit": "—",
+   "value": "F"
+  },
+  {
+   "label": "Dimensions",
+   "unit": "mm",
+   "value": "55×55.5"
+  },
+  {
+   "label": "Hollow Shaft Diameter",
+   "unit": "mm",
+   "value": "-"
+  }
+ ],
+ "notes": [
+  "1.The maximum operating voltage of the motor is 55V. It is recommended that customers add an external capacitor to regulate voltage, so as to ensure stable battery power supply and protect the PCB from damage caused by voltage fluctuations.",
+  "2. If voltage exceeds the rated value, the operating speed must not exceed the motor's rated speed."
+ ],
+ "stall": [],
+ "otherTables": [],
+ "drawing": {
+  "views": "Three views: left = end face WITHOUT the boss (rear), centre = side elevation, right = end face WITH the Ø37 boss (output). Placement is first-angle (the rear face is drawn on the left, the boss face on the right).",
+  "annotations": [
+   {
+    "text": "P.C.D Ø48",
+    "view": "rear",
+    "meaning": "rear-face bolt circle"
+   },
+   {
+    "text": "4-M2.5 ↓5",
+    "view": "rear",
+    "meaning": "4 threaded M2.5 holes, 5 deep, on rear P.C.D Ø48 at 45°/135°/225°/315° (two further hex socket screw heads sit on the same circle at 12 and 6 o'clock; a small undimensioned circle sits near the lower-left)"
+   },
+   {
+    "text": "Ø55 ±0.1",
+    "view": "side",
+    "meaning": "housing outer diameter (max diameter)"
+   },
+   {
+    "text": "Ø37 0/-0.03",
+    "view": "side",
+    "meaning": "diameter of the boss/spigot protruding from the left (output) end"
+   },
+   {
+    "text": "1",
+    "view": "side",
+    "meaning": "axial protrusion of the Ø37 boss beyond the housing end face"
+   },
+   {
+    "text": "55.5 ±0.5",
+    "view": "side",
+    "meaning": "overall axial length from the tip of the Ø37 boss to the rear end face, including the 1 mm boss (printed inside a magenta revision cloud)"
+   },
+   {
+    "text": "P.C.D Ø26",
+    "view": "front",
+    "meaning": "inner bolt circle on the Ø37 boss (9 holes: 6 M3 + 3 Ø3 pin)"
+   },
+   {
+    "text": "3x Ø3 +0.015/0 ↓3",
+    "view": "front",
+    "meaning": "3 dowel-pin holes Ø3 (+0.015/0), 3 deep, on P.C.D Ø26 (middle hole of each group, ~120° apart)"
+   },
+   {
+    "text": "6-M3-6H ↓6",
+    "view": "front",
+    "meaning": "6 threaded M3 (6H) holes, 6 deep, on P.C.D Ø26"
+   },
+   {
+    "text": "6-M3-6H ↓5",
+    "view": "front",
+    "meaning": "6 threaded M3 (6H) holes, 5 deep, on outer P.C.D Ø48 at 60° spacing (0/60/120/180/240/300°)"
+   },
+   {
+    "text": "P.C.D Ø48",
+    "view": "front",
+    "meaning": "outer bolt circle on the housing annulus of the boss face"
+   },
+   {
+    "text": "2x Ø3 +0.015/0 ↓4",
+    "view": "front",
+    "meaning": "2 dowel-pin holes Ø3 (+0.015/0), 4 deep, on outer P.C.D Ø48, diametrically opposite (45° and 225°)"
+   },
+   {
+    "text": "30°",
+    "view": "front",
+    "meaning": "angle from the vertical (6 o'clock) centreline to the nearest M3 hole line (240°)"
+   },
+   {
+    "text": "45°",
+    "view": "front",
+    "meaning": "angle from the vertical (6 o'clock) centreline to the outer dowel hole line (225°)"
+   }
+  ],
+  "derived": {
+   "maxDiameterMm": 55,
+   "axialLengthMm": 55.5,
+   "axialLengthNote": "55.5 ±0.5 spans from the tip of the Ø37 boss to the rear end face; housing body = 54.5 (derived) + 1 boss. Matches the 'Dimensions 55×55.5' table row. A connector-like feature is drawn on the cylindrical side near the rear end but lies within the Ø55 outline in both side and rear views; no axial protrusion.",
+   "outputFlange": {
+    "pcdMm": 26,
+    "holes": "6-M3-6H ↓6 + 3x Ø3 +0.015/0 ↓3 (9 holes on P.C.D Ø26: three groups of three at 30° pitch, groups at 60° gaps; M3 at ~0/60/120/180/240/300°, pins at ~30/150/270°)",
+    "pilotDiameterMm": 37,
+    "pilotNote": "Ø37 0/-0.03 boss protrudes 1 mm; P.C.D Ø26 holes lie on it. Interpreted as the rotating output (not labeled as such)."
+   },
+   "frontHousingMount": {
+    "pcdMm": 48,
+    "holes": "6-M3-6H ↓5 + 2x Ø3 +0.015/0 ↓4",
+    "note": "Housing annulus on the boss (output) face, between Ø37 and Ø55. Six hex socket screw heads in U-pockets on the same face at 30/90/150/210/270/330° are housing assembly screws (undimensioned)."
+   },
+   "rearMount": {
+    "pcdMm": 48,
+    "holes": "4-M2.5 ↓5",
+    "note": "Rear face (opposite the boss); holes at 45° diagonals."
+   },
+   "throughHoleMm": null,
+   "throughHoleNote": "Hollow Shaft Diameter row is '-'. No through-hole dimensioned; the boss face shows an undimensioned ~Ø18 hub with two screw-head features."
+  }
+ },
+ "uncertain": [
+  {
+   "field": "pageTitle / version",
+   "reading": "\"X10-10-L  Details\"; no version prefix",
+   "why": "Page title (from index.json) says X10-10-L although the sheet and slug are X4-10-L; version (V4 etc.) is not stated on this page, so version is null."
+  },
+  {
+   "field": "fullName",
+   "reading": "RMD-X4-P12-10-E-L",
+   "why": "Read clearly on zoom; note the name says P12 while the Reduction Ratio row says 12.5 (likely rounding in the model code)."
+  },
+  {
+   "field": "drawing.derived.outputFlange vs rear",
+   "reading": "boss face (right view, PCD Ø26 inner) = output; plain face (left view) = rear",
+   "why": "Not labeled on the sheet; inferred from geometry and the first-angle view arrangement."
+  },
+  {
+   "field": "drawing hole angular layout",
+   "reading": "see derived",
+   "why": "Angles other than the printed 30° and 45° were estimated from pixel positions."
+  },
+  {
+   "field": "side connector",
+   "reading": "connector-like outline on the side surface near the rear end",
+   "why": "Undimensioned; could protrude radially toward the viewer, which the drawing does not quantify. Rear view shows no bump on the Ø55 circle."
+  }
+ ],
+ "specImage": "https://static.wixstatic.com/media/cab28a_264436463f334df7ac2ce92b963c1090~mv2.jpg"
+}

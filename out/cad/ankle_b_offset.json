@@ -1,0 +1,55 @@
+{
+ "delta_mm": 10.0,
+ "sides": {
+  "LL": {
+   "log": [
+    "motor_calf_exal_mount_2: swept 10 mm outboard into a standoff; 39.0 -> 48.6 cm3 (+12 g PLA), 1 piece(s)",
+    "LL_210mm_tie_rod_v1_1: top end 10 mm outboard; the rod tilts 2.7 deg about its bottom ball and is 0.02 mm longer (centre to centre 211.0 -> 211.0 mm)"
+   ],
+   "cuts": [
+    {
+     "part": "calf_lower_bracket_1",
+     "removed_mm3": 1548.7
+    }
+   ],
+   "conflicts": [],
+   "sensor_parts": [
+    "bearing_sensor_adapter_1",
+    "bearing_sensor_adapter_arm_1"
+   ],
+   "mount_cm3": [
+    39.0,
+    48.6
+   ],
+   "rod_210": {
+    "tilt_deg": 2.72,
+    "lengthen_mm": 0.02
+   }
+  },
+  "RL": {
+   "log": [
+    "motor_calf_exal_mount_2: swept 10 mm outboard into a standoff; 39.0 -> 48.6 cm3 (+12 g PLA), 1 piece(s)",
+    "RL_210mm_tie_rod_v1_1: top end 10 mm outboard; the rod tilts 2.7 deg about its bottom ball and is 0.01 mm longer (centre to centre 209.2 -> 209.2 mm)"
+   ],
+   "cuts": [
+    {
+     "part": "calf_lower_bracket_1",
+     "removed_mm3": 1548.8
+    }
+   ],
+   "conflicts": [],
+   "sensor_parts": [
+    "bearing_sensor_adapter_1",
+    "bearing_sensor_adapter_arm_1"
+   ],
+   "mount_cm3": [
+    39.0,
+    48.6
+   ],
+   "rod_210": {
+    "tilt_deg": 2.74,
+    "lengthen_mm": 0.01
+   }
+  }
+ }
+}

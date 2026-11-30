@@ -1,0 +1,182 @@
+{
+ "parts": 52,
+ "designed_contacts": 0,
+ "step": 2,
+ "motions": {
+  "arm_circles": {
+   "frames": 148,
+   "pair_hits": 321,
+   "s": 103.3
+  },
+  "jump": {
+   "frames": 106,
+   "pair_hits": 0,
+   "s": 65.3
+  },
+  "jumping_jacks": {
+   "frames": 148,
+   "pair_hits": 351,
+   "s": 114.2
+  },
+  "lunge": {
+   "frames": 148,
+   "pair_hits": 352,
+   "s": 97.0
+  },
+  "side_jump": {
+   "frames": 109,
+   "pair_hits": 1,
+   "s": 59.7
+  },
+  "squat": {
+   "frames": 183,
+   "pair_hits": 542,
+   "s": 116.1
+  },
+  "stand": {
+   "frames": 251,
+   "pair_hits": 348,
+   "s": 149.4
+  },
+  "walk_brisk": {
+   "frames": 178,
+   "pair_hits": 545,
+   "s": 113.8
+  },
+  "walker": {
+   "frames": 501,
+   "pair_hits": 1412,
+   "s": 377.0
+  }
+ },
+ "pairs": [
+  {
+   "a": "LL_calf_motor_driver_ext_2/calf_motor_driver_ext_2",
+   "b": "LL_210mm_tie_rod_v1_1/leftleg_210mm_tie_rod_v1_1",
+   "frames": 921,
+   "motions": {
+    "squat": 126,
+    "stand": 193,
+    "walk_brisk": 131,
+    "walker": 471
+   },
+   "new_hw": true,
+   "hand": false,
+   "worst": {
+    "motion": "squat",
+    "frame": 124,
+    "overlap_mm3": 18.74
+   }
+  },
+  {
+   "a": "LL_double_bracket_10deg_MIR_MIR_MIR_1/ACT_X6-60_LL_Revolute81",
+   "b": "LL_290mm_tie_rod_v1_1/leftleg_290mm_tie_rod_v1_1",
+   "frames": 858,
+   "motions": {
+    "jumping_jacks": 91,
+    "squat": 128,
+    "stand": 127,
+    "walk_brisk": 130,
+    "walker": 382
+   },
+   "new_hw": true,
+   "hand": false,
+   "worst": {
+    "motion": "jumping_jacks",
+    "frame": 124,
+    "overlap_mm3": 705.94
+   }
+  },
+  {
+   "a": "RL_double_bracket_10deg_MIR_MIR_MIR_1/ACT_X6-60_RL_Revolute81",
+   "b": "RL_290mm_tie_rod_v1_1/rightleg_290mm_tie_rod_v1_1",
+   "frames": 776,
+   "motions": {
+    "arm_circles": 110,
+    "jumping_jacks": 91,
+    "lunge": 120,
+    "side_jump": 1,
+    "squat": 143,
+    "stand": 28,
+    "walk_brisk": 105,
+    "walker": 178
+   },
+   "new_hw": true,
+   "hand": false,
+   "worst": {
+    "motion": "arm_circles",
+    "frame": 86,
+    "overlap_mm3": 99.65
+   }
+  },
+  {
+   "a": "LL_calf_motor_driver_ext_1/calf_motor_driver_ext_1",
+   "b": "LL_290mm_tie_rod_v1_1/leftleg_290mm_tie_rod_v1_1",
+   "frames": 561,
+   "motions": {
+    "squat": 138,
+    "walk_brisk": 137,
+    "walker": 286
+   },
+   "new_hw": true,
+   "hand": false,
+   "worst": {
+    "motion": "squat",
+    "frame": 74,
+    "overlap_mm3": 52.53
+   }
+  },
+  {
+   "a": "RL_calf_motor_driver_ext_2/calf_motor_driver_ext_2",
+   "b": "RL_210mm_tie_rod_v1_1/rightleg_210mm_tie_rod_v1_1",
+   "frames": 422,
+   "motions": {
+    "arm_circles": 94,
+    "jumping_jacks": 78,
+    "lunge": 107,
+    "squat": 7,
+    "walk_brisk": 42,
+    "walker": 94
+   },
+   "new_hw": true,
+   "hand": false,
+   "worst": {
+    "motion": "arm_circles",
+    "frame": 118,
+    "overlap_mm3": 19.33
+   }
+  },
+  {
+   "a": "RL_calf_motor_driver_ext_1/calf_motor_driver_ext_1",
+   "b": "RL_290mm_tie_rod_v1_1/rightleg_290mm_tie_rod_v1_1",
+   "frames": 333,
+   "motions": {
+    "arm_circles": 117,
+    "jumping_jacks": 91,
+    "lunge": 125
+   },
+   "new_hw": true,
+   "hand": false,
+   "worst": {
+    "motion": "arm_circles",
+    "frame": 72,
+    "overlap_mm3": 66.45
+   }
+  },
+  {
+   "a": "LL_290mm_tie_rod_v1_1/leftleg_290mm_tie_rod_v1_1",
+   "b": "RL_double_bracket_10deg_MIR_MIR_MIR_1/bearing_sensor_adapter_arm_2",
+   "frames": 1,
+   "motions": {
+    "walker": 1
+   },
+   "new_hw": true,
+   "hand": false,
+   "worst": {
+    "motion": "walker",
+    "frame": 654,
+    "overlap_mm3": 363.4
+   }
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "LL_hip_joint": {
+  "q_deg": [
+   -50.0,
+   46.0
+  ],
+  "first_contact": {
+   "+46": [
+    "leg_pitch_elastic__1__1"
+   ],
+   "-50": [
+    "knee_bend_motor_bracket_hip_1"
+   ]
+  }
+ },
+ "RL_hip_joint": {
+  "q_deg": [
+   -50.0,
+   46.0
+  ],
+  "first_contact": {
+   "-50": [
+    "knee_bend_motor_bracket_hip_1"
+   ],
+   "+46": [
+    "leg_pitch_elastic__1__1"
+   ]
+  }
+ }
+}
